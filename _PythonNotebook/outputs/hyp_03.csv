@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H1,P1 Scaling and access paths,A full-scan aggregate grows linearly with rows; an index-edge lookup is near constant.,Scan slope 0.8-1.2 and indexed slope < 0.2,"scan slope 0.99 [0.95, 1.02]; index slope 0.00 [-0.02, 0.04]; at 3M rows the index is 1,725x faster [1,516, 1,856]",Supported,Sort slope 1.07; columnar scan slope 0.43; hold-out error 48%,3

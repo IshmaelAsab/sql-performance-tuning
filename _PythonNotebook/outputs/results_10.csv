@@ -1,0 +1,99 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+unrecognised_states,(empty),orders,1119.0,1,,orders,10
+unrecognised_states,ON,orders,1002.0,2,,orders,10
+unrecognised_states,BC,orders,250.0,3,,orders,10
+unrecognised_states,PQ,orders,199.0,4,,orders,10
+unrecognised_states,PR,orders,168.0,5,,orders,10
+unrecognised_states,AB,orders,111.0,6,,orders,10
+unrecognised_states,AE,orders,59.0,7,,orders,10
+unrecognised_states,MB,orders,38.0,8,,orders,10
+unrecognised_states,NS,orders,34.0,9,,orders,10
+unrecognised_states,SK,orders,25.0,10,,orders,10
+unrecognised_states,UK,orders,22.0,11,,orders,10
+unrecognised_states,AP,orders,19.0,12,,orders,10
+unrecognised_states,VI,orders,19.0,13,,orders,10
+unrecognised_states,NF,orders,15.0,14,,orders,10
+unrecognised_states,NB,orders,13.0,15,,orders,10
+unrecognised_states,AA,orders,10.0,16,,orders,10
+unrecognised_states,EN,orders,7.0,17,,orders,10
+unrecognised_states,GU,orders,5.0,18,,orders,10
+unrecognised_states,NT,orders,4.0,19,,orders,10
+unrecognised_states,QL,orders,4.0,20,,orders,10
+unrecognised_states,KW,orders,3.0,21,,orders,10
+unrecognised_states,PE,orders,3.0,22,,orders,10
+unrecognised_states,SP,orders,3.0,23,,orders,10
+unrecognised_states,.,orders,2.0,24,,orders,10
+unrecognised_states,CH,orders,2.0,25,,orders,10
+unrecognised_states,FR,orders,2.0,26,,orders,10
+unrecognised_states,YU,orders,2.0,27,,orders,10
+unrecognised_states,BD,orders,1.0,28,,orders,10
+unrecognised_states,CN,orders,1.0,29,,orders,10
+unrecognised_states,DF,orders,1.0,30,,orders,10
+unrecognised_states,GD,orders,1.0,31,,orders,10
+unrecognised_states,KM,orders,1.0,32,,orders,10
+unrecognised_states,LC,orders,1.0,33,,orders,10
+unrecognised_states,MG,orders,1.0,34,,orders,10
+unrecognised_states,NL,orders,1.0,35,,orders,10
+unrecognised_states,PC,orders,1.0,36,,orders,10
+unrecognised_states,QC,orders,1.0,37,,orders,10
+unrecognised_states,SO,orders,1.0,38,,orders,10
+unrecognised_states,SR,orders,1.0,39,,orders,10
+unrecognised_states,US,orders,1.0,40,,orders,10
+unrecognised_states,VC,orders,1.0,41,,orders,10
+join_inflation_by_state,NY,true orders,53537.0,1,1.0,rows,10
+join_inflation_by_state,NY,rows after join,96045378.0,1,2.0,rows,10
+join_inflation_by_state,CA,true orders,17839.0,2,1.0,rows,10
+join_inflation_by_state,CA,rows after join,31450157.0,2,2.0,rows,10
+join_inflation_by_state,PA,true orders,7079.0,3,1.0,rows,10
+join_inflation_by_state,PA,rows after join,12728042.0,3,2.0,rows,10
+join_inflation_by_state,NJ,true orders,21274.0,4,1.0,rows,10
+join_inflation_by_state,NJ,rows after join,12658030.0,4,2.0,rows,10
+join_inflation_by_state,TX,true orders,6247.0,5,1.0,rows,10
+join_inflation_by_state,TX,rows after join,12087945.0,5,2.0,rows,10
+join_inflation_by_state,FL,true orders,10185.0,6,1.0,rows,10
+join_inflation_by_state,FL,rows after join,10011855.0,6,2.0,rows,10
+join_inflation_by_state,IL,true orders,5812.0,7,1.0,rows,10
+join_inflation_by_state,IL,rows after join,8037996.0,7,2.0,rows,10
+join_inflation_by_state,OH,true orders,3922.0,8,1.0,rows,10
+join_inflation_by_state,OH,rows after join,4694634.0,8,2.0,rows,10
+join_inflation_by_state,MI,true orders,3807.0,9,1.0,rows,10
+join_inflation_by_state,MI,rows after join,3757509.0,9,2.0,rows,10
+join_inflation_by_state,VA,true orders,4174.0,10,1.0,rows,10
+join_inflation_by_state,VA,rows after join,3739904.0,10,2.0,rows,10
+join_inflation_by_state,MA,true orders,6942.0,11,1.0,rows,10
+join_inflation_by_state,MA,rows after join,3727854.0,11,2.0,rows,10
+join_inflation_by_state,CT,true orders,9369.0,12,1.0,rows,10
+join_inflation_by_state,CT,rows after join,2642058.0,12,2.0,rows,10
+join_inflation_by_state,GA,true orders,2865.0,13,1.0,rows,10
+join_inflation_by_state,GA,rows after join,2105775.0,13,2.0,rows,10
+join_inflation_by_state,NC,true orders,2438.0,14,1.0,rows,10
+join_inflation_by_state,NC,rows after join,1969904.0,14,2.0,rows,10
+join_inflation_by_state,MD,true orders,3963.0,15,1.0,rows,10
+join_inflation_by_state,MD,rows after join,1854684.0,15,2.0,rows,10
+states_without_product,12820,states with no order,21.0,1,,states,10
+states_without_product,11168,states with no order,30.0,2,,states,10
+states_without_product,12139,states with no order,34.0,3,,states,10
+states_without_product,11009,states with no order,28.0,4,,states,10
+states_without_product,11196,states with no order,44.0,5,,states,10
+states_without_product,12510,states with no order,43.0,6,,states,10
+states_without_product,11088,states with no order,39.0,7,,states,10
+states_without_product,13629,states with no order,33.0,8,,states,10
+states_without_product,13190,states with no order,29.0,9,,states,10
+states_without_product,10834,states with no order,32.0,10,,states,10
+rewrite_speedup,unrecognised states: NOT IN on every order,SQLite,0.16501377051077792,1,,x,10
+rewrite_speedup,unrecognised states: NOT IN on every order,DuckDB,1.7649375913132244,2,,x,10
+rewrite_speedup,per-order absence test (as printed): COUNT(*) = 0 per order,SQLite,1.039546723625462,3,,x,10
+rewrite_speedup,per-order absence test (as printed): COUNT(*) = 0 per order,DuckDB,1.5517957267314337,4,,x,10
+rewrite_speedup,"per-state absence test (as asked): Join, HAVING COUNT(match) = 0",SQLite,1.0282151876667884,5,,x,10
+rewrite_speedup,"per-state absence test (as asked): Join, HAVING COUNT(match) = 0",DuckDB,0.920314233504264,6,,x,10
+rewrite_speedup,"orders and ZIP codes per state: Join, then COUNT (wrong counts)",DuckDB,551.9052238501987,7,,x,10
+rewrite_speedup,"orders and ZIP codes per state: Join, then COUNT(DISTINCT)",DuckDB,2791.0360147608108,8,,x,10
+pattern_headline,10,speedup,0.16501377051077792,10,1.0,Unrecognised states: NOT IN on every order vs DISTINCT first + NOT EXISTS (SQLite),10
+pattern_headline,10,ci_low,0.15567245559487544,10,2.0,Unrecognised states: NOT IN on every order vs DISTINCT first + NOT EXISTS (SQLite),10
+pattern_headline,10,ci_high,0.17621334569349942,10,3.0,Unrecognised states: NOT IN on every order vs DISTINCT first + NOT EXISTS (SQLite),10
+pattern_headline,11,speedup,2791.0360147608108,11,1.0,"Orders and ZIP codes per state: join then COUNT(DISTINCT) vs pre-aggregation (DuckDB, full 223M-row join)",10
+pattern_headline,11,ci_low,2714.349016861791,11,2.0,"Orders and ZIP codes per state: join then COUNT(DISTINCT) vs pre-aggregation (DuckDB, full 223M-row join)",10
+pattern_headline,11,ci_high,3247.579911628671,11,3.0,"Orders and ZIP codes per state: join then COUNT(DISTINCT) vs pre-aggregation (DuckDB, full 223M-row join)",10
+pattern_headline,12,speedup,1.039546723625462,12,1.0,"Absence test per order: COUNT(*) = 0 vs NOT EXISTS (SQLite, index on OrderLines)",10
+pattern_headline,12,ci_low,0.8836996227868846,12,2.0,"Absence test per order: COUNT(*) = 0 vs NOT EXISTS (SQLite, index on OrderLines)",10
+pattern_headline,12,ci_high,1.3562992076271054,12,3.0,"Absence test per order: COUNT(*) = 0 vs NOT EXISTS (SQLite, index on OrderLines)",10

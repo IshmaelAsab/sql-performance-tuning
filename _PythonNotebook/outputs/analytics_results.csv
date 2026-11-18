@@ -1,0 +1,1430 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook,item_key,series_key
+timer_stability,1,SQLite,148.43029994517565,1,1,ms,2,timer_stability | 1,timer_stability | SQLite
+timer_stability,2,SQLite,149.48350004851818,2,1,ms,2,timer_stability | 2,timer_stability | SQLite
+timer_stability,3,SQLite,143.68480001576245,3,1,ms,2,timer_stability | 3,timer_stability | SQLite
+timer_stability,4,SQLite,149.48159997584298,4,1,ms,2,timer_stability | 4,timer_stability | SQLite
+timer_stability,5,SQLite,150.16299998387694,5,1,ms,2,timer_stability | 5,timer_stability | SQLite
+timer_stability,6,SQLite,147.97719998750836,6,1,ms,2,timer_stability | 6,timer_stability | SQLite
+timer_stability,7,SQLite,153.86299998499453,7,1,ms,2,timer_stability | 7,timer_stability | SQLite
+timer_stability,8,SQLite,149.43679998395965,8,1,ms,2,timer_stability | 8,timer_stability | SQLite
+timer_stability,9,SQLite,142.8069999674335,9,1,ms,2,timer_stability | 9,timer_stability | SQLite
+timer_stability,10,SQLite,149.82960000634193,10,1,ms,2,timer_stability | 10,timer_stability | SQLite
+timer_stability,11,SQLite,152.9986000386998,11,1,ms,2,timer_stability | 11,timer_stability | SQLite
+timer_stability,12,SQLite,141.67040004394948,12,1,ms,2,timer_stability | 12,timer_stability | SQLite
+timer_stability,13,SQLite,145.92440001433715,13,1,ms,2,timer_stability | 13,timer_stability | SQLite
+timer_stability,14,SQLite,146.2411999818869,14,1,ms,2,timer_stability | 14,timer_stability | SQLite
+timer_stability,15,SQLite,144.5192999672145,15,1,ms,2,timer_stability | 15,timer_stability | SQLite
+timer_stability,16,SQLite,143.37910001631826,16,1,ms,2,timer_stability | 16,timer_stability | SQLite
+timer_stability,17,SQLite,147.61500002350658,17,1,ms,2,timer_stability | 17,timer_stability | SQLite
+timer_stability,18,SQLite,166.2137999664992,18,1,ms,2,timer_stability | 18,timer_stability | SQLite
+timer_stability,19,SQLite,152.66799996607006,19,1,ms,2,timer_stability | 19,timer_stability | SQLite
+timer_stability,20,SQLite,148.69469997938722,20,1,ms,2,timer_stability | 20,timer_stability | SQLite
+timer_stability,21,SQLite,152.95389998937026,21,1,ms,2,timer_stability | 21,timer_stability | SQLite
+timer_stability,22,SQLite,150.11809999123216,22,1,ms,2,timer_stability | 22,timer_stability | SQLite
+timer_stability,23,SQLite,146.48090000264347,23,1,ms,2,timer_stability | 23,timer_stability | SQLite
+timer_stability,24,SQLite,155.00509995035827,24,1,ms,2,timer_stability | 24,timer_stability | SQLite
+timer_stability,25,SQLite,152.36890001688153,25,1,ms,2,timer_stability | 25,timer_stability | SQLite
+timer_stability,26,SQLite,146.3179000420496,26,1,ms,2,timer_stability | 26,timer_stability | SQLite
+timer_stability,27,SQLite,146.6216000262648,27,1,ms,2,timer_stability | 27,timer_stability | SQLite
+timer_stability,28,SQLite,152.8744999668561,28,1,ms,2,timer_stability | 28,timer_stability | SQLite
+timer_stability,29,SQLite,143.96580000175163,29,1,ms,2,timer_stability | 29,timer_stability | SQLite
+timer_stability,30,SQLite,146.54169999994338,30,1,ms,2,timer_stability | 30,timer_stability | SQLite
+timer_stability,31,SQLite,145.2290000161156,31,1,ms,2,timer_stability | 31,timer_stability | SQLite
+timer_stability,32,SQLite,152.71609998308122,32,1,ms,2,timer_stability | 32,timer_stability | SQLite
+timer_stability,33,SQLite,144.97089997166768,33,1,ms,2,timer_stability | 33,timer_stability | SQLite
+timer_stability,34,SQLite,152.91080001043156,34,1,ms,2,timer_stability | 34,timer_stability | SQLite
+timer_stability,35,SQLite,145.22390003548935,35,1,ms,2,timer_stability | 35,timer_stability | SQLite
+timer_stability,36,SQLite,152.0056999870576,36,1,ms,2,timer_stability | 36,timer_stability | SQLite
+timer_stability,37,SQLite,147.4739999976009,37,1,ms,2,timer_stability | 37,timer_stability | SQLite
+timer_stability,38,SQLite,146.024200017564,38,1,ms,2,timer_stability | 38,timer_stability | SQLite
+timer_stability,39,SQLite,144.83469998231158,39,1,ms,2,timer_stability | 39,timer_stability | SQLite
+timer_stability,40,SQLite,144.60509998025373,40,1,ms,2,timer_stability | 40,timer_stability | SQLite
+timer_stability,41,SQLite,150.93519998481497,41,1,ms,2,timer_stability | 41,timer_stability | SQLite
+timer_stability,42,SQLite,145.2539999736473,42,1,ms,2,timer_stability | 42,timer_stability | SQLite
+timer_stability,43,SQLite,143.32659996580333,43,1,ms,2,timer_stability | 43,timer_stability | SQLite
+timer_stability,44,SQLite,154.93090002564713,44,1,ms,2,timer_stability | 44,timer_stability | SQLite
+timer_stability,45,SQLite,149.5256000198424,45,1,ms,2,timer_stability | 45,timer_stability | SQLite
+timer_stability,46,SQLite,143.51429999805987,46,1,ms,2,timer_stability | 46,timer_stability | SQLite
+timer_stability,47,SQLite,145.9829000523314,47,1,ms,2,timer_stability | 47,timer_stability | SQLite
+timer_stability,48,SQLite,151.66690002661198,48,1,ms,2,timer_stability | 48,timer_stability | SQLite
+timer_stability,49,SQLite,143.0454999790527,49,1,ms,2,timer_stability | 49,timer_stability | SQLite
+timer_stability,50,SQLite,154.80079996632412,50,1,ms,2,timer_stability | 50,timer_stability | SQLite
+timer_stability,51,SQLite,147.45990000665188,51,1,ms,2,timer_stability | 51,timer_stability | SQLite
+timer_stability,52,SQLite,150.6539999973029,52,1,ms,2,timer_stability | 52,timer_stability | SQLite
+timer_stability,53,SQLite,147.10090000880882,53,1,ms,2,timer_stability | 53,timer_stability | SQLite
+timer_stability,54,SQLite,149.3002999923192,54,1,ms,2,timer_stability | 54,timer_stability | SQLite
+timer_stability,55,SQLite,142.96460000332445,55,1,ms,2,timer_stability | 55,timer_stability | SQLite
+timer_stability,56,SQLite,145.6694999942556,56,1,ms,2,timer_stability | 56,timer_stability | SQLite
+timer_stability,57,SQLite,141.17399998940527,57,1,ms,2,timer_stability | 57,timer_stability | SQLite
+timer_stability,58,SQLite,148.11770000960678,58,1,ms,2,timer_stability | 58,timer_stability | SQLite
+timer_stability,59,SQLite,150.51710000261664,59,1,ms,2,timer_stability | 59,timer_stability | SQLite
+timer_stability,60,SQLite,148.81089999107644,60,1,ms,2,timer_stability | 60,timer_stability | SQLite
+timer_stability,1,DuckDB,19.173100008629262,1,2,ms,2,timer_stability | 1,timer_stability | DuckDB
+timer_stability,2,DuckDB,19.065900007262822,2,2,ms,2,timer_stability | 2,timer_stability | DuckDB
+timer_stability,3,DuckDB,17.077800002880394,3,2,ms,2,timer_stability | 3,timer_stability | DuckDB
+timer_stability,4,DuckDB,18.39849998941645,4,2,ms,2,timer_stability | 4,timer_stability | DuckDB
+timer_stability,5,DuckDB,18.39290000498295,5,2,ms,2,timer_stability | 5,timer_stability | DuckDB
+timer_stability,6,DuckDB,17.02959998510778,6,2,ms,2,timer_stability | 6,timer_stability | DuckDB
+timer_stability,7,DuckDB,16.74520003143698,7,2,ms,2,timer_stability | 7,timer_stability | DuckDB
+timer_stability,8,DuckDB,16.569399973377585,8,2,ms,2,timer_stability | 8,timer_stability | DuckDB
+timer_stability,9,DuckDB,16.497400007210672,9,2,ms,2,timer_stability | 9,timer_stability | DuckDB
+timer_stability,10,DuckDB,16.43110002623871,10,2,ms,2,timer_stability | 10,timer_stability | DuckDB
+timer_stability,11,DuckDB,16.741100000217557,11,2,ms,2,timer_stability | 11,timer_stability | DuckDB
+timer_stability,12,DuckDB,14.905699994415045,12,2,ms,2,timer_stability | 12,timer_stability | DuckDB
+timer_stability,13,DuckDB,15.165099990554154,13,2,ms,2,timer_stability | 13,timer_stability | DuckDB
+timer_stability,14,DuckDB,14.807700004894286,14,2,ms,2,timer_stability | 14,timer_stability | DuckDB
+timer_stability,15,DuckDB,16.532599984202534,15,2,ms,2,timer_stability | 15,timer_stability | DuckDB
+timer_stability,16,DuckDB,15.280199993867429,16,2,ms,2,timer_stability | 16,timer_stability | DuckDB
+timer_stability,17,DuckDB,15.091400011442602,17,2,ms,2,timer_stability | 17,timer_stability | DuckDB
+timer_stability,18,DuckDB,17.199299996718764,18,2,ms,2,timer_stability | 18,timer_stability | DuckDB
+timer_stability,19,DuckDB,17.6488000433892,19,2,ms,2,timer_stability | 19,timer_stability | DuckDB
+timer_stability,20,DuckDB,14.892000006511807,20,2,ms,2,timer_stability | 20,timer_stability | DuckDB
+timer_stability,21,DuckDB,16.57149998936802,21,2,ms,2,timer_stability | 21,timer_stability | DuckDB
+timer_stability,22,DuckDB,16.58519997727126,22,2,ms,2,timer_stability | 22,timer_stability | DuckDB
+timer_stability,23,DuckDB,15.201699978206308,23,2,ms,2,timer_stability | 23,timer_stability | DuckDB
+timer_stability,24,DuckDB,15.17460000468418,24,2,ms,2,timer_stability | 24,timer_stability | DuckDB
+timer_stability,25,DuckDB,15.783300041221082,25,2,ms,2,timer_stability | 25,timer_stability | DuckDB
+timer_stability,26,DuckDB,15.082900004927067,26,2,ms,2,timer_stability | 26,timer_stability | DuckDB
+timer_stability,27,DuckDB,14.88710002740845,27,2,ms,2,timer_stability | 27,timer_stability | DuckDB
+timer_stability,28,DuckDB,17.1390000032261,28,2,ms,2,timer_stability | 28,timer_stability | DuckDB
+timer_stability,29,DuckDB,15.311499999370426,29,2,ms,2,timer_stability | 29,timer_stability | DuckDB
+timer_stability,30,DuckDB,16.984299989417195,30,2,ms,2,timer_stability | 30,timer_stability | DuckDB
+timer_stability,31,DuckDB,15.84259996889159,31,2,ms,2,timer_stability | 31,timer_stability | DuckDB
+timer_stability,32,DuckDB,18.163800006732345,32,2,ms,2,timer_stability | 32,timer_stability | DuckDB
+timer_stability,33,DuckDB,15.931399946566671,33,2,ms,2,timer_stability | 33,timer_stability | DuckDB
+timer_stability,34,DuckDB,15.727800026070328,34,2,ms,2,timer_stability | 34,timer_stability | DuckDB
+timer_stability,35,DuckDB,18.667700001969934,35,2,ms,2,timer_stability | 35,timer_stability | DuckDB
+timer_stability,36,DuckDB,17.054099997039884,36,2,ms,2,timer_stability | 36,timer_stability | DuckDB
+timer_stability,37,DuckDB,17.926400003489107,37,2,ms,2,timer_stability | 37,timer_stability | DuckDB
+timer_stability,38,DuckDB,15.043699997477232,38,2,ms,2,timer_stability | 38,timer_stability | DuckDB
+timer_stability,39,DuckDB,16.889700025785714,39,2,ms,2,timer_stability | 39,timer_stability | DuckDB
+timer_stability,40,DuckDB,16.548299987334758,40,2,ms,2,timer_stability | 40,timer_stability | DuckDB
+timer_stability,41,DuckDB,16.68119995156303,41,2,ms,2,timer_stability | 41,timer_stability | DuckDB
+timer_stability,42,DuckDB,14.921699999831617,42,2,ms,2,timer_stability | 42,timer_stability | DuckDB
+timer_stability,43,DuckDB,16.72580000013113,43,2,ms,2,timer_stability | 43,timer_stability | DuckDB
+timer_stability,44,DuckDB,16.95389999076724,44,2,ms,2,timer_stability | 44,timer_stability | DuckDB
+timer_stability,45,DuckDB,16.62240002769977,45,2,ms,2,timer_stability | 45,timer_stability | DuckDB
+timer_stability,46,DuckDB,17.48310000402853,46,2,ms,2,timer_stability | 46,timer_stability | DuckDB
+timer_stability,47,DuckDB,14.941400033421814,47,2,ms,2,timer_stability | 47,timer_stability | DuckDB
+timer_stability,48,DuckDB,16.49459998589009,48,2,ms,2,timer_stability | 48,timer_stability | DuckDB
+timer_stability,49,DuckDB,16.550599946640432,49,2,ms,2,timer_stability | 49,timer_stability | DuckDB
+timer_stability,50,DuckDB,16.685499984305352,50,2,ms,2,timer_stability | 50,timer_stability | DuckDB
+timer_stability,51,DuckDB,15.115000016521662,51,2,ms,2,timer_stability | 51,timer_stability | DuckDB
+timer_stability,52,DuckDB,16.735799959860742,52,2,ms,2,timer_stability | 52,timer_stability | DuckDB
+timer_stability,53,DuckDB,15.43700002366677,53,2,ms,2,timer_stability | 53,timer_stability | DuckDB
+timer_stability,54,DuckDB,15.023000014480203,54,2,ms,2,timer_stability | 54,timer_stability | DuckDB
+timer_stability,55,DuckDB,15.216699976008384,55,2,ms,2,timer_stability | 55,timer_stability | DuckDB
+timer_stability,56,DuckDB,16.804800019599497,56,2,ms,2,timer_stability | 56,timer_stability | DuckDB
+timer_stability,57,DuckDB,14.750700036529452,57,2,ms,2,timer_stability | 57,timer_stability | DuckDB
+timer_stability,58,DuckDB,15.421400021295996,58,2,ms,2,timer_stability | 58,timer_stability | DuckDB
+timer_stability,59,DuckDB,18.20859999861568,59,2,ms,2,timer_stability | 59,timer_stability | DuckDB
+timer_stability,60,DuckDB,16.664500057231635,60,2,ms,2,timer_stability | 60,timer_stability | DuckDB
+method_checks,M1,passed,1.0,1,1,,2,method_checks | M1,method_checks | passed
+method_checks,M2,passed,1.0,2,1,,2,method_checks | M2,method_checks | passed
+method_checks,M3,passed,1.0,3,1,,2,method_checks | M3,method_checks | passed
+method_checks,M4,passed,1.0,4,1,,2,method_checks | M4,method_checks | passed
+scaling_exponent,Median row by full sort,slope,1.0722196929187744,1,1,,3,scaling_exponent | Median row by full sort,scaling_exponent | slope
+scaling_exponent,Median row by full sort,ci_low,1.062917862675996,1,2,,3,scaling_exponent | Median row by full sort,scaling_exponent | ci_low
+scaling_exponent,Median row by full sort,ci_high,1.0830754127062097,1,3,,3,scaling_exponent | Median row by full sort,scaling_exponent | ci_high
+scaling_exponent,"MAX, full scan",slope,0.9917051558291352,2,1,,3,"scaling_exponent | MAX, full scan",scaling_exponent | slope
+scaling_exponent,"MAX, full scan",ci_low,0.949431619287216,2,2,,3,"scaling_exponent | MAX, full scan",scaling_exponent | ci_low
+scaling_exponent,"MAX, full scan",ci_high,1.0178413495385994,2,3,,3,"scaling_exponent | MAX, full scan",scaling_exponent | ci_high
+scaling_exponent,"MAX, columnar scan",slope,0.4274446075448072,3,1,,3,"scaling_exponent | MAX, columnar scan",scaling_exponent | slope
+scaling_exponent,"MAX, columnar scan",ci_low,0.4101475680658968,3,2,,3,"scaling_exponent | MAX, columnar scan",scaling_exponent | ci_low
+scaling_exponent,"MAX, columnar scan",ci_high,0.4396729278472264,3,3,,3,"scaling_exponent | MAX, columnar scan",scaling_exponent | ci_high
+scaling_exponent,"MAX, index edge",slope,0.0049652666358916,4,1,,3,"scaling_exponent | MAX, index edge",scaling_exponent | slope
+scaling_exponent,"MAX, index edge",ci_low,-0.021474587947092,4,2,,3,"scaling_exponent | MAX, index edge",scaling_exponent | ci_low
+scaling_exponent,"MAX, index edge",ci_high,0.039570510848182,4,3,,3,"scaling_exponent | MAX, index edge",scaling_exponent | ci_high
+scaling_exponent,First row (LIMIT 1),slope,-0.0192691984553395,5,1,,3,scaling_exponent | First row (LIMIT 1),scaling_exponent | slope
+scaling_exponent,First row (LIMIT 1),ci_low,-0.0546177062905277,5,2,,3,scaling_exponent | First row (LIMIT 1),scaling_exponent | ci_low
+scaling_exponent,First row (LIMIT 1),ci_high,0.0112891586077444,5,3,,3,scaling_exponent | First row (LIMIT 1),scaling_exponent | ci_high
+scaling_curve,10000,Median row by full sort,6.464299978688359,10000,1,ms,3,scaling_curve | 10000,scaling_curve | Median row by full sort
+scaling_curve,30000,Median row by full sort,22.556399984750897,30000,1,ms,3,scaling_curve | 30000,scaling_curve | Median row by full sort
+scaling_curve,100000,Median row by full sort,81.37029997305945,100000,1,ms,3,scaling_curve | 100000,scaling_curve | Median row by full sort
+scaling_curve,300000,Median row by full sort,253.822400001809,300000,1,ms,3,scaling_curve | 300000,scaling_curve | Median row by full sort
+scaling_curve,1000000,Median row by full sort,954.4703999999912,1000000,1,ms,3,scaling_curve | 1000000,scaling_curve | Median row by full sort
+scaling_curve,3000000,Median row by full sort,2945.909100002609,3000000,1,ms,3,scaling_curve | 3000000,scaling_curve | Median row by full sort
+scaling_curve,10000,"MAX, full scan",0.8493000059388578,10000,2,ms,3,scaling_curve | 10000,"scaling_curve | MAX, full scan"
+scaling_curve,30000,"MAX, full scan",2.058400015812367,30000,2,ms,3,scaling_curve | 30000,"scaling_curve | MAX, full scan"
+scaling_curve,100000,"MAX, full scan",7.63609999557957,100000,2,ms,3,scaling_curve | 100000,"scaling_curve | MAX, full scan"
+scaling_curve,300000,"MAX, full scan",24.45530000841245,300000,2,ms,3,scaling_curve | 300000,"scaling_curve | MAX, full scan"
+scaling_curve,1000000,"MAX, full scan",78.93560000229627,1000000,2,ms,3,scaling_curve | 1000000,"scaling_curve | MAX, full scan"
+scaling_curve,3000000,"MAX, full scan",240.156699961517,3000000,2,ms,3,scaling_curve | 3000000,"scaling_curve | MAX, full scan"
+scaling_curve,10000,"MAX, columnar scan",0.7036000024527311,10000,3,ms,3,scaling_curve | 10000,"scaling_curve | MAX, columnar scan"
+scaling_curve,30000,"MAX, columnar scan",1.0328000062145293,30000,3,ms,3,scaling_curve | 30000,"scaling_curve | MAX, columnar scan"
+scaling_curve,100000,"MAX, columnar scan",1.379699970129877,100000,3,ms,3,scaling_curve | 100000,"scaling_curve | MAX, columnar scan"
+scaling_curve,300000,"MAX, columnar scan",1.8836000235751271,300000,3,ms,3,scaling_curve | 300000,"scaling_curve | MAX, columnar scan"
+scaling_curve,1000000,"MAX, columnar scan",3.57220001751557,1000000,3,ms,3,scaling_curve | 1000000,"scaling_curve | MAX, columnar scan"
+scaling_curve,3000000,"MAX, columnar scan",9.332899993751198,3000000,3,ms,3,scaling_curve | 3000000,"scaling_curve | MAX, columnar scan"
+scaling_curve,10000,"MAX, index edge",0.139600015245378,10000,4,ms,3,scaling_curve | 10000,"scaling_curve | MAX, index edge"
+scaling_curve,30000,"MAX, index edge",0.1363999908789992,30000,4,ms,3,scaling_curve | 30000,"scaling_curve | MAX, index edge"
+scaling_curve,100000,"MAX, index edge",0.1447999966330826,100000,4,ms,3,scaling_curve | 100000,"scaling_curve | MAX, index edge"
+scaling_curve,300000,"MAX, index edge",0.1372999977320432,300000,4,ms,3,scaling_curve | 300000,"scaling_curve | MAX, index edge"
+scaling_curve,1000000,"MAX, index edge",0.1449999981559813,1000000,4,ms,3,scaling_curve | 1000000,"scaling_curve | MAX, index edge"
+scaling_curve,3000000,"MAX, index edge",0.1392000121995806,3000000,4,ms,3,scaling_curve | 3000000,"scaling_curve | MAX, index edge"
+scaling_curve,10000,First row (LIMIT 1),0.1770000089891255,10000,5,ms,3,scaling_curve | 10000,scaling_curve | First row (LIMIT 1)
+scaling_curve,30000,First row (LIMIT 1),0.1367999939247965,30000,5,ms,3,scaling_curve | 30000,scaling_curve | First row (LIMIT 1)
+scaling_curve,100000,First row (LIMIT 1),0.1642000279389321,100000,5,ms,3,scaling_curve | 100000,scaling_curve | First row (LIMIT 1)
+scaling_curve,300000,First row (LIMIT 1),0.1381000038236379,300000,5,ms,3,scaling_curve | 300000,scaling_curve | First row (LIMIT 1)
+scaling_curve,1000000,First row (LIMIT 1),0.1357999863103032,1000000,5,ms,3,scaling_curve | 1000000,scaling_curve | First row (LIMIT 1)
+scaling_curve,3000000,First row (LIMIT 1),0.1526999985799193,3000000,5,ms,3,scaling_curve | 3000000,scaling_curve | First row (LIMIT 1)
+engine_ratio,Revenue by state,row store / columnar,7.195805445771632,1,1,x,4,engine_ratio | Revenue by state,engine_ratio | row store / columnar
+engine_runtime,Revenue by state,SQLite (row store),150.14119999250397,1,1,ms,4,engine_runtime | Revenue by state,engine_runtime | SQLite (row store)
+engine_runtime,Revenue by state,DuckDB (columnar),20.86509997025132,1,2,ms,4,engine_runtime | Revenue by state,engine_runtime | DuckDB (columnar)
+engine_ratio,Distinct payment types by date,row store / columnar,7.715807462201325,2,1,x,4,engine_ratio | Distinct payment types by date,engine_ratio | row store / columnar
+engine_runtime,Distinct payment types by date,SQLite (row store),140.8104000147432,2,1,ms,4,engine_runtime | Distinct payment types by date,engine_runtime | SQLite (row store)
+engine_runtime,Distinct payment types by date,DuckDB (columnar),18.24960001977161,2,2,ms,4,engine_runtime | Distinct payment types by date,engine_runtime | DuckDB (columnar)
+engine_ratio,Subscribers by market and channel,row store / columnar,81.84794593658457,3,1,x,4,engine_ratio | Subscribers by market and channel,engine_ratio | row store / columnar
+engine_runtime,Subscribers by market and channel,SQLite (row store),7346.524300053716,3,1,ms,4,engine_runtime | Subscribers by market and channel,engine_runtime | SQLite (row store)
+engine_runtime,Subscribers by market and channel,DuckDB (columnar),89.75819998886436,3,2,ms,4,engine_runtime | Subscribers by market and channel,engine_runtime | DuckDB (columnar)
+engine_ratio,Units by product group (two joins),row store / columnar,19.38652669379791,4,1,x,4,engine_ratio | Units by product group (two joins),engine_ratio | row store / columnar
+engine_runtime,Units by product group (two joins),SQLite (row store),1672.5881000165828,4,1,ms,4,engine_runtime | Units by product group (two joins),engine_runtime | SQLite (row store)
+engine_runtime,Units by product group (two joins),DuckDB (columnar),86.27580001484603,4,2,ms,4,engine_runtime | Units by product group (two joins),engine_runtime | DuckDB (columnar)
+rowcount_audit,Rows read,HAVING (filter late),32989.0,1,1,rows,5,rowcount_audit | Rows read,rowcount_audit | HAVING (filter late)
+rowcount_audit,Rows read,WHERE (filter early),32989.0,1,2,rows,5,rowcount_audit | Rows read,rowcount_audit | WHERE (filter early)
+rowcount_audit,Rows aggregated,HAVING (filter late),32989.0,2,1,rows,5,rowcount_audit | Rows aggregated,rowcount_audit | HAVING (filter late)
+rowcount_audit,Rows aggregated,WHERE (filter early),1876.0,2,2,rows,5,rowcount_audit | Rows aggregated,rowcount_audit | WHERE (filter early)
+rowcount_audit,Groups built,HAVING (filter late),51.0,3,1,rows,5,rowcount_audit | Groups built,rowcount_audit | HAVING (filter late)
+rowcount_audit,Groups built,WHERE (filter early),4.0,3,2,rows,5,rowcount_audit | Groups built,rowcount_audit | WHERE (filter early)
+rowcount_audit,Groups returned,HAVING (filter late),4.0,4,1,rows,5,rowcount_audit | Groups returned,rowcount_audit | HAVING (filter late)
+rowcount_audit,Groups returned,WHERE (filter early),4.0,4,2,rows,5,rowcount_audit | Groups returned,rowcount_audit | WHERE (filter early)
+perf101_speedup,A. Unnecessary join,SQLite,529.1845571417905,1,1,x,5,perf101_speedup | A. Unnecessary join,perf101_speedup | SQLite
+perf101_speedup,A. Unnecessary join,DuckDB,31.751776402587343,1,2,x,5,perf101_speedup | A. Unnecessary join,perf101_speedup | DuckDB
+perf101_speedup,B. Filter after grouping,SQLite,3.0299156104922425,2,1,x,5,perf101_speedup | B. Filter after grouping,perf101_speedup | SQLite
+perf101_speedup,B. Filter after grouping,DuckDB,1.166120149051169,2,2,x,5,perf101_speedup | B. Filter after grouping,perf101_speedup | DuckDB
+perf101_speedup,C. DISTINCT on unique rows,SQLite,1.3375937731029028,3,1,x,5,perf101_speedup | C. DISTINCT on unique rows,perf101_speedup | SQLite
+perf101_speedup,C. DISTINCT on unique rows,DuckDB,1.0374908779333472,3,2,x,5,perf101_speedup | C. DISTINCT on unique rows,perf101_speedup | DuckDB
+perf101_speedup,D. UNION of disjoint sets,SQLite,1.198494289546686,4,1,x,5,perf101_speedup | D. UNION of disjoint sets,perf101_speedup | SQLite
+perf101_speedup,D. UNION of disjoint sets,DuckDB,1.3226878806651363,4,2,x,5,perf101_speedup | D. UNION of disjoint sets,perf101_speedup | DuckDB
+perf101_speedup,E. More columns than needed,SQLite,2.9125461560843884,5,1,x,5,perf101_speedup | E. More columns than needed,perf101_speedup | SQLite
+perf101_speedup,E. More columns than needed,DuckDB,1.803866983091029,5,2,x,5,perf101_speedup | E. More columns than needed,perf101_speedup | DuckDB
+price_band_share,Free (0),share of lines,0.1568158536031075,1,1,share,6,price_band_share | Free (0),price_band_share | share of lines
+price_band_share,0.01-9.99,share of lines,0.0605558410863689,2,1,share,6,price_band_share | 0.01-9.99,price_band_share | share of lines
+price_band_share,10-24.99,share of lines,0.4370859074810238,3,1,share,6,price_band_share | 10-24.99,price_band_share | share of lines
+price_band_share,25-49.99,share of lines,0.189799906998535,4,1,share,6,price_band_share | 25-49.99,price_band_share | share of lines
+price_band_share,50-99.99,share of lines,0.0406549261057909,5,1,share,6,price_band_share | 50-99.99,price_band_share | share of lines
+price_band_share,100-199.99,share of lines,0.0717649650195617,6,1,share,6,price_band_share | 100-199.99,price_band_share | share of lines
+price_band_share,200-499.99,share of lines,0.0351342752353881,7,1,share,6,price_band_share | 200-499.99,price_band_share | share of lines
+price_band_share,500 and over,share of lines,0.0081883244702237,8,1,share,6,price_band_share | 500 and over,price_band_share | share of lines
+selectivity_ladder,0.0003%,Table scan,25.281400012318045,1,1,ms,6,selectivity_ladder | 0.0003%,selectivity_ladder | Table scan
+selectivity_ladder,0.0003%,Index seek + row lookup,0.1453000004403293,1,2,ms,6,selectivity_ladder | 0.0003%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,0.0003%,index speed-up,173.99449370752353,1,1,x,6,selectivity_speedup | 0.0003%,selectivity_speedup | index speed-up
+selectivity_ladder,0.0035%,Table scan,25.19480005139485,2,1,ms,6,selectivity_ladder | 0.0035%,selectivity_ladder | Table scan
+selectivity_ladder,0.0035%,Index seek + row lookup,0.1642000279389321,2,2,ms,6,selectivity_ladder | 0.0035%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,0.0035%,index speed-up,153.4396818785261,2,1,x,6,selectivity_speedup | 0.0035%,selectivity_speedup | index speed-up
+selectivity_ladder,0.0350%,Table scan,27.192600013222545,3,1,ms,6,selectivity_ladder | 0.0350%,selectivity_ladder | Table scan
+selectivity_ladder,0.0350%,Index seek + row lookup,0.4053000011481344,3,2,ms,6,selectivity_ladder | 0.0350%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,0.0350%,index speed-up,67.09252389881891,3,1,x,6,selectivity_speedup | 0.0350%,selectivity_speedup | index speed-up
+selectivity_ladder,0.3367%,Table scan,27.933000004850328,4,1,ms,6,selectivity_ladder | 0.3367%,selectivity_ladder | Table scan
+selectivity_ladder,0.3367%,Index seek + row lookup,2.845300012268126,4,2,ms,6,selectivity_ladder | 0.3367%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,0.3367%,index speed-up,9.817242429413827,4,1,x,6,selectivity_speedup | 0.3367%,selectivity_speedup | index speed-up
+selectivity_ladder,1.7177%,Table scan,37.65000001294538,5,1,ms,6,selectivity_ladder | 1.7177%,selectivity_ladder | Table scan
+selectivity_ladder,1.7177%,Index seek + row lookup,14.03830002527684,5,2,ms,6,selectivity_ladder | 1.7177%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,1.7177%,index speed-up,2.6819486650915136,5,1,x,6,selectivity_speedup | 1.7177%,selectivity_speedup | index speed-up
+selectivity_ladder,3.1110%,Table scan,48.40889998013154,6,1,ms,6,selectivity_ladder | 3.1110%,selectivity_ladder | Table scan
+selectivity_ladder,3.1110%,Index seek + row lookup,26.30289999069646,6,2,ms,6,selectivity_ladder | 3.1110%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,3.1110%,index speed-up,1.840439647234873,6,1,x,6,selectivity_speedup | 3.1110%,selectivity_speedup | index speed-up
+selectivity_ladder,15.6816%,Table scan,131.20840000919998,7,1,ms,6,selectivity_ladder | 15.6816%,selectivity_ladder | Table scan
+selectivity_ladder,15.6816%,Index seek + row lookup,122.99599999096245,7,2,ms,6,selectivity_ladder | 15.6816%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,15.6816%,index speed-up,1.066769651198746,7,1,x,6,selectivity_speedup | 15.6816%,selectivity_speedup | index speed-up
+selectivity_ladder,31.1681%,Table scan,248.6957000219263,8,1,ms,6,selectivity_ladder | 31.1681%,selectivity_ladder | Table scan
+selectivity_ladder,31.1681%,Index seek + row lookup,338.45159999327734,8,2,ms,6,selectivity_ladder | 31.1681%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,31.1681%,index speed-up,0.7348043266064221,8,1,x,6,selectivity_speedup | 31.1681%,selectivity_speedup | index speed-up
+selectivity_ladder,50.0862%,Table scan,387.1868000132963,9,1,ms,6,selectivity_ladder | 50.0862%,selectivity_ladder | Table scan
+selectivity_ladder,50.0862%,Index seek + row lookup,447.4383000051603,9,2,ms,6,selectivity_ladder | 50.0862%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,50.0862%,index speed-up,0.8653412101932957,9,1,x,6,selectivity_speedup | 50.0862%,selectivity_speedup | index speed-up
+selectivity_ladder,75.1483%,Table scan,564.3382000271231,10,1,ms,6,selectivity_ladder | 75.1483%,selectivity_ladder | Table scan
+selectivity_ladder,75.1483%,Index seek + row lookup,691.1975999828428,10,2,ms,6,selectivity_ladder | 75.1483%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,75.1483%,index speed-up,0.8164643512088747,10,1,x,6,selectivity_speedup | 75.1483%,selectivity_speedup | index speed-up
+selectivity_ladder,100.0000%,Table scan,765.1810000534169,11,1,ms,6,selectivity_ladder | 100.0000%,selectivity_ladder | Table scan
+selectivity_ladder,100.0000%,Index seek + row lookup,1261.647300038021,11,2,ms,6,selectivity_ladder | 100.0000%,selectivity_ladder | Index seek + row lookup
+selectivity_speedup,100.0000%,index speed-up,0.6064935897935638,11,1,x,6,selectivity_speedup | 100.0000%,selectivity_speedup | index speed-up
+topn_runtime,1,Scan and sort,46.23540001921356,1,1,ms,6,topn_runtime | 1,topn_runtime | Scan and sort
+topn_runtime,1,Walk the index,0.1941999653354287,1,2,ms,6,topn_runtime | 1,topn_runtime | Walk the index
+topn_runtime,10,Scan and sort,44.40940002677962,2,1,ms,6,topn_runtime | 10,topn_runtime | Scan and sort
+topn_runtime,10,Walk the index,0.1754999975673854,2,2,ms,6,topn_runtime | 10,topn_runtime | Walk the index
+topn_runtime,100,Scan and sort,40.984899969771504,3,1,ms,6,topn_runtime | 100,topn_runtime | Scan and sort
+topn_runtime,100,Walk the index,0.4287000047042966,3,2,ms,6,topn_runtime | 100,topn_runtime | Walk the index
+topn_runtime,1000,Scan and sort,53.75620000995696,4,1,ms,6,topn_runtime | 1000,topn_runtime | Scan and sort
+topn_runtime,1000,Walk the index,4.190300009213388,4,2,ms,6,topn_runtime | 1000,topn_runtime | Walk the index
+topn_runtime,10000,Scan and sort,145.14590002363548,5,1,ms,6,topn_runtime | 10000,topn_runtime | Scan and sort
+topn_runtime,10000,Walk the index,36.22680000262335,5,2,ms,6,topn_runtime | 10000,topn_runtime | Walk the index
+topn_runtime,100000,Scan and sort,722.2970000002533,6,1,ms,6,topn_runtime | 100000,topn_runtime | Scan and sort
+topn_runtime,100000,Walk the index,320.8606999833137,6,2,ms,6,topn_runtime | 100000,topn_runtime | Walk the index
+sargability_speedup,A. Date wrapped in a function,bare-column speed-up,244.6153050590508,1,1,x,7,sargability_speedup | A. Date wrapped in a function,sargability_speedup | bare-column speed-up
+sargability_speedup,B. Date arithmetic on the column (recency),bare-column speed-up,3.073718110033352,2,1,x,7,sargability_speedup | B. Date arithmetic on the column (recency),sargability_speedup | bare-column speed-up
+sargability_speedup,C. Prefix by function,bare-column speed-up,10.95557092397163,3,1,x,7,sargability_speedup | C. Prefix by function,sargability_speedup | bare-column speed-up
+sargability_speedup,D. Arithmetic on the column,bare-column speed-up,11.95099168251832,4,1,x,7,sargability_speedup | D. Arithmetic on the column,sargability_speedup | bare-column speed-up
+sargability_speedup,E. Type conversion of the column,bare-column speed-up,7.306707899128935,5,1,x,7,sargability_speedup | E. Type conversion of the column,sargability_speedup | bare-column speed-up
+thrashing_read,50,Scan and sort,38.38639997411519,1,1,ms,7,thrashing_read | 50,thrashing_read | Scan and sort
+thrashing_read,50,Index order + row lookups,0.3218000056222081,1,2,ms,7,thrashing_read | 50,thrashing_read | Index order + row lookups
+thrashing_read,5000,Scan and sort,81.98289998108521,2,1,ms,7,thrashing_read | 5000,thrashing_read | Scan and sort
+thrashing_read,5000,Index order + row lookups,15.9540000022389,2,2,ms,7,thrashing_read | 5000,thrashing_read | Index order + row lookups
+thrashing_read,50000,Scan and sort,366.248500009533,3,1,ms,7,thrashing_read | 50000,thrashing_read | Scan and sort
+thrashing_read,50000,Index order + row lookups,166.01610003272071,3,2,ms,7,thrashing_read | 50000,thrashing_read | Index order + row lookups
+thrashing_read,286017,Scan and sort,1266.8598999734968,4,1,ms,7,thrashing_read | 286017,thrashing_read | Scan and sort
+thrashing_read,286017,Index order + row lookups,980.691000004299,4,2,ms,7,thrashing_read | 286017,thrashing_read | Index order + row lookups
+index_write_cost,No index,"load 286,017 rows",37.63590002199635,1,1,ms,7,index_write_cost | No index,"index_write_cost | load 286,017 rows"
+index_write_cost,1 index (TotalPrice),"load 286,017 rows",141.4702000329271,2,1,ms,7,index_write_cost | 1 index (TotalPrice),"index_write_cost | load 286,017 rows"
+index_write_cost,"3 indexes (TotalPrice, OrderId, ProductId)","load 286,017 rows",1218.098799989093,3,1,ms,7,"index_write_cost | 3 indexes (TotalPrice, OrderId, ProductId)","index_write_cost | load 286,017 rows"
+index_design_matrix,Q1 equality + equality,No index,35.153400036506355,1,1,ms,8,index_design_matrix | Q1 equality + equality,index_design_matrix | No index
+index_design_matrix,Q1 equality + equality,(TotalPrice),14.066600007936358,1,2,ms,8,index_design_matrix | Q1 equality + equality,index_design_matrix | (TotalPrice)
+index_design_matrix,Q1 equality + equality,"(TotalPrice, NumUnits)",1.9675999647006392,1,3,ms,8,index_design_matrix | Q1 equality + equality,"index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,Q1 equality + equality,"(NumUnits, TotalPrice)",2.2127999691292644,1,4,ms,8,index_design_matrix | Q1 equality + equality,"index_design_matrix | (NumUnits, TotalPrice)"
+index_design_matrix,Q2 equality + range,No index,35.25150002678856,2,1,ms,8,index_design_matrix | Q2 equality + range,index_design_matrix | No index
+index_design_matrix,Q2 equality + range,(TotalPrice),20.935399981681257,2,2,ms,8,index_design_matrix | Q2 equality + range,index_design_matrix | (TotalPrice)
+index_design_matrix,Q2 equality + range,"(TotalPrice, NumUnits)",8.862499962560833,2,3,ms,8,index_design_matrix | Q2 equality + range,"index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,Q2 equality + range,"(NumUnits, TotalPrice)",12.194300012197344,2,4,ms,8,index_design_matrix | Q2 equality + range,"index_design_matrix | (NumUnits, TotalPrice)"
+index_design_matrix,Q3 group by price,No index,333.7578999926336,3,1,ms,8,index_design_matrix | Q3 group by price,index_design_matrix | No index
+index_design_matrix,Q3 group by price,(TotalPrice),30.86529998108745,3,2,ms,8,index_design_matrix | Q3 group by price,index_design_matrix | (TotalPrice)
+index_design_matrix,Q3 group by price,"(TotalPrice, NumUnits)",35.314799984917045,3,3,ms,8,index_design_matrix | Q3 group by price,"index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,Q3 group by price,"(NumUnits, TotalPrice)",148.32310000201687,3,4,ms,8,index_design_matrix | Q3 group by price,"index_design_matrix | (NumUnits, TotalPrice)"
+index_design_matrix,"Q4 equality, group by units",No index,68.0158999748528,4,1,ms,8,"index_design_matrix | Q4 equality, group by units",index_design_matrix | No index
+index_design_matrix,"Q4 equality, group by units",(TotalPrice),27.23760000662878,4,2,ms,8,"index_design_matrix | Q4 equality, group by units",index_design_matrix | (TotalPrice)
+index_design_matrix,"Q4 equality, group by units","(TotalPrice, NumUnits)",4.319600004237145,4,3,ms,8,"index_design_matrix | Q4 equality, group by units","index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,"Q4 equality, group by units","(NumUnits, TotalPrice)",4.992999951355159,4,4,ms,8,"index_design_matrix | Q4 equality, group by units","index_design_matrix | (NumUnits, TotalPrice)"
+index_design_matrix,"Q5 range, group by units",No index,149.82160000363365,5,1,ms,8,"index_design_matrix | Q5 range, group by units",index_design_matrix | No index
+index_design_matrix,"Q5 range, group by units",(TotalPrice),210.08390001952648,5,2,ms,8,"index_design_matrix | Q5 range, group by units",index_design_matrix | (TotalPrice)
+index_design_matrix,"Q5 range, group by units","(TotalPrice, NumUnits)",99.8830000171438,5,3,ms,8,"index_design_matrix | Q5 range, group by units","index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,"Q5 range, group by units","(NumUnits, TotalPrice)",22.77799998410046,5,4,ms,8,"index_design_matrix | Q5 range, group by units","index_design_matrix | (NumUnits, TotalPrice)"
+index_design_matrix,"Q6 equality, sort by units",No index,38.16139994887635,6,1,ms,8,"index_design_matrix | Q6 equality, sort by units",index_design_matrix | No index
+index_design_matrix,"Q6 equality, sort by units",(TotalPrice),27.252100000623614,6,2,ms,8,"index_design_matrix | Q6 equality, sort by units",index_design_matrix | (TotalPrice)
+index_design_matrix,"Q6 equality, sort by units","(TotalPrice, NumUnits)",2.925499982666224,6,3,ms,8,"index_design_matrix | Q6 equality, sort by units","index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,"Q6 equality, sort by units","(NumUnits, TotalPrice)",2.995199989527464,6,4,ms,8,"index_design_matrix | Q6 equality, sort by units","index_design_matrix | (NumUnits, TotalPrice)"
+index_design_matrix,"Q7 range, sort by units",No index,55.27819995768368,7,1,ms,8,"index_design_matrix | Q7 range, sort by units",index_design_matrix | No index
+index_design_matrix,"Q7 range, sort by units",(TotalPrice),136.73890003701672,7,2,ms,8,"index_design_matrix | Q7 range, sort by units",index_design_matrix | (TotalPrice)
+index_design_matrix,"Q7 range, sort by units","(TotalPrice, NumUnits)",36.6867000120692,7,3,ms,8,"index_design_matrix | Q7 range, sort by units","index_design_matrix | (TotalPrice, NumUnits)"
+index_design_matrix,"Q7 range, sort by units","(NumUnits, TotalPrice)",6.043099972885102,7,4,ms,8,"index_design_matrix | Q7 range, sort by units","index_design_matrix | (NumUnits, TotalPrice)"
+stop_rate_by_market,Gotham,Stop rate,0.3519503546099291,1,1,rate,8,stop_rate_by_market | Gotham,stop_rate_by_market | Stop rate
+stop_rate_by_market,Gotham,CI lower,0.332242862293406,1,2,rate,8,stop_rate_by_market | Gotham,stop_rate_by_market | CI lower
+stop_rate_by_market,Gotham,CI upper,0.3716578469264521,1,3,rate,8,stop_rate_by_market | Gotham,stop_rate_by_market | CI upper
+stop_rate_by_market,Metropolis,Stop rate,0.3395061728395062,2,1,rate,8,stop_rate_by_market | Metropolis,stop_rate_by_market | Stop rate
+stop_rate_by_market,Metropolis,CI lower,0.3119443610255141,2,2,rate,8,stop_rate_by_market | Metropolis,stop_rate_by_market | CI lower
+stop_rate_by_market,Metropolis,CI upper,0.3670679846534982,2,3,rate,8,stop_rate_by_market | Metropolis,stop_rate_by_market | CI upper
+stop_rate_by_market,Smallville,Stop rate,0.2087087087087087,3,1,rate,8,stop_rate_by_market | Smallville,stop_rate_by_market | Stop rate
+stop_rate_by_market,Smallville,CI lower,0.1778443373790171,3,2,rate,8,stop_rate_by_market | Smallville,stop_rate_by_market | CI lower
+stop_rate_by_market,Smallville,CI upper,0.2395730800384002,3,3,rate,8,stop_rate_by_market | Smallville,stop_rate_by_market | CI upper
+avg_price_by_month,2009-10,Calendars under $100,,1,1,USD,8,avg_price_by_month | 2009-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2009-10,Books under $100,14.956839945280436,1,2,USD,8,avg_price_by_month | 2009-10,avg_price_by_month | Books under $100
+avg_price_by_month,2009-11,Calendars under $100,,2,1,USD,8,avg_price_by_month | 2009-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2009-11,Books under $100,14.876506587335316,2,2,USD,8,avg_price_by_month | 2009-11,avg_price_by_month | Books under $100
+avg_price_by_month,2009-12,Calendars under $100,17.713555555555555,3,1,USD,8,avg_price_by_month | 2009-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2009-12,Books under $100,14.798796592119276,3,2,USD,8,avg_price_by_month | 2009-12,avg_price_by_month | Books under $100
+avg_price_by_month,2010-01,Calendars under $100,17.056896551724137,4,1,USD,8,avg_price_by_month | 2010-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-01,Books under $100,19.38556982343499,4,2,USD,8,avg_price_by_month | 2010-01,avg_price_by_month | Books under $100
+avg_price_by_month,2010-02,Calendars under $100,11.685714285714283,5,1,USD,8,avg_price_by_month | 2010-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-02,Books under $100,19.72151260504201,5,2,USD,8,avg_price_by_month | 2010-02,avg_price_by_month | Books under $100
+avg_price_by_month,2010-03,Calendars under $100,16.389130434782608,6,1,USD,8,avg_price_by_month | 2010-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-03,Books under $100,29.134982935153584,6,2,USD,8,avg_price_by_month | 2010-03,avg_price_by_month | Books under $100
+avg_price_by_month,2010-04,Calendars under $100,16.318181818181817,7,1,USD,8,avg_price_by_month | 2010-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-04,Books under $100,18.85,7,2,USD,8,avg_price_by_month | 2010-04,avg_price_by_month | Books under $100
+avg_price_by_month,2010-05,Calendars under $100,17.95,8,1,USD,8,avg_price_by_month | 2010-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-05,Books under $100,18.49871428571429,8,2,USD,8,avg_price_by_month | 2010-05,avg_price_by_month | Books under $100
+avg_price_by_month,2010-06,Calendars under $100,17.45138888888889,9,1,USD,8,avg_price_by_month | 2010-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-06,Books under $100,13.145405405405404,9,2,USD,8,avg_price_by_month | 2010-06,avg_price_by_month | Books under $100
+avg_price_by_month,2010-07,Calendars under $100,8.975,10,1,USD,8,avg_price_by_month | 2010-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-07,Books under $100,11.8331981981982,10,2,USD,8,avg_price_by_month | 2010-07,avg_price_by_month | Books under $100
+avg_price_by_month,2010-08,Calendars under $100,17.95,11,1,USD,8,avg_price_by_month | 2010-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-08,Books under $100,14.48951754385965,11,2,USD,8,avg_price_by_month | 2010-08,avg_price_by_month | Books under $100
+avg_price_by_month,2010-09,Calendars under $100,,12,1,USD,8,avg_price_by_month | 2010-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-09,Books under $100,21.360641471904525,12,2,USD,8,avg_price_by_month | 2010-09,avg_price_by_month | Books under $100
+avg_price_by_month,2010-10,Calendars under $100,27.28333333333333,13,1,USD,8,avg_price_by_month | 2010-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-10,Books under $100,20.57333653846154,13,2,USD,8,avg_price_by_month | 2010-10,avg_price_by_month | Books under $100
+avg_price_by_month,2010-11,Calendars under $100,30.227888888888888,14,1,USD,8,avg_price_by_month | 2010-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-11,Books under $100,15.343571217056558,14,2,USD,8,avg_price_by_month | 2010-11,avg_price_by_month | Books under $100
+avg_price_by_month,2010-12,Calendars under $100,25.00257372654156,15,1,USD,8,avg_price_by_month | 2010-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2010-12,Books under $100,14.566107257203845,15,2,USD,8,avg_price_by_month | 2010-12,avg_price_by_month | Books under $100
+avg_price_by_month,2011-01,Calendars under $100,23.83640776699029,16,1,USD,8,avg_price_by_month | 2011-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-01,Books under $100,17.26329036038676,16,2,USD,8,avg_price_by_month | 2011-01,avg_price_by_month | Books under $100
+avg_price_by_month,2011-02,Calendars under $100,18.5625,17,1,USD,8,avg_price_by_month | 2011-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-02,Books under $100,15.830529197080292,17,2,USD,8,avg_price_by_month | 2011-02,avg_price_by_month | Books under $100
+avg_price_by_month,2011-03,Calendars under $100,24.27692307692308,18,1,USD,8,avg_price_by_month | 2011-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-03,Books under $100,16.77095760233918,18,2,USD,8,avg_price_by_month | 2011-03,avg_price_by_month | Books under $100
+avg_price_by_month,2011-04,Calendars under $100,21.13888888888889,19,1,USD,8,avg_price_by_month | 2011-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-04,Books under $100,16.465905441570026,19,2,USD,8,avg_price_by_month | 2011-04,avg_price_by_month | Books under $100
+avg_price_by_month,2011-05,Calendars under $100,23.0125,20,1,USD,8,avg_price_by_month | 2011-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-05,Books under $100,16.327860169491526,20,2,USD,8,avg_price_by_month | 2011-05,avg_price_by_month | Books under $100
+avg_price_by_month,2011-06,Calendars under $100,10.891333333333334,21,1,USD,8,avg_price_by_month | 2011-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-06,Books under $100,17.663976109215017,21,2,USD,8,avg_price_by_month | 2011-06,avg_price_by_month | Books under $100
+avg_price_by_month,2011-07,Calendars under $100,14.315,22,1,USD,8,avg_price_by_month | 2011-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-07,Books under $100,18.79192368839428,22,2,USD,8,avg_price_by_month | 2011-07,avg_price_by_month | Books under $100
+avg_price_by_month,2011-08,Calendars under $100,9.178888888888888,23,1,USD,8,avg_price_by_month | 2011-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-08,Books under $100,15.997251908396947,23,2,USD,8,avg_price_by_month | 2011-08,avg_price_by_month | Books under $100
+avg_price_by_month,2011-09,Calendars under $100,20.73,24,1,USD,8,avg_price_by_month | 2011-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-09,Books under $100,16.495591397849463,24,2,USD,8,avg_price_by_month | 2011-09,avg_price_by_month | Books under $100
+avg_price_by_month,2011-10,Calendars under $100,28.64392156862745,25,1,USD,8,avg_price_by_month | 2011-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-10,Books under $100,18.68297872340425,25,2,USD,8,avg_price_by_month | 2011-10,avg_price_by_month | Books under $100
+avg_price_by_month,2011-11,Calendars under $100,25.242311435523117,26,1,USD,8,avg_price_by_month | 2011-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-11,Books under $100,17.955571370475802,26,2,USD,8,avg_price_by_month | 2011-11,avg_price_by_month | Books under $100
+avg_price_by_month,2011-12,Calendars under $100,21.508037974683543,27,1,USD,8,avg_price_by_month | 2011-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2011-12,Books under $100,15.824472265023113,27,2,USD,8,avg_price_by_month | 2011-12,avg_price_by_month | Books under $100
+avg_price_by_month,2012-01,Calendars under $100,20.641439393939397,28,1,USD,8,avg_price_by_month | 2012-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-01,Books under $100,13.415244723843736,28,2,USD,8,avg_price_by_month | 2012-01,avg_price_by_month | Books under $100
+avg_price_by_month,2012-02,Calendars under $100,20.124,29,1,USD,8,avg_price_by_month | 2012-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-02,Books under $100,14.940598591549296,29,2,USD,8,avg_price_by_month | 2012-02,avg_price_by_month | Books under $100
+avg_price_by_month,2012-03,Calendars under $100,14.098958333333334,30,1,USD,8,avg_price_by_month | 2012-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-03,Books under $100,16.186918016194333,30,2,USD,8,avg_price_by_month | 2012-03,avg_price_by_month | Books under $100
+avg_price_by_month,2012-04,Calendars under $100,16.84655172413793,31,1,USD,8,avg_price_by_month | 2012-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-04,Books under $100,16.781013953488372,31,2,USD,8,avg_price_by_month | 2012-04,avg_price_by_month | Books under $100
+avg_price_by_month,2012-05,Calendars under $100,11.597307692307693,32,1,USD,8,avg_price_by_month | 2012-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-05,Books under $100,17.3602806122449,32,2,USD,8,avg_price_by_month | 2012-05,avg_price_by_month | Books under $100
+avg_price_by_month,2012-06,Calendars under $100,14.938666666666666,33,1,USD,8,avg_price_by_month | 2012-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-06,Books under $100,17.952692307692306,33,2,USD,8,avg_price_by_month | 2012-06,avg_price_by_month | Books under $100
+avg_price_by_month,2012-07,Calendars under $100,17.756086956521738,34,1,USD,8,avg_price_by_month | 2012-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-07,Books under $100,17.614951690821258,34,2,USD,8,avg_price_by_month | 2012-07,avg_price_by_month | Books under $100
+avg_price_by_month,2012-08,Calendars under $100,25.055,35,1,USD,8,avg_price_by_month | 2012-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-08,Books under $100,17.54640287769784,35,2,USD,8,avg_price_by_month | 2012-08,avg_price_by_month | Books under $100
+avg_price_by_month,2012-09,Calendars under $100,21.343375,36,1,USD,8,avg_price_by_month | 2012-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-09,Books under $100,17.89217391304348,36,2,USD,8,avg_price_by_month | 2012-09,avg_price_by_month | Books under $100
+avg_price_by_month,2012-10,Calendars under $100,20.87805309734513,37,1,USD,8,avg_price_by_month | 2012-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-10,Books under $100,18.287033374536463,37,2,USD,8,avg_price_by_month | 2012-10,avg_price_by_month | Books under $100
+avg_price_by_month,2012-11,Calendars under $100,19.762574750830566,38,1,USD,8,avg_price_by_month | 2012-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-11,Books under $100,20.10164508758568,38,2,USD,8,avg_price_by_month | 2012-11,avg_price_by_month | Books under $100
+avg_price_by_month,2012-12,Calendars under $100,20.240152838427942,39,1,USD,8,avg_price_by_month | 2012-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2012-12,Books under $100,20.761188986232792,39,2,USD,8,avg_price_by_month | 2012-12,avg_price_by_month | Books under $100
+avg_price_by_month,2013-01,Calendars under $100,21.44855072463768,40,1,USD,8,avg_price_by_month | 2013-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-01,Books under $100,15.401669865642994,40,2,USD,8,avg_price_by_month | 2013-01,avg_price_by_month | Books under $100
+avg_price_by_month,2013-02,Calendars under $100,19.638461538461534,41,1,USD,8,avg_price_by_month | 2013-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-02,Books under $100,17.73708848715509,41,2,USD,8,avg_price_by_month | 2013-02,avg_price_by_month | Books under $100
+avg_price_by_month,2013-03,Calendars under $100,20.15105263157895,42,1,USD,8,avg_price_by_month | 2013-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-03,Books under $100,18.839538702111025,42,2,USD,8,avg_price_by_month | 2013-03,avg_price_by_month | Books under $100
+avg_price_by_month,2013-04,Calendars under $100,14.333684210526316,43,1,USD,8,avg_price_by_month | 2013-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-04,Books under $100,21.021464457509357,43,2,USD,8,avg_price_by_month | 2013-04,avg_price_by_month | Books under $100
+avg_price_by_month,2013-05,Calendars under $100,18.100555555555555,44,1,USD,8,avg_price_by_month | 2013-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-05,Books under $100,21.991981651376147,44,2,USD,8,avg_price_by_month | 2013-05,avg_price_by_month | Books under $100
+avg_price_by_month,2013-06,Calendars under $100,11.345416666666669,45,1,USD,8,avg_price_by_month | 2013-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-06,Books under $100,21.873734015345267,45,2,USD,8,avg_price_by_month | 2013-06,avg_price_by_month | Books under $100
+avg_price_by_month,2013-07,Calendars under $100,17.37625,46,1,USD,8,avg_price_by_month | 2013-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-07,Books under $100,21.062002074688795,46,2,USD,8,avg_price_by_month | 2013-07,avg_price_by_month | Books under $100
+avg_price_by_month,2013-08,Calendars under $100,25.04917525773196,47,1,USD,8,avg_price_by_month | 2013-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-08,Books under $100,22.287165668662677,47,2,USD,8,avg_price_by_month | 2013-08,avg_price_by_month | Books under $100
+avg_price_by_month,2013-09,Calendars under $100,24.14647619047619,48,1,USD,8,avg_price_by_month | 2013-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-09,Books under $100,25.295592137592138,48,2,USD,8,avg_price_by_month | 2013-09,avg_price_by_month | Books under $100
+avg_price_by_month,2013-10,Calendars under $100,22.59321167883212,49,1,USD,8,avg_price_by_month | 2013-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-10,Books under $100,22.56617206982544,49,2,USD,8,avg_price_by_month | 2013-10,avg_price_by_month | Books under $100
+avg_price_by_month,2013-11,Calendars under $100,19.42373015873016,50,1,USD,8,avg_price_by_month | 2013-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-11,Books under $100,20.07877577885037,50,2,USD,8,avg_price_by_month | 2013-11,avg_price_by_month | Books under $100
+avg_price_by_month,2013-12,Calendars under $100,20.0856592039801,51,1,USD,8,avg_price_by_month | 2013-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2013-12,Books under $100,19.21787165082109,51,2,USD,8,avg_price_by_month | 2013-12,avg_price_by_month | Books under $100
+avg_price_by_month,2014-01,Calendars under $100,20.293064516129032,52,1,USD,8,avg_price_by_month | 2014-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-01,Books under $100,17.096509747979077,52,2,USD,8,avg_price_by_month | 2014-01,avg_price_by_month | Books under $100
+avg_price_by_month,2014-02,Calendars under $100,19.52625,53,1,USD,8,avg_price_by_month | 2014-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-02,Books under $100,17.978462507876497,53,2,USD,8,avg_price_by_month | 2014-02,avg_price_by_month | Books under $100
+avg_price_by_month,2014-03,Calendars under $100,17.315135135135137,54,1,USD,8,avg_price_by_month | 2014-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-03,Books under $100,17.591968,54,2,USD,8,avg_price_by_month | 2014-03,avg_price_by_month | Books under $100
+avg_price_by_month,2014-04,Calendars under $100,15.01235294117647,55,1,USD,8,avg_price_by_month | 2014-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-04,Books under $100,19.73299059139785,55,2,USD,8,avg_price_by_month | 2014-04,avg_price_by_month | Books under $100
+avg_price_by_month,2014-05,Calendars under $100,14.916153846153849,56,1,USD,8,avg_price_by_month | 2014-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-05,Books under $100,19.29219799646435,56,2,USD,8,avg_price_by_month | 2014-05,avg_price_by_month | Books under $100
+avg_price_by_month,2014-06,Calendars under $100,15.69357142857143,57,1,USD,8,avg_price_by_month | 2014-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-06,Books under $100,19.2363130525221,57,2,USD,8,avg_price_by_month | 2014-06,avg_price_by_month | Books under $100
+avg_price_by_month,2014-07,Calendars under $100,20.32368421052632,58,1,USD,8,avg_price_by_month | 2014-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-07,Books under $100,18.961681706316654,58,2,USD,8,avg_price_by_month | 2014-07,avg_price_by_month | Books under $100
+avg_price_by_month,2014-08,Calendars under $100,25.803695652173914,59,1,USD,8,avg_price_by_month | 2014-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-08,Books under $100,19.404022589053,59,2,USD,8,avg_price_by_month | 2014-08,avg_price_by_month | Books under $100
+avg_price_by_month,2014-09,Calendars under $100,25.888110236220477,60,1,USD,8,avg_price_by_month | 2014-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-09,Books under $100,19.51116368286445,60,2,USD,8,avg_price_by_month | 2014-09,avg_price_by_month | Books under $100
+avg_price_by_month,2014-10,Calendars under $100,21.33657894736842,61,1,USD,8,avg_price_by_month | 2014-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-10,Books under $100,18.11552003601981,61,2,USD,8,avg_price_by_month | 2014-10,avg_price_by_month | Books under $100
+avg_price_by_month,2014-11,Calendars under $100,20.509082840236687,62,1,USD,8,avg_price_by_month | 2014-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-11,Books under $100,17.56742844561867,62,2,USD,8,avg_price_by_month | 2014-11,avg_price_by_month | Books under $100
+avg_price_by_month,2014-12,Calendars under $100,20.87852398523985,63,1,USD,8,avg_price_by_month | 2014-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2014-12,Books under $100,18.172527472527477,63,2,USD,8,avg_price_by_month | 2014-12,avg_price_by_month | Books under $100
+avg_price_by_month,2015-01,Calendars under $100,20.2063184079602,64,1,USD,8,avg_price_by_month | 2015-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-01,Books under $100,15.573465250965253,64,2,USD,8,avg_price_by_month | 2015-01,avg_price_by_month | Books under $100
+avg_price_by_month,2015-02,Calendars under $100,15.072539682539682,65,1,USD,8,avg_price_by_month | 2015-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-02,Books under $100,16.130751445086705,65,2,USD,8,avg_price_by_month | 2015-02,avg_price_by_month | Books under $100
+avg_price_by_month,2015-03,Calendars under $100,13.239038461538462,66,1,USD,8,avg_price_by_month | 2015-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-03,Books under $100,16.210959276018098,66,2,USD,8,avg_price_by_month | 2015-03,avg_price_by_month | Books under $100
+avg_price_by_month,2015-04,Calendars under $100,12.262647058823529,67,1,USD,8,avg_price_by_month | 2015-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-04,Books under $100,18.352285714285717,67,2,USD,8,avg_price_by_month | 2015-04,avg_price_by_month | Books under $100
+avg_price_by_month,2015-05,Calendars under $100,14.08,68,1,USD,8,avg_price_by_month | 2015-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-05,Books under $100,20.192466567607728,68,2,USD,8,avg_price_by_month | 2015-05,avg_price_by_month | Books under $100
+avg_price_by_month,2015-06,Calendars under $100,19.69304347826087,69,1,USD,8,avg_price_by_month | 2015-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-06,Books under $100,19.91890070921986,69,2,USD,8,avg_price_by_month | 2015-06,avg_price_by_month | Books under $100
+avg_price_by_month,2015-07,Calendars under $100,17.838,70,1,USD,8,avg_price_by_month | 2015-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-07,Books under $100,19.019494047619048,70,2,USD,8,avg_price_by_month | 2015-07,avg_price_by_month | Books under $100
+avg_price_by_month,2015-08,Calendars under $100,21.574857142857145,71,1,USD,8,avg_price_by_month | 2015-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-08,Books under $100,13.519467110741047,71,2,USD,8,avg_price_by_month | 2015-08,avg_price_by_month | Books under $100
+avg_price_by_month,2015-09,Calendars under $100,21.20862745098039,72,1,USD,8,avg_price_by_month | 2015-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-09,Books under $100,15.300473186119874,72,2,USD,8,avg_price_by_month | 2015-09,avg_price_by_month | Books under $100
+avg_price_by_month,2015-10,Calendars under $100,18.221466666666668,73,1,USD,8,avg_price_by_month | 2015-10,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-10,Books under $100,19.03205317577548,73,2,USD,8,avg_price_by_month | 2015-10,avg_price_by_month | Books under $100
+avg_price_by_month,2015-11,Calendars under $100,18.14767619047619,74,1,USD,8,avg_price_by_month | 2015-11,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-11,Books under $100,21.332270940429392,74,2,USD,8,avg_price_by_month | 2015-11,avg_price_by_month | Books under $100
+avg_price_by_month,2015-12,Calendars under $100,18.181421052631578,75,1,USD,8,avg_price_by_month | 2015-12,avg_price_by_month | Calendars under $100
+avg_price_by_month,2015-12,Books under $100,18.87957484725051,75,2,USD,8,avg_price_by_month | 2015-12,avg_price_by_month | Books under $100
+avg_price_by_month,2016-01,Calendars under $100,20.63602870813397,76,1,USD,8,avg_price_by_month | 2016-01,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-01,Books under $100,16.650178571428572,76,2,USD,8,avg_price_by_month | 2016-01,avg_price_by_month | Books under $100
+avg_price_by_month,2016-02,Calendars under $100,17.9265625,77,1,USD,8,avg_price_by_month | 2016-02,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-02,Books under $100,17.582791946308724,77,2,USD,8,avg_price_by_month | 2016-02,avg_price_by_month | Books under $100
+avg_price_by_month,2016-03,Calendars under $100,21.88185185185185,78,1,USD,8,avg_price_by_month | 2016-03,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-03,Books under $100,17.747966527196652,78,2,USD,8,avg_price_by_month | 2016-03,avg_price_by_month | Books under $100
+avg_price_by_month,2016-04,Calendars under $100,15.502727272727272,79,1,USD,8,avg_price_by_month | 2016-04,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-04,Books under $100,18.84938025210084,79,2,USD,8,avg_price_by_month | 2016-04,avg_price_by_month | Books under $100
+avg_price_by_month,2016-05,Calendars under $100,18.462,80,1,USD,8,avg_price_by_month | 2016-05,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-05,Books under $100,21.331633416458853,80,2,USD,8,avg_price_by_month | 2016-05,avg_price_by_month | Books under $100
+avg_price_by_month,2016-06,Calendars under $100,17.9425,81,1,USD,8,avg_price_by_month | 2016-06,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-06,Books under $100,23.1902798053528,81,2,USD,8,avg_price_by_month | 2016-06,avg_price_by_month | Books under $100
+avg_price_by_month,2016-07,Calendars under $100,7.0994117647058825,82,1,USD,8,avg_price_by_month | 2016-07,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-07,Books under $100,13.151913946587538,82,2,USD,8,avg_price_by_month | 2016-07,avg_price_by_month | Books under $100
+avg_price_by_month,2016-08,Calendars under $100,16.522727272727273,83,1,USD,8,avg_price_by_month | 2016-08,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-08,Books under $100,21.244570446735395,83,2,USD,8,avg_price_by_month | 2016-08,avg_price_by_month | Books under $100
+avg_price_by_month,2016-09,Calendars under $100,24.12333333333333,84,1,USD,8,avg_price_by_month | 2016-09,avg_price_by_month | Calendars under $100
+avg_price_by_month,2016-09,Books under $100,10.274863387978142,84,2,USD,8,avg_price_by_month | 2016-09,avg_price_by_month | Books under $100
+or_rewrite_speedup,O1 same-column OR,SQLite,1.106103824528926,1,1,x,9,or_rewrite_speedup | O1 same-column OR,or_rewrite_speedup | SQLite
+or_rewrite_speedup,O1 same-column OR,DuckDB,0.876081079480919,1,2,x,9,or_rewrite_speedup | O1 same-column OR,or_rewrite_speedup | DuckDB
+or_rewrite_speedup,O2 two-column OR,SQLite,0.9717699586136518,2,1,x,9,or_rewrite_speedup | O2 two-column OR,or_rewrite_speedup | SQLite
+or_rewrite_speedup,O2 two-column OR,DuckDB,0.6319316618497663,2,2,x,9,or_rewrite_speedup | O2 two-column OR,or_rewrite_speedup | DuckDB
+or_rewrite_speedup,O3 two-column OR across a join,SQLite,0.9873286659504616,3,1,x,9,or_rewrite_speedup | O3 two-column OR across a join,or_rewrite_speedup | SQLite
+or_rewrite_speedup,O3 two-column OR across a join,DuckDB,0.6306204744496468,3,2,x,9,or_rewrite_speedup | O3 two-column OR across a join,or_rewrite_speedup | DuckDB
+or_rewrite_speedup,O4 OR inside the join predicate,SQLite,1.1029235144513172,4,1,x,9,or_rewrite_speedup | O4 OR inside the join predicate,or_rewrite_speedup | SQLite
+or_rewrite_speedup,O4 OR inside the join predicate,DuckDB,11.955342973572272,4,2,x,9,or_rewrite_speedup | O4 OR inside the join predicate,or_rewrite_speedup | DuckDB
+or_rewrite_speedup,O5 OR of two columns in a subquery,SQLite,1.02029189047072,5,1,x,9,or_rewrite_speedup | O5 OR of two columns in a subquery,or_rewrite_speedup | SQLite
+or_rewrite_speedup,O5 OR of two columns in a subquery,DuckDB,0.7947371497751233,5,2,x,9,or_rewrite_speedup | O5 OR of two columns in a subquery,or_rewrite_speedup | DuckDB
+unrecognised_states,(empty),orders,1119.0,1,1,orders,10,unrecognised_states | (empty),unrecognised_states | orders
+unrecognised_states,ON,orders,1002.0,2,1,orders,10,unrecognised_states | ON,unrecognised_states | orders
+unrecognised_states,BC,orders,250.0,3,1,orders,10,unrecognised_states | BC,unrecognised_states | orders
+unrecognised_states,PQ,orders,199.0,4,1,orders,10,unrecognised_states | PQ,unrecognised_states | orders
+unrecognised_states,PR,orders,168.0,5,1,orders,10,unrecognised_states | PR,unrecognised_states | orders
+unrecognised_states,AB,orders,111.0,6,1,orders,10,unrecognised_states | AB,unrecognised_states | orders
+unrecognised_states,AE,orders,59.0,7,1,orders,10,unrecognised_states | AE,unrecognised_states | orders
+unrecognised_states,MB,orders,38.0,8,1,orders,10,unrecognised_states | MB,unrecognised_states | orders
+unrecognised_states,NS,orders,34.0,9,1,orders,10,unrecognised_states | NS,unrecognised_states | orders
+unrecognised_states,SK,orders,25.0,10,1,orders,10,unrecognised_states | SK,unrecognised_states | orders
+unrecognised_states,UK,orders,22.0,11,1,orders,10,unrecognised_states | UK,unrecognised_states | orders
+unrecognised_states,AP,orders,19.0,12,1,orders,10,unrecognised_states | AP,unrecognised_states | orders
+unrecognised_states,VI,orders,19.0,13,1,orders,10,unrecognised_states | VI,unrecognised_states | orders
+unrecognised_states,NF,orders,15.0,14,1,orders,10,unrecognised_states | NF,unrecognised_states | orders
+unrecognised_states,NB,orders,13.0,15,1,orders,10,unrecognised_states | NB,unrecognised_states | orders
+unrecognised_states,AA,orders,10.0,16,1,orders,10,unrecognised_states | AA,unrecognised_states | orders
+unrecognised_states,EN,orders,7.0,17,1,orders,10,unrecognised_states | EN,unrecognised_states | orders
+unrecognised_states,GU,orders,5.0,18,1,orders,10,unrecognised_states | GU,unrecognised_states | orders
+unrecognised_states,NT,orders,4.0,19,1,orders,10,unrecognised_states | NT,unrecognised_states | orders
+unrecognised_states,QL,orders,4.0,20,1,orders,10,unrecognised_states | QL,unrecognised_states | orders
+unrecognised_states,KW,orders,3.0,21,1,orders,10,unrecognised_states | KW,unrecognised_states | orders
+unrecognised_states,PE,orders,3.0,22,1,orders,10,unrecognised_states | PE,unrecognised_states | orders
+unrecognised_states,SP,orders,3.0,23,1,orders,10,unrecognised_states | SP,unrecognised_states | orders
+unrecognised_states,.,orders,2.0,24,1,orders,10,unrecognised_states | .,unrecognised_states | orders
+unrecognised_states,CH,orders,2.0,25,1,orders,10,unrecognised_states | CH,unrecognised_states | orders
+unrecognised_states,FR,orders,2.0,26,1,orders,10,unrecognised_states | FR,unrecognised_states | orders
+unrecognised_states,YU,orders,2.0,27,1,orders,10,unrecognised_states | YU,unrecognised_states | orders
+unrecognised_states,BD,orders,1.0,28,1,orders,10,unrecognised_states | BD,unrecognised_states | orders
+unrecognised_states,CN,orders,1.0,29,1,orders,10,unrecognised_states | CN,unrecognised_states | orders
+unrecognised_states,DF,orders,1.0,30,1,orders,10,unrecognised_states | DF,unrecognised_states | orders
+unrecognised_states,GD,orders,1.0,31,1,orders,10,unrecognised_states | GD,unrecognised_states | orders
+unrecognised_states,KM,orders,1.0,32,1,orders,10,unrecognised_states | KM,unrecognised_states | orders
+unrecognised_states,LC,orders,1.0,33,1,orders,10,unrecognised_states | LC,unrecognised_states | orders
+unrecognised_states,MG,orders,1.0,34,1,orders,10,unrecognised_states | MG,unrecognised_states | orders
+unrecognised_states,NL,orders,1.0,35,1,orders,10,unrecognised_states | NL,unrecognised_states | orders
+unrecognised_states,PC,orders,1.0,36,1,orders,10,unrecognised_states | PC,unrecognised_states | orders
+unrecognised_states,QC,orders,1.0,37,1,orders,10,unrecognised_states | QC,unrecognised_states | orders
+unrecognised_states,SO,orders,1.0,38,1,orders,10,unrecognised_states | SO,unrecognised_states | orders
+unrecognised_states,SR,orders,1.0,39,1,orders,10,unrecognised_states | SR,unrecognised_states | orders
+unrecognised_states,US,orders,1.0,40,1,orders,10,unrecognised_states | US,unrecognised_states | orders
+unrecognised_states,VC,orders,1.0,41,1,orders,10,unrecognised_states | VC,unrecognised_states | orders
+join_inflation_by_state,NY,true orders,53537.0,1,1,rows,10,join_inflation_by_state | NY,join_inflation_by_state | true orders
+join_inflation_by_state,NY,rows after join,96045378.0,1,2,rows,10,join_inflation_by_state | NY,join_inflation_by_state | rows after join
+join_inflation_by_state,CA,true orders,17839.0,2,1,rows,10,join_inflation_by_state | CA,join_inflation_by_state | true orders
+join_inflation_by_state,CA,rows after join,31450157.0,2,2,rows,10,join_inflation_by_state | CA,join_inflation_by_state | rows after join
+join_inflation_by_state,PA,true orders,7079.0,3,1,rows,10,join_inflation_by_state | PA,join_inflation_by_state | true orders
+join_inflation_by_state,PA,rows after join,12728042.0,3,2,rows,10,join_inflation_by_state | PA,join_inflation_by_state | rows after join
+join_inflation_by_state,NJ,true orders,21274.0,4,1,rows,10,join_inflation_by_state | NJ,join_inflation_by_state | true orders
+join_inflation_by_state,NJ,rows after join,12658030.0,4,2,rows,10,join_inflation_by_state | NJ,join_inflation_by_state | rows after join
+join_inflation_by_state,TX,true orders,6247.0,5,1,rows,10,join_inflation_by_state | TX,join_inflation_by_state | true orders
+join_inflation_by_state,TX,rows after join,12087945.0,5,2,rows,10,join_inflation_by_state | TX,join_inflation_by_state | rows after join
+join_inflation_by_state,FL,true orders,10185.0,6,1,rows,10,join_inflation_by_state | FL,join_inflation_by_state | true orders
+join_inflation_by_state,FL,rows after join,10011855.0,6,2,rows,10,join_inflation_by_state | FL,join_inflation_by_state | rows after join
+join_inflation_by_state,IL,true orders,5812.0,7,1,rows,10,join_inflation_by_state | IL,join_inflation_by_state | true orders
+join_inflation_by_state,IL,rows after join,8037996.0,7,2,rows,10,join_inflation_by_state | IL,join_inflation_by_state | rows after join
+join_inflation_by_state,OH,true orders,3922.0,8,1,rows,10,join_inflation_by_state | OH,join_inflation_by_state | true orders
+join_inflation_by_state,OH,rows after join,4694634.0,8,2,rows,10,join_inflation_by_state | OH,join_inflation_by_state | rows after join
+join_inflation_by_state,MI,true orders,3807.0,9,1,rows,10,join_inflation_by_state | MI,join_inflation_by_state | true orders
+join_inflation_by_state,MI,rows after join,3757509.0,9,2,rows,10,join_inflation_by_state | MI,join_inflation_by_state | rows after join
+join_inflation_by_state,VA,true orders,4174.0,10,1,rows,10,join_inflation_by_state | VA,join_inflation_by_state | true orders
+join_inflation_by_state,VA,rows after join,3739904.0,10,2,rows,10,join_inflation_by_state | VA,join_inflation_by_state | rows after join
+join_inflation_by_state,MA,true orders,6942.0,11,1,rows,10,join_inflation_by_state | MA,join_inflation_by_state | true orders
+join_inflation_by_state,MA,rows after join,3727854.0,11,2,rows,10,join_inflation_by_state | MA,join_inflation_by_state | rows after join
+join_inflation_by_state,CT,true orders,9369.0,12,1,rows,10,join_inflation_by_state | CT,join_inflation_by_state | true orders
+join_inflation_by_state,CT,rows after join,2642058.0,12,2,rows,10,join_inflation_by_state | CT,join_inflation_by_state | rows after join
+join_inflation_by_state,GA,true orders,2865.0,13,1,rows,10,join_inflation_by_state | GA,join_inflation_by_state | true orders
+join_inflation_by_state,GA,rows after join,2105775.0,13,2,rows,10,join_inflation_by_state | GA,join_inflation_by_state | rows after join
+join_inflation_by_state,NC,true orders,2438.0,14,1,rows,10,join_inflation_by_state | NC,join_inflation_by_state | true orders
+join_inflation_by_state,NC,rows after join,1969904.0,14,2,rows,10,join_inflation_by_state | NC,join_inflation_by_state | rows after join
+join_inflation_by_state,MD,true orders,3963.0,15,1,rows,10,join_inflation_by_state | MD,join_inflation_by_state | true orders
+join_inflation_by_state,MD,rows after join,1854684.0,15,2,rows,10,join_inflation_by_state | MD,join_inflation_by_state | rows after join
+states_without_product,12820,states with no order,21.0,1,1,states,10,states_without_product | 12820,states_without_product | states with no order
+states_without_product,11168,states with no order,30.0,2,1,states,10,states_without_product | 11168,states_without_product | states with no order
+states_without_product,12139,states with no order,34.0,3,1,states,10,states_without_product | 12139,states_without_product | states with no order
+states_without_product,11009,states with no order,28.0,4,1,states,10,states_without_product | 11009,states_without_product | states with no order
+states_without_product,11196,states with no order,44.0,5,1,states,10,states_without_product | 11196,states_without_product | states with no order
+states_without_product,12510,states with no order,43.0,6,1,states,10,states_without_product | 12510,states_without_product | states with no order
+states_without_product,11088,states with no order,39.0,7,1,states,10,states_without_product | 11088,states_without_product | states with no order
+states_without_product,13629,states with no order,33.0,8,1,states,10,states_without_product | 13629,states_without_product | states with no order
+states_without_product,13190,states with no order,29.0,9,1,states,10,states_without_product | 13190,states_without_product | states with no order
+states_without_product,10834,states with no order,32.0,10,1,states,10,states_without_product | 10834,states_without_product | states with no order
+rewrite_speedup,unrecognised states: NOT IN on every order,SQLite,0.1650137705107779,1,1,x,10,rewrite_speedup | unrecognised states: NOT IN on every order,rewrite_speedup | SQLite
+rewrite_speedup,unrecognised states: NOT IN on every order,DuckDB,1.7649375913132244,1,2,x,10,rewrite_speedup | unrecognised states: NOT IN on every order,rewrite_speedup | DuckDB
+rewrite_speedup,per-order absence test (as printed): COUNT(*) = 0 per order,SQLite,1.039546723625462,3,1,x,10,rewrite_speedup | per-order absence test (as printed): COUNT(*) = 0 per order,rewrite_speedup | SQLite
+rewrite_speedup,per-order absence test (as printed): COUNT(*) = 0 per order,DuckDB,1.5517957267314335,3,2,x,10,rewrite_speedup | per-order absence test (as printed): COUNT(*) = 0 per order,rewrite_speedup | DuckDB
+rewrite_speedup,"per-state absence test (as asked): Join, HAVING COUNT(match) = 0",SQLite,1.0282151876667884,5,1,x,10,"rewrite_speedup | per-state absence test (as asked): Join, HAVING COUNT(match) = 0",rewrite_speedup | SQLite
+rewrite_speedup,"per-state absence test (as asked): Join, HAVING COUNT(match) = 0",DuckDB,0.920314233504264,5,2,x,10,"rewrite_speedup | per-state absence test (as asked): Join, HAVING COUNT(match) = 0",rewrite_speedup | DuckDB
+rewrite_speedup,"orders and ZIP codes per state: Join, then COUNT (wrong counts)",DuckDB,551.9052238501987,7,2,x,10,"rewrite_speedup | orders and ZIP codes per state: Join, then COUNT (wrong counts)",rewrite_speedup | DuckDB
+rewrite_speedup,"orders and ZIP codes per state: Join, then COUNT(DISTINCT)",DuckDB,2791.0360147608108,8,2,x,10,"rewrite_speedup | orders and ZIP codes per state: Join, then COUNT(DISTINCT)",rewrite_speedup | DuckDB
+window_share_speedup,ZIP share of state population,SQLite,0.826784218869818,1,1,x,11,window_share_speedup | ZIP share of state population,window_share_speedup | SQLite
+window_share_speedup,ZIP share of state population,DuckDB,1.0509580897546964,1,2,x,11,window_share_speedup | ZIP share of state population,window_share_speedup | DuckDB
+window_share_speedup,Order line share of order total,SQLite,0.9828357500587264,2,1,x,11,window_share_speedup | Order line share of order total,window_share_speedup | SQLite
+window_share_speedup,Order line share of order total,DuckDB,0.978438160091191,2,2,x,11,window_share_speedup | Order line share of order total,window_share_speedup | DuckDB
+zip_concentration,AK,Gini,0.8177743933037845,1,1,,11,zip_concentration | AK,zip_concentration | Gini
+zip_concentration,AK,Top ZIP share,0.0739611159119633,1,2,,11,zip_concentration | AK,zip_concentration | Top ZIP share
+zip_concentration,AK,Top 10 ZIP share,0.4619659912008355,1,3,,11,zip_concentration | AK,zip_concentration | Top 10 ZIP share
+zip_concentration,WY,Gini,0.7893003422362433,2,1,,11,zip_concentration | WY,zip_concentration | Gini
+zip_concentration,WY,Top ZIP share,0.063266397644546,2,2,,11,zip_concentration | WY,zip_concentration | Top ZIP share
+zip_concentration,WY,Top 10 ZIP share,0.4552746282288429,2,3,,11,zip_concentration | WY,zip_concentration | Top 10 ZIP share
+zip_concentration,NM,Gini,0.7855364586355686,3,1,,11,zip_concentration | NM,zip_concentration | Gini
+zip_concentration,NM,Top ZIP share,0.0362470408292497,3,2,,11,zip_concentration | NM,zip_concentration | Top ZIP share
+zip_concentration,NM,Top 10 ZIP share,0.2648289769793564,3,3,,11,zip_concentration | NM,zip_concentration | Top 10 ZIP share
+zip_concentration,MT,Gini,0.78207341356925,4,1,,11,zip_concentration | MT,zip_concentration | Gini
+zip_concentration,MT,Top ZIP share,0.0498073739608332,4,2,,11,zip_concentration | MT,zip_concentration | Top ZIP share
+zip_concentration,MT,Top 10 ZIP share,0.3515911949875869,4,3,,11,zip_concentration | MT,zip_concentration | Top 10 ZIP share
+zip_concentration,ND,Gini,0.7762116887588201,5,1,,11,zip_concentration | ND,zip_concentration | Gini
+zip_concentration,ND,Top ZIP share,0.0702307569324782,5,2,,11,zip_concentration | ND,zip_concentration | Top ZIP share
+zip_concentration,ND,Top 10 ZIP share,0.4429517583595355,5,3,,11,zip_concentration | ND,zip_concentration | Top 10 ZIP share
+zip_concentration,NE,Gini,0.7421363611621125,6,1,,11,zip_concentration | NE,zip_concentration | Gini
+zip_concentration,NE,Top ZIP share,0.0213208474277641,6,2,,11,zip_concentration | NE,zip_concentration | Top ZIP share
+zip_concentration,NE,Top 10 ZIP share,0.1722723377804431,6,3,,11,zip_concentration | NE,zip_concentration | Top 10 ZIP share
+zip_concentration,ID,Gini,0.7408163263244889,7,1,,11,zip_concentration | ID,zip_concentration | Gini
+zip_concentration,ID,Top ZIP share,0.0334455182201529,7,2,,11,zip_concentration | ID,zip_concentration | Top ZIP share
+zip_concentration,ID,Top 10 ZIP share,0.2722889290491214,7,3,,11,zip_concentration | ID,zip_concentration | Top 10 ZIP share
+zip_concentration,SD,Gini,0.7366710307758759,8,1,,11,zip_concentration | SD,zip_concentration | Gini
+zip_concentration,SD,Top ZIP share,0.053369002577111,8,2,,11,zip_concentration | SD,zip_concentration | Top ZIP share
+zip_concentration,SD,Top 10 ZIP share,0.363685293302699,8,3,,11,zip_concentration | SD,zip_concentration | Top 10 ZIP share
+zip_concentration,KS,Gini,0.7289336216701231,9,1,,11,zip_concentration | KS,zip_concentration | Gini
+zip_concentration,KS,Top ZIP share,0.0262765274665151,9,2,,11,zip_concentration | KS,zip_concentration | Top ZIP share
+zip_concentration,KS,Top 10 ZIP share,0.1526480996320963,9,3,,11,zip_concentration | KS,zip_concentration | Top 10 ZIP share
+zip_concentration,DC,Gini,0.7269242481917353,10,1,,11,zip_concentration | DC,zip_concentration | Gini
+zip_concentration,DC,Top ZIP share,0.098024131709145,10,2,,11,zip_concentration | DC,zip_concentration | Top ZIP share
+zip_concentration,DC,Top 10 ZIP share,0.7128759126979543,10,3,,11,zip_concentration | DC,zip_concentration | Top 10 ZIP share
+zip_concentration,IL,Gini,0.707172001978131,11,1,,11,zip_concentration | IL,zip_concentration | Gini
+zip_concentration,IL,Top ZIP share,0.0087253855044734,11,2,,11,zip_concentration | IL,zip_concentration | Top ZIP share
+zip_concentration,IL,Top 10 ZIP share,0.0694955319956275,11,3,,11,zip_concentration | IL,zip_concentration | Top 10 ZIP share
+zip_concentration,UT,Gini,0.7069291439306004,12,1,,11,zip_concentration | UT,zip_concentration | Gini
+zip_concentration,UT,Top ZIP share,0.0239047815348788,12,2,,11,zip_concentration | UT,zip_concentration | Top ZIP share
+zip_concentration,UT,Top 10 ZIP share,0.1888404334949718,12,3,,11,zip_concentration | UT,zip_concentration | Top 10 ZIP share
+zip_concentration,AR,Gini,0.7062911635673857,13,1,,11,zip_concentration | AR,zip_concentration | Gini
+zip_concentration,AR,Top ZIP share,0.0187400541827379,13,2,,11,zip_concentration | AR,zip_concentration | Top ZIP share
+zip_concentration,AR,Top 10 ZIP share,0.1459223906513004,13,3,,11,zip_concentration | AR,zip_concentration | Top 10 ZIP share
+zip_concentration,IA,Gini,0.7027710357915874,14,1,,11,zip_concentration | IA,zip_concentration | Gini
+zip_concentration,IA,Top ZIP share,0.0142900867935781,14,2,,11,zip_concentration | IA,zip_concentration | Top ZIP share
+zip_concentration,IA,Top 10 ZIP share,0.1246016179028936,14,3,,11,zip_concentration | IA,zip_concentration | Top 10 ZIP share
+zip_concentration,MO,Gini,0.7021751574051017,15,1,,11,zip_concentration | MO,zip_concentration | Gini
+zip_concentration,MO,Top ZIP share,0.0119081069434621,15,2,,11,zip_concentration | MO,zip_concentration | Top ZIP share
+zip_concentration,MO,Top 10 ZIP share,0.0890638343465835,15,3,,11,zip_concentration | MO,zip_concentration | Top 10 ZIP share
+zip_concentration,KY,Gini,0.701650624514182,16,1,,11,zip_concentration | KY,zip_concentration | Gini
+zip_concentration,KY,Top ZIP share,0.0127260654024506,16,2,,11,zip_concentration | KY,zip_concentration | Top ZIP share
+zip_concentration,KY,Top 10 ZIP share,0.1079090276144805,16,3,,11,zip_concentration | KY,zip_concentration | Top 10 ZIP share
+zip_concentration,NY,Gini,0.6947812775362895,17,1,,11,zip_concentration | NY,zip_concentration | Gini
+zip_concentration,NY,Top ZIP share,0.0053864643572942,17,2,,11,zip_concentration | NY,zip_concentration | Top ZIP share
+zip_concentration,NY,Top 10 ZIP share,0.0505981013803465,17,3,,11,zip_concentration | NY,zip_concentration | Top 10 ZIP share
+zip_concentration,WV,Gini,0.6939411926680207,18,1,,11,zip_concentration | WV,zip_concentration | Gini
+zip_concentration,WV,Top ZIP share,0.0236015445768221,18,2,,11,zip_concentration | WV,zip_concentration | Top ZIP share
+zip_concentration,WV,Top 10 ZIP share,0.176233080857894,18,3,,11,zip_concentration | WV,zip_concentration | Top 10 ZIP share
+zip_concentration,MN,Gini,0.6894986529909626,19,1,,11,zip_concentration | MN,zip_concentration | Gini
+zip_concentration,MN,Top ZIP share,0.0102356657483515,19,2,,11,zip_concentration | MN,zip_concentration | Top ZIP share
+zip_concentration,MN,Top 10 ZIP share,0.0889660833229342,19,3,,11,zip_concentration | MN,zip_concentration | Top 10 ZIP share
+zip_concentration,OR,Gini,0.6825120348057333,20,1,,11,zip_concentration | OR,zip_concentration | Gini
+zip_concentration,OR,Top ZIP share,0.0179933234682411,20,2,,11,zip_concentration | OR,zip_concentration | Top ZIP share
+zip_concentration,OR,Top 10 ZIP share,0.1426500675238366,20,3,,11,zip_concentration | OR,zip_concentration | Top 10 ZIP share
+zip_concentration,OK,Gini,0.6820043827171691,21,1,,11,zip_concentration | OK,zip_concentration | Gini
+zip_concentration,OK,Top ZIP share,0.0156307853512638,21,2,,11,zip_concentration | OK,zip_concentration | Top ZIP share
+zip_concentration,OK,Top 10 ZIP share,0.1245341041621984,21,3,,11,zip_concentration | OK,zip_concentration | Top 10 ZIP share
+zip_concentration,PA,Gini,0.6765452730099393,22,1,,11,zip_concentration | PA,zip_concentration | Gini
+zip_concentration,PA,Top ZIP share,0.0058870409113239,22,2,,11,zip_concentration | PA,zip_concentration | Top ZIP share
+zip_concentration,PA,Top 10 ZIP share,0.04872252165011,22,3,,11,zip_concentration | PA,zip_concentration | Top 10 ZIP share
+zip_concentration,CO,Gini,0.6753799712750317,23,1,,11,zip_concentration | CO,zip_concentration | Gini
+zip_concentration,CO,Top ZIP share,0.0139282952269527,23,2,,11,zip_concentration | CO,zip_concentration | Top ZIP share
+zip_concentration,CO,Top 10 ZIP share,0.1092270320648833,23,3,,11,zip_concentration | CO,zip_concentration | Top 10 ZIP share
+zip_concentration,VA,Gini,0.6667511561928379,24,1,,11,zip_concentration | VA,zip_concentration | Gini
+zip_concentration,VA,Top ZIP share,0.009167579032736,24,2,,11,zip_concentration | VA,zip_concentration | Top ZIP share
+zip_concentration,VA,Top 10 ZIP share,0.0772640870880706,24,3,,11,zip_concentration | VA,zip_concentration | Top 10 ZIP share
+zip_concentration,HI,Gini,0.640203449552377,25,1,,11,zip_concentration | HI,zip_concentration | Gini
+zip_concentration,HI,Top ZIP share,0.0552662669787852,25,2,,11,zip_concentration | HI,zip_concentration | Top ZIP share
+zip_concentration,HI,Top 10 ZIP share,0.4074937808663491,25,3,,11,zip_concentration | HI,zip_concentration | Top 10 ZIP share
+zip_concentration,IN,Gini,0.6365882181150927,26,1,,11,zip_concentration | IN,zip_concentration | Gini
+zip_concentration,IN,Top ZIP share,0.0103911788162308,26,2,,11,zip_concentration | IN,zip_concentration | Top ZIP share
+zip_concentration,IN,Top 10 ZIP share,0.0779659145649823,26,3,,11,zip_concentration | IN,zip_concentration | Top 10 ZIP share
+zip_concentration,WI,Gini,0.631453916519442,27,1,,11,zip_concentration | WI,zip_concentration | Gini
+zip_concentration,WI,Top ZIP share,0.0103857165012025,27,2,,11,zip_concentration | WI,zip_concentration | Top ZIP share
+zip_concentration,WI,Top 10 ZIP share,0.0808941569838694,27,3,,11,zip_concentration | WI,zip_concentration | Top 10 ZIP share
+zip_concentration,ME,Gini,0.6277196338163264,28,1,,11,zip_concentration | ME,zip_concentration | Gini
+zip_concentration,ME,Top ZIP share,0.0339257887010351,28,2,,11,zip_concentration | ME,zip_concentration | Top ZIP share
+zip_concentration,ME,Top 10 ZIP share,0.2074403926593824,28,3,,11,zip_concentration | ME,zip_concentration | Top 10 ZIP share
+zip_concentration,TX,Gini,0.6261568190570637,29,1,,11,zip_concentration | TX,zip_concentration | Gini
+zip_concentration,TX,Top ZIP share,0.0045836136980615,29,2,,11,zip_concentration | TX,zip_concentration | Top ZIP share
+zip_concentration,TX,Top 10 ZIP share,0.0344521223264451,29,3,,11,zip_concentration | TX,zip_concentration | Top 10 ZIP share
+zip_concentration,OH,Gini,0.6228553932024288,30,1,,11,zip_concentration | OH,zip_concentration | Gini
+zip_concentration,OH,Top ZIP share,0.0059068487174082,30,2,,11,zip_concentration | OH,zip_concentration | Top ZIP share
+zip_concentration,OH,Top 10 ZIP share,0.0523157592004758,30,3,,11,zip_concentration | OH,zip_concentration | Top 10 ZIP share
+zip_concentration,MD,Gini,0.6224272811558493,31,1,,11,zip_concentration | MD,zip_concentration | Gini
+zip_concentration,MD,Top ZIP share,0.0117978008758124,31,2,,11,zip_concentration | MD,zip_concentration | Top ZIP share
+zip_concentration,MD,Top 10 ZIP share,0.1046200966729669,31,3,,11,zip_concentration | MD,zip_concentration | Top 10 ZIP share
+zip_concentration,WA,Gini,0.6211557914382134,32,1,,11,zip_concentration | WA,zip_concentration | Gini
+zip_concentration,WA,Top ZIP share,0.0102519234413436,32,2,,11,zip_concentration | WA,zip_concentration | Top ZIP share
+zip_concentration,WA,Top 10 ZIP share,0.0782082001438528,32,3,,11,zip_concentration | WA,zip_concentration | Top 10 ZIP share
+zip_concentration,VT,Gini,0.6159803774235042,33,1,,11,zip_concentration | VT,zip_concentration | Gini
+zip_concentration,VT,Top ZIP share,0.0447163699963868,33,2,,11,zip_concentration | VT,zip_concentration | Top ZIP share
+zip_concentration,VT,Top 10 ZIP share,0.2838570227242933,33,3,,11,zip_concentration | VT,zip_concentration | Top 10 ZIP share
+zip_concentration,LA,Gini,0.6135996961480624,34,1,,11,zip_concentration | LA,zip_concentration | Gini
+zip_concentration,LA,Top ZIP share,0.0124320352487179,34,2,,11,zip_concentration | LA,zip_concentration | Top ZIP share
+zip_concentration,LA,Top 10 ZIP share,0.0999091227430271,34,3,,11,zip_concentration | LA,zip_concentration | Top 10 ZIP share
+zip_concentration,MS,Gini,0.6129281338097196,35,1,,11,zip_concentration | MS,zip_concentration | Gini
+zip_concentration,MS,Top ZIP share,0.0156972561309508,35,2,,11,zip_concentration | MS,zip_concentration | Top ZIP share
+zip_concentration,MS,Top 10 ZIP share,0.1355203410249282,35,3,,11,zip_concentration | MS,zip_concentration | Top 10 ZIP share
+zip_concentration,NV,Gini,0.6094384623649859,36,1,,11,zip_concentration | NV,zip_concentration | Gini
+zip_concentration,NV,Top ZIP share,0.026723795563648,36,2,,11,zip_concentration | NV,zip_concentration | Top ZIP share
+zip_concentration,NV,Top 10 ZIP share,0.2187953676634271,36,3,,11,zip_concentration | NV,zip_concentration | Top 10 ZIP share
+zip_concentration,TN,Gini,0.6060996017368195,37,1,,11,zip_concentration | TN,zip_concentration | Gini
+zip_concentration,TN,Top ZIP share,0.0125887957307466,37,2,,11,zip_concentration | TN,zip_concentration | Top ZIP share
+zip_concentration,TN,Top 10 ZIP share,0.0924436660725944,37,3,,11,zip_concentration | TN,zip_concentration | Top 10 ZIP share
+zip_concentration,MI,Gini,0.5966357441483305,38,1,,11,zip_concentration | MI,zip_concentration | Gini
+zip_concentration,MI,Top ZIP share,0.0063569320982533,38,2,,11,zip_concentration | MI,zip_concentration | Top ZIP share
+zip_concentration,MI,Top 10 ZIP share,0.0533121044914904,38,3,,11,zip_concentration | MI,zip_concentration | Top 10 ZIP share
+zip_concentration,GA,Gini,0.5948864301942184,39,1,,11,zip_concentration | GA,zip_concentration | Gini
+zip_concentration,GA,Top ZIP share,0.0084121184494961,39,2,,11,zip_concentration | GA,zip_concentration | Top ZIP share
+zip_concentration,GA,Top 10 ZIP share,0.0697885883389277,39,3,,11,zip_concentration | GA,zip_concentration | Top 10 ZIP share
+zip_concentration,NH,Gini,0.5907794467811787,40,1,,11,zip_concentration | NH,zip_concentration | Gini
+zip_concentration,NH,Top ZIP share,0.0279156186292353,40,2,,11,zip_concentration | NH,zip_concentration | Top ZIP share
+zip_concentration,NH,Top 10 ZIP share,0.2339477602991024,40,3,,11,zip_concentration | NH,zip_concentration | Top 10 ZIP share
+zip_concentration,NC,Gini,0.5866504001048262,41,1,,11,zip_concentration | NC,zip_concentration | Gini
+zip_concentration,NC,Top ZIP share,0.0076224398073062,41,2,,11,zip_concentration | NC,zip_concentration | Top ZIP share
+zip_concentration,NC,Top 10 ZIP share,0.0610174478211938,41,3,,11,zip_concentration | NC,zip_concentration | Top 10 ZIP share
+zip_concentration,SC,Gini,0.577250259947081,42,1,,11,zip_concentration | SC,zip_concentration | Gini
+zip_concentration,SC,Top ZIP share,0.0142600420572868,42,2,,11,zip_concentration | SC,zip_concentration | Top ZIP share
+zip_concentration,SC,Top 10 ZIP share,0.1112790369455793,42,3,,11,zip_concentration | SC,zip_concentration | Top 10 ZIP share
+zip_concentration,AZ,Gini,0.5754676184308485,43,1,,11,zip_concentration | AZ,zip_concentration | Gini
+zip_concentration,AZ,Top ZIP share,0.0115522271130768,43,2,,11,zip_concentration | AZ,zip_concentration | Top ZIP share
+zip_concentration,AZ,Top 10 ZIP share,0.0978203851127013,43,3,,11,zip_concentration | AZ,zip_concentration | Top 10 ZIP share
+zip_concentration,AL,Gini,0.5733270354059208,44,1,,11,zip_concentration | AL,zip_concentration | Gini
+zip_concentration,AL,Top ZIP share,0.0106712400253452,44,2,,11,zip_concentration | AL,zip_concentration | Top ZIP share
+zip_concentration,AL,Top 10 ZIP share,0.0903602566590325,44,3,,11,zip_concentration | AL,zip_concentration | Top 10 ZIP share
+zip_concentration,DE,Gini,0.5564633154474348,45,1,,11,zip_concentration | DE,zip_concentration | Gini
+zip_concentration,DE,Top ZIP share,0.0678734539750325,45,2,,11,zip_concentration | DE,zip_concentration | Top ZIP share
+zip_concentration,DE,Top 10 ZIP share,0.4635769682412892,45,3,,11,zip_concentration | DE,zip_concentration | Top 10 ZIP share
+zip_concentration,CA,Gini,0.549278304690754,46,1,,11,zip_concentration | CA,zip_concentration | Gini
+zip_concentration,CA,Top ZIP share,0.0028299743439027,46,2,,11,zip_concentration | CA,zip_concentration | Top ZIP share
+zip_concentration,CA,Top 10 ZIP share,0.0258564140752279,46,3,,11,zip_concentration | CA,zip_concentration | Top 10 ZIP share
+zip_concentration,MA,Gini,0.5243575465034231,47,1,,11,zip_concentration | MA,zip_concentration | Gini
+zip_concentration,MA,Top ZIP share,0.0091859102327823,47,2,,11,zip_concentration | MA,zip_concentration | Top ZIP share
+zip_concentration,MA,Top 10 ZIP share,0.0819824006709151,47,3,,11,zip_concentration | MA,zip_concentration | Top 10 ZIP share
+zip_concentration,CT,Gini,0.5144916743536095,48,1,,11,zip_concentration | CT,zip_concentration | Gini
+zip_concentration,CT,Top ZIP share,0.0184247131959936,48,2,,11,zip_concentration | CT,zip_concentration | Top ZIP share
+zip_concentration,CT,Top 10 ZIP share,0.143168114555319,48,3,,11,zip_concentration | CT,zip_concentration | Top 10 ZIP share
+zip_concentration,NJ,Gini,0.5059752493620971,49,1,,11,zip_concentration | NJ,zip_concentration | Gini
+zip_concentration,NJ,Top ZIP share,0.0103962156378651,49,2,,11,zip_concentration | NJ,zip_concentration | Top ZIP share
+zip_concentration,NJ,Top 10 ZIP share,0.0740530366995293,49,3,,11,zip_concentration | NJ,zip_concentration | Top 10 ZIP share
+zip_concentration,RI,Gini,0.4933254723852279,50,1,,11,zip_concentration | RI,zip_concentration | Gini
+zip_concentration,RI,Top ZIP share,0.0417683717651127,50,2,,11,zip_concentration | RI,zip_concentration | Top ZIP share
+zip_concentration,RI,Top 10 ZIP share,0.3400559255314398,50,3,,11,zip_concentration | RI,zip_concentration | Top 10 ZIP share
+zip_concentration,FL,Gini,0.4268749157064975,51,1,,11,zip_concentration | FL,zip_concentration | Gini
+zip_concentration,FL,Top ZIP share,0.0039406086344116,51,2,,11,zip_concentration | FL,zip_concentration | Top ZIP share
+zip_concentration,FL,Top 10 ZIP share,0.0346764346117797,51,3,,11,zip_concentration | FL,zip_concentration | Top 10 ZIP share
+zip_lorenz,0.00,Cumulative population share,0.0,1,1,,11,zip_lorenz | 0.00,zip_lorenz | Cumulative population share
+zip_lorenz,0.01,Cumulative population share,0.0,2,1,,11,zip_lorenz | 0.01,zip_lorenz | Cumulative population share
+zip_lorenz,0.02,Cumulative population share,2.142612886993703e-05,3,1,,11,zip_lorenz | 0.02,zip_lorenz | Cumulative population share
+zip_lorenz,0.03,Cumulative population share,7.19969107140799e-05,4,1,,11,zip_lorenz | 0.03,zip_lorenz | Cumulative population share
+zip_lorenz,0.04,Cumulative population share,0.0001487774902647,5,1,,11,zip_lorenz | 0.04,zip_lorenz | Cumulative population share
+zip_lorenz,0.05,Cumulative population share,0.0002492320449109,6,1,,11,zip_lorenz | 0.05,zip_lorenz | Cumulative population share
+zip_lorenz,0.06,Cumulative population share,0.0003728429806107,7,1,,11,zip_lorenz | 0.06,zip_lorenz | Cumulative population share
+zip_lorenz,0.07,Cumulative population share,0.0005194291394492,8,1,,11,zip_lorenz | 0.07,zip_lorenz | Cumulative population share
+zip_lorenz,0.08,Cumulative population share,0.0006889412205939,9,1,,11,zip_lorenz | 0.08,zip_lorenz | Cumulative population share
+zip_lorenz,0.09,Cumulative population share,0.0008817470716607,10,1,,11,zip_lorenz | 0.09,zip_lorenz | Cumulative population share
+zip_lorenz,0.10,Cumulative population share,0.0010993865672745,11,1,,11,zip_lorenz | 0.10,zip_lorenz | Cumulative population share
+zip_lorenz,0.11,Cumulative population share,0.0013452617236756,12,1,,11,zip_lorenz | 0.11,zip_lorenz | Cumulative population share
+zip_lorenz,0.12,Cumulative population share,0.0016183297182678,13,1,,11,zip_lorenz | 0.12,zip_lorenz | Cumulative population share
+zip_lorenz,0.13,Cumulative population share,0.0019178088869984,14,1,,11,zip_lorenz | 0.13,zip_lorenz | Cumulative population share
+zip_lorenz,0.14,Cumulative population share,0.0022441234305347,15,1,,11,zip_lorenz | 0.14,zip_lorenz | Cumulative population share
+zip_lorenz,0.15,Cumulative population share,0.0026006700274285,16,1,,11,zip_lorenz | 0.15,zip_lorenz | Cumulative population share
+zip_lorenz,0.16,Cumulative population share,0.0029894571690105,17,1,,11,zip_lorenz | 0.16,zip_lorenz | Cumulative population share
+zip_lorenz,0.17,Cumulative population share,0.0034142858718284,18,1,,11,zip_lorenz | 0.17,zip_lorenz | Cumulative population share
+zip_lorenz,0.18,Cumulative population share,0.0038742916244332,19,1,,11,zip_lorenz | 0.18,zip_lorenz | Cumulative population share
+zip_lorenz,0.19,Cumulative population share,0.0043719436092031,20,1,,11,zip_lorenz | 0.19,zip_lorenz | Cumulative population share
+zip_lorenz,0.20,Cumulative population share,0.0049053771936011,21,1,,11,zip_lorenz | 0.20,zip_lorenz | Cumulative population share
+zip_lorenz,0.21,Cumulative population share,0.0054769373697848,22,1,,11,zip_lorenz | 0.21,zip_lorenz | Cumulative population share
+zip_lorenz,0.22,Cumulative population share,0.0060881849102386,23,1,,11,zip_lorenz | 0.22,zip_lorenz | Cumulative population share
+zip_lorenz,0.23,Cumulative population share,0.0067403314379158,24,1,,11,zip_lorenz | 0.23,zip_lorenz | Cumulative population share
+zip_lorenz,0.24,Cumulative population share,0.0074353199361512,25,1,,11,zip_lorenz | 0.24,zip_lorenz | Cumulative population share
+zip_lorenz,0.25,Cumulative population share,0.0081734213330764,26,1,,11,zip_lorenz | 0.25,zip_lorenz | Cumulative population share
+zip_lorenz,0.26,Cumulative population share,0.0089639434900012,27,1,,11,zip_lorenz | 0.26,zip_lorenz | Cumulative population share
+zip_lorenz,0.27,Cumulative population share,0.0098072891597895,28,1,,11,zip_lorenz | 0.27,zip_lorenz | Cumulative population share
+zip_lorenz,0.28,Cumulative population share,0.0107022751871604,29,1,,11,zip_lorenz | 0.28,zip_lorenz | Cumulative population share
+zip_lorenz,0.29,Cumulative population share,0.0116523557683036,30,1,,11,zip_lorenz | 0.29,zip_lorenz | Cumulative population share
+zip_lorenz,0.30,Cumulative population share,0.0126596246681684,31,1,,11,zip_lorenz | 0.30,zip_lorenz | Cumulative population share
+zip_lorenz,0.31,Cumulative population share,0.0137223801022435,32,1,,11,zip_lorenz | 0.31,zip_lorenz | Cumulative population share
+zip_lorenz,0.32,Cumulative population share,0.014843833418064,33,1,,11,zip_lorenz | 0.32,zip_lorenz | Cumulative population share
+zip_lorenz,0.33,Cumulative population share,0.0160261759794057,34,1,,11,zip_lorenz | 0.33,zip_lorenz | Cumulative population share
+zip_lorenz,0.34,Cumulative population share,0.0172763996406875,35,1,,11,zip_lorenz | 0.34,zip_lorenz | Cumulative population share
+zip_lorenz,0.35,Cumulative population share,0.0185931034365853,36,1,,11,zip_lorenz | 0.35,zip_lorenz | Cumulative population share
+zip_lorenz,0.36,Cumulative population share,0.0199845923252533,37,1,,11,zip_lorenz | 0.36,zip_lorenz | Cumulative population share
+zip_lorenz,0.37,Cumulative population share,0.0214538331557408,38,1,,11,zip_lorenz | 0.37,zip_lorenz | Cumulative population share
+zip_lorenz,0.38,Cumulative population share,0.0230025208544381,39,1,,11,zip_lorenz | 0.38,zip_lorenz | Cumulative population share
+zip_lorenz,0.39,Cumulative population share,0.0246280151417866,40,1,,11,zip_lorenz | 0.39,zip_lorenz | Cumulative population share
+zip_lorenz,0.40,Cumulative population share,0.0263363300400107,41,1,,11,zip_lorenz | 0.40,zip_lorenz | Cumulative population share
+zip_lorenz,0.41,Cumulative population share,0.0281332264354984,42,1,,11,zip_lorenz | 0.41,zip_lorenz | Cumulative population share
+zip_lorenz,0.42,Cumulative population share,0.0300229403825897,43,1,,11,zip_lorenz | 0.42,zip_lorenz | Cumulative population share
+zip_lorenz,0.43,Cumulative population share,0.0320124432583892,44,1,,11,zip_lorenz | 0.43,zip_lorenz | Cumulative population share
+zip_lorenz,0.44,Cumulative population share,0.0341041601527321,45,1,,11,zip_lorenz | 0.44,zip_lorenz | Cumulative population share
+zip_lorenz,0.45,Cumulative population share,0.0363121438732608,46,1,,11,zip_lorenz | 0.45,zip_lorenz | Cumulative population share
+zip_lorenz,0.46,Cumulative population share,0.0386351340784826,47,1,,11,zip_lorenz | 0.46,zip_lorenz | Cumulative population share
+zip_lorenz,0.47,Cumulative population share,0.0410860990224237,48,1,,11,zip_lorenz | 0.47,zip_lorenz | Cumulative population share
+zip_lorenz,0.48,Cumulative population share,0.043666756923206,49,1,,11,zip_lorenz | 0.48,zip_lorenz | Cumulative population share
+zip_lorenz,0.49,Cumulative population share,0.0463895088488346,50,1,,11,zip_lorenz | 0.49,zip_lorenz | Cumulative population share
+zip_lorenz,0.50,Cumulative population share,0.0492566930627443,51,1,,11,zip_lorenz | 0.50,zip_lorenz | Cumulative population share
+zip_lorenz,0.51,Cumulative population share,0.052289284545898,52,1,,11,zip_lorenz | 0.51,zip_lorenz | Cumulative population share
+zip_lorenz,0.52,Cumulative population share,0.0555015329210724,53,1,,11,zip_lorenz | 0.52,zip_lorenz | Cumulative population share
+zip_lorenz,0.53,Cumulative population share,0.0588912674959038,54,1,,11,zip_lorenz | 0.53,zip_lorenz | Cumulative population share
+zip_lorenz,0.54,Cumulative population share,0.0624700220448802,55,1,,11,zip_lorenz | 0.54,zip_lorenz | Cumulative population share
+zip_lorenz,0.55,Cumulative population share,0.0662510594624361,56,1,,11,zip_lorenz | 0.55,zip_lorenz | Cumulative population share
+zip_lorenz,0.56,Cumulative population share,0.0702587911010794,57,1,,11,zip_lorenz | 0.56,zip_lorenz | Cumulative population share
+zip_lorenz,0.57,Cumulative population share,0.0745169235443304,58,1,,11,zip_lorenz | 0.57,zip_lorenz | Cumulative population share
+zip_lorenz,0.58,Cumulative population share,0.0790486383412529,59,1,,11,zip_lorenz | 0.58,zip_lorenz | Cumulative population share
+zip_lorenz,0.59,Cumulative population share,0.083839553753191,60,1,,11,zip_lorenz | 0.59,zip_lorenz | Cumulative population share
+zip_lorenz,0.60,Cumulative population share,0.0889226868452947,61,1,,11,zip_lorenz | 0.60,zip_lorenz | Cumulative population share
+zip_lorenz,0.61,Cumulative population share,0.0943192527298128,62,1,,11,zip_lorenz | 0.61,zip_lorenz | Cumulative population share
+zip_lorenz,0.62,Cumulative population share,0.1000325389376535,63,1,,11,zip_lorenz | 0.62,zip_lorenz | Cumulative population share
+zip_lorenz,0.63,Cumulative population share,0.1061082166731087,64,1,,11,zip_lorenz | 0.63,zip_lorenz | Cumulative population share
+zip_lorenz,0.64,Cumulative population share,0.1125681717532569,65,1,,11,zip_lorenz | 0.64,zip_lorenz | Cumulative population share
+zip_lorenz,0.65,Cumulative population share,0.1194490703782939,66,1,,11,zip_lorenz | 0.65,zip_lorenz | Cumulative population share
+zip_lorenz,0.66,Cumulative population share,0.1267792691642648,67,1,,11,zip_lorenz | 0.66,zip_lorenz | Cumulative population share
+zip_lorenz,0.67,Cumulative population share,0.1345779029482639,68,1,,11,zip_lorenz | 0.67,zip_lorenz | Cumulative population share
+zip_lorenz,0.68,Cumulative population share,0.1428976641301141,69,1,,11,zip_lorenz | 0.68,zip_lorenz | Cumulative population share
+zip_lorenz,0.69,Cumulative population share,0.1517908409010408,70,1,,11,zip_lorenz | 0.69,zip_lorenz | Cumulative population share
+zip_lorenz,0.70,Cumulative population share,0.1612918324316851,71,1,,11,zip_lorenz | 0.70,zip_lorenz | Cumulative population share
+zip_lorenz,0.71,Cumulative population share,0.1714642335610248,72,1,,11,zip_lorenz | 0.71,zip_lorenz | Cumulative population share
+zip_lorenz,0.72,Cumulative population share,0.1823015228629262,73,1,,11,zip_lorenz | 0.72,zip_lorenz | Cumulative population share
+zip_lorenz,0.73,Cumulative population share,0.1939051938003272,74,1,,11,zip_lorenz | 0.73,zip_lorenz | Cumulative population share
+zip_lorenz,0.74,Cumulative population share,0.2062691571381189,75,1,,11,zip_lorenz | 0.74,zip_lorenz | Cumulative population share
+zip_lorenz,0.75,Cumulative population share,0.2194784482073841,76,1,,11,zip_lorenz | 0.75,zip_lorenz | Cumulative population share
+zip_lorenz,0.76,Cumulative population share,0.23357826338458,77,1,,11,zip_lorenz | 0.76,zip_lorenz | Cumulative population share
+zip_lorenz,0.77,Cumulative population share,0.2485516339313291,78,1,,11,zip_lorenz | 0.77,zip_lorenz | Cumulative population share
+zip_lorenz,0.78,Cumulative population share,0.2643786167550906,79,1,,11,zip_lorenz | 0.78,zip_lorenz | Cumulative population share
+zip_lorenz,0.79,Cumulative population share,0.2812156893338967,80,1,,11,zip_lorenz | 0.79,zip_lorenz | Cumulative population share
+zip_lorenz,0.80,Cumulative population share,0.299034349057833,81,1,,11,zip_lorenz | 0.80,zip_lorenz | Cumulative population share
+zip_lorenz,0.81,Cumulative population share,0.3179510598917158,82,1,,11,zip_lorenz | 0.81,zip_lorenz | Cumulative population share
+zip_lorenz,0.82,Cumulative population share,0.3380884201955506,83,1,,11,zip_lorenz | 0.82,zip_lorenz | Cumulative population share
+zip_lorenz,0.83,Cumulative population share,0.3593737701500536,84,1,,11,zip_lorenz | 0.83,zip_lorenz | Cumulative population share
+zip_lorenz,0.84,Cumulative population share,0.3817442618367992,85,1,,11,zip_lorenz | 0.84,zip_lorenz | Cumulative population share
+zip_lorenz,0.85,Cumulative population share,0.4053606273568464,86,1,,11,zip_lorenz | 0.85,zip_lorenz | Cumulative population share
+zip_lorenz,0.86,Cumulative population share,0.4303597946612563,87,1,,11,zip_lorenz | 0.86,zip_lorenz | Cumulative population share
+zip_lorenz,0.87,Cumulative population share,0.4567129744577144,88,1,,11,zip_lorenz | 0.87,zip_lorenz | Cumulative population share
+zip_lorenz,0.88,Cumulative population share,0.4844936933737765,89,1,,11,zip_lorenz | 0.88,zip_lorenz | Cumulative population share
+zip_lorenz,0.89,Cumulative population share,0.5137074340566835,90,1,,11,zip_lorenz | 0.89,zip_lorenz | Cumulative population share
+zip_lorenz,0.90,Cumulative population share,0.5444113503081042,91,1,,11,zip_lorenz | 0.90,zip_lorenz | Cumulative population share
+zip_lorenz,0.91,Cumulative population share,0.576578875708037,92,1,,11,zip_lorenz | 0.91,zip_lorenz | Cumulative population share
+zip_lorenz,0.92,Cumulative population share,0.6103819738894578,93,1,,11,zip_lorenz | 0.92,zip_lorenz | Cumulative population share
+zip_lorenz,0.93,Cumulative population share,0.6461777517771604,94,1,,11,zip_lorenz | 0.93,zip_lorenz | Cumulative population share
+zip_lorenz,0.94,Cumulative population share,0.6841609311289081,95,1,,11,zip_lorenz | 0.94,zip_lorenz | Cumulative population share
+zip_lorenz,0.95,Cumulative population share,0.7245760360512536,96,1,,11,zip_lorenz | 0.95,zip_lorenz | Cumulative population share
+zip_lorenz,0.96,Cumulative population share,0.7677536779270232,97,1,,11,zip_lorenz | 0.96,zip_lorenz | Cumulative population share
+zip_lorenz,0.97,Cumulative population share,0.8144177012193503,98,1,,11,zip_lorenz | 0.97,zip_lorenz | Cumulative population share
+zip_lorenz,0.98,Cumulative population share,0.8657413614468247,99,1,,11,zip_lorenz | 0.98,zip_lorenz | Cumulative population share
+zip_lorenz,0.99,Cumulative population share,0.9239493915761292,100,1,,11,zip_lorenz | 0.99,zip_lorenz | Cumulative population share
+zip_lorenz,1.00,Cumulative population share,1.0,101,1,,11,zip_lorenz | 1.00,zip_lorenz | Cumulative population share
+zip_outliers,58103 Fargo ND,times the average ZIP share,26.89837990513918,1,1,x,11,zip_outliers | 58103 Fargo ND,zip_outliers | times the average ZIP share
+zip_outliers,58201 Grand Forks ND,times the average ZIP share,20.136081158699422,2,1,x,11,zip_outliers | 58201 Grand Forks ND,zip_outliers | times the average ZIP share
+zip_outliers,57701 Rapid City SD,times the average ZIP share,19.799899956108195,3,1,x,11,zip_outliers | 57701 Rapid City SD,zip_outliers | times the average ZIP share
+zip_outliers,66062 Olathe KS,times the average ZIP share,18.34101617162758,4,1,x,11,zip_outliers | 66062 Olathe KS,zip_outliers | times the average ZIP share
+zip_outliers,57106 Sioux Falls SD,times the average ZIP share,18.136490028713578,5,1,x,11,zip_outliers | 57106 Sioux Falls SD,zip_outliers | times the average ZIP share
+zip_outliers,59901 Kalispell MT,times the average ZIP share,17.980461999860786,6,1,x,11,zip_outliers | 59901 Kalispell MT,zip_outliers | times the average ZIP share
+zip_outliers,99654 Knik-Fairview AK,times the average ZIP share,17.60274558704727,7,1,x,11,zip_outliers | 99654 Knik-Fairview AK,zip_outliers | times the average ZIP share
+zip_outliers,58102 Fargo ND,times the average ZIP share,17.45202630285589,8,1,x,11,zip_outliers | 58102 Fargo ND,zip_outliers | times the average ZIP share
+zip_outliers,59102 Billings MT,times the average ZIP share,17.17237180709352,9,1,x,11,zip_outliers | 59102 Billings MT,zip_outliers | times the average ZIP share
+zip_outliers,26003 Wheeling WV,times the average ZIP share,16.662690471236445,10,1,x,11,zip_outliers | 26003 Wheeling WV,zip_outliers | times the average ZIP share
+pattern13_checks,W1,passed,1.0,1,1,,11,pattern13_checks | W1,pattern13_checks | passed
+pattern13_checks,W2,passed,0.0,2,1,,11,pattern13_checks | W2,pattern13_checks | passed
+active_method_scaling,3,SQLite: calendar method,2344.252199982293,3,1,ms,12,active_method_scaling | 3,active_method_scaling | SQLite: calendar method
+active_method_scaling,3,SQLite: event method,11127.090800029691,3,2,ms,12,active_method_scaling | 3,active_method_scaling | SQLite: event method
+active_method_scaling,3,DuckDB: calendar method,677.6161000016145,3,3,ms,12,active_method_scaling | 3,active_method_scaling | DuckDB: calendar method
+active_method_scaling,3,DuckDB: event method,315.46030001481995,3,4,ms,12,active_method_scaling | 3,active_method_scaling | DuckDB: event method
+active_method_scaling,7,SQLite: calendar method,5724.9068999663,7,1,ms,12,active_method_scaling | 7,active_method_scaling | SQLite: calendar method
+active_method_scaling,7,SQLite: event method,11414.82880001422,7,2,ms,12,active_method_scaling | 7,active_method_scaling | SQLite: event method
+active_method_scaling,7,DuckDB: calendar method,1044.640700041782,7,3,ms,12,active_method_scaling | 7,active_method_scaling | DuckDB: calendar method
+active_method_scaling,7,DuckDB: event method,320.840300002601,7,4,ms,12,active_method_scaling | 7,active_method_scaling | DuckDB: event method
+active_method_scaling,14,SQLite: calendar method,10561.837500019465,14,1,ms,12,active_method_scaling | 14,active_method_scaling | SQLite: calendar method
+active_method_scaling,14,SQLite: event method,12993.616499996278,14,2,ms,12,active_method_scaling | 14,active_method_scaling | SQLite: event method
+active_method_scaling,14,DuckDB: calendar method,2549.6377000235952,14,3,ms,12,active_method_scaling | 14,active_method_scaling | DuckDB: calendar method
+active_method_scaling,14,DuckDB: event method,466.89590002642944,14,4,ms,12,active_method_scaling | 14,active_method_scaling | DuckDB: event method
+subscriber_base_monthly,2000-01,Active,271471.0,1,1,subscribers,12,subscriber_base_monthly | 2000-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-01,Starts,10293.0,1,2,subscribers,12,subscriber_base_monthly | 2000-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-01,Stops,0.0,1,3,subscribers,12,subscriber_base_monthly | 2000-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-01,Net,10293.0,1,4,subscribers,12,subscriber_base_monthly | 2000-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-02,Active,280813.0,2,1,subscribers,12,subscriber_base_monthly | 2000-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-02,Starts,9342.0,2,2,subscribers,12,subscriber_base_monthly | 2000-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-02,Stops,0.0,2,3,subscribers,12,subscriber_base_monthly | 2000-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-02,Net,9342.0,2,4,subscribers,12,subscriber_base_monthly | 2000-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-03,Active,290124.0,3,1,subscribers,12,subscriber_base_monthly | 2000-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-03,Starts,9311.0,3,2,subscribers,12,subscriber_base_monthly | 2000-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-03,Stops,0.0,3,3,subscribers,12,subscriber_base_monthly | 2000-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-03,Net,9311.0,3,4,subscribers,12,subscriber_base_monthly | 2000-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-04,Active,299476.0,4,1,subscribers,12,subscriber_base_monthly | 2000-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-04,Starts,9352.0,4,2,subscribers,12,subscriber_base_monthly | 2000-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-04,Stops,0.0,4,3,subscribers,12,subscriber_base_monthly | 2000-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-04,Net,9352.0,4,4,subscribers,12,subscriber_base_monthly | 2000-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-05,Active,310009.0,5,1,subscribers,12,subscriber_base_monthly | 2000-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-05,Starts,10533.0,5,2,subscribers,12,subscriber_base_monthly | 2000-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-05,Stops,0.0,5,3,subscribers,12,subscriber_base_monthly | 2000-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-05,Net,10533.0,5,4,subscribers,12,subscriber_base_monthly | 2000-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-06,Active,320763.0,6,1,subscribers,12,subscriber_base_monthly | 2000-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-06,Starts,10754.0,6,2,subscribers,12,subscriber_base_monthly | 2000-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-06,Stops,0.0,6,3,subscribers,12,subscriber_base_monthly | 2000-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-06,Net,10754.0,6,4,subscribers,12,subscriber_base_monthly | 2000-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-07,Active,331181.0,7,1,subscribers,12,subscriber_base_monthly | 2000-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-07,Starts,10418.0,7,2,subscribers,12,subscriber_base_monthly | 2000-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-07,Stops,0.0,7,3,subscribers,12,subscriber_base_monthly | 2000-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-07,Net,10418.0,7,4,subscribers,12,subscriber_base_monthly | 2000-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-08,Active,341202.0,8,1,subscribers,12,subscriber_base_monthly | 2000-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-08,Starts,10021.0,8,2,subscribers,12,subscriber_base_monthly | 2000-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-08,Stops,0.0,8,3,subscribers,12,subscriber_base_monthly | 2000-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-08,Net,10021.0,8,4,subscribers,12,subscriber_base_monthly | 2000-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-09,Active,354262.0,9,1,subscribers,12,subscriber_base_monthly | 2000-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-09,Starts,13060.0,9,2,subscribers,12,subscriber_base_monthly | 2000-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-09,Stops,0.0,9,3,subscribers,12,subscriber_base_monthly | 2000-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-09,Net,13060.0,9,4,subscribers,12,subscriber_base_monthly | 2000-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-10,Active,369102.0,10,1,subscribers,12,subscriber_base_monthly | 2000-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-10,Starts,14840.0,10,2,subscribers,12,subscriber_base_monthly | 2000-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-10,Stops,0.0,10,3,subscribers,12,subscriber_base_monthly | 2000-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-10,Net,14840.0,10,4,subscribers,12,subscriber_base_monthly | 2000-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-11,Active,383831.0,11,1,subscribers,12,subscriber_base_monthly | 2000-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-11,Starts,14729.0,11,2,subscribers,12,subscriber_base_monthly | 2000-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-11,Stops,0.0,11,3,subscribers,12,subscriber_base_monthly | 2000-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-11,Net,14729.0,11,4,subscribers,12,subscriber_base_monthly | 2000-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2000-12,Active,408153.0,12,1,subscribers,12,subscriber_base_monthly | 2000-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2000-12,Starts,24322.0,12,2,subscribers,12,subscriber_base_monthly | 2000-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2000-12,Stops,0.0,12,3,subscribers,12,subscriber_base_monthly | 2000-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2000-12,Net,24322.0,12,4,subscribers,12,subscriber_base_monthly | 2000-12,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-01,Active,424373.0,13,1,subscribers,12,subscriber_base_monthly | 2001-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-01,Starts,16220.0,13,2,subscribers,12,subscriber_base_monthly | 2001-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-01,Stops,0.0,13,3,subscribers,12,subscriber_base_monthly | 2001-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-01,Net,16220.0,13,4,subscribers,12,subscriber_base_monthly | 2001-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-02,Active,437696.0,14,1,subscribers,12,subscriber_base_monthly | 2001-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-02,Starts,13323.0,14,2,subscribers,12,subscriber_base_monthly | 2001-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-02,Stops,0.0,14,3,subscribers,12,subscriber_base_monthly | 2001-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-02,Net,13323.0,14,4,subscribers,12,subscriber_base_monthly | 2001-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-03,Active,453243.0,15,1,subscribers,12,subscriber_base_monthly | 2001-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-03,Starts,15547.0,15,2,subscribers,12,subscriber_base_monthly | 2001-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-03,Stops,0.0,15,3,subscribers,12,subscriber_base_monthly | 2001-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-03,Net,15547.0,15,4,subscribers,12,subscriber_base_monthly | 2001-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-04,Active,468595.0,16,1,subscribers,12,subscriber_base_monthly | 2001-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-04,Starts,15352.0,16,2,subscribers,12,subscriber_base_monthly | 2001-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-04,Stops,0.0,16,3,subscribers,12,subscriber_base_monthly | 2001-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-04,Net,15352.0,16,4,subscribers,12,subscriber_base_monthly | 2001-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-05,Active,485464.0,17,1,subscribers,12,subscriber_base_monthly | 2001-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-05,Starts,16869.0,17,2,subscribers,12,subscriber_base_monthly | 2001-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-05,Stops,0.0,17,3,subscribers,12,subscriber_base_monthly | 2001-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-05,Net,16869.0,17,4,subscribers,12,subscriber_base_monthly | 2001-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-06,Active,504112.0,18,1,subscribers,12,subscriber_base_monthly | 2001-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-06,Starts,18648.0,18,2,subscribers,12,subscriber_base_monthly | 2001-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-06,Stops,0.0,18,3,subscribers,12,subscriber_base_monthly | 2001-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-06,Net,18648.0,18,4,subscribers,12,subscriber_base_monthly | 2001-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-07,Active,522789.0,19,1,subscribers,12,subscriber_base_monthly | 2001-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-07,Starts,18677.0,19,2,subscribers,12,subscriber_base_monthly | 2001-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-07,Stops,0.0,19,3,subscribers,12,subscriber_base_monthly | 2001-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-07,Net,18677.0,19,4,subscribers,12,subscriber_base_monthly | 2001-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-08,Active,543097.0,20,1,subscribers,12,subscriber_base_monthly | 2001-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-08,Starts,20308.0,20,2,subscribers,12,subscriber_base_monthly | 2001-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-08,Stops,0.0,20,3,subscribers,12,subscriber_base_monthly | 2001-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-08,Net,20308.0,20,4,subscribers,12,subscriber_base_monthly | 2001-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-09,Active,562975.0,21,1,subscribers,12,subscriber_base_monthly | 2001-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-09,Starts,19878.0,21,2,subscribers,12,subscriber_base_monthly | 2001-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-09,Stops,0.0,21,3,subscribers,12,subscriber_base_monthly | 2001-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-09,Net,19878.0,21,4,subscribers,12,subscriber_base_monthly | 2001-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-10,Active,584313.0,22,1,subscribers,12,subscriber_base_monthly | 2001-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-10,Starts,21338.0,22,2,subscribers,12,subscriber_base_monthly | 2001-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-10,Stops,0.0,22,3,subscribers,12,subscriber_base_monthly | 2001-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-10,Net,21338.0,22,4,subscribers,12,subscriber_base_monthly | 2001-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-11,Active,610411.0,23,1,subscribers,12,subscriber_base_monthly | 2001-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-11,Starts,26098.0,23,2,subscribers,12,subscriber_base_monthly | 2001-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-11,Stops,0.0,23,3,subscribers,12,subscriber_base_monthly | 2001-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-11,Net,26098.0,23,4,subscribers,12,subscriber_base_monthly | 2001-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2001-12,Active,658624.0,24,1,subscribers,12,subscriber_base_monthly | 2001-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2001-12,Starts,48213.0,24,2,subscribers,12,subscriber_base_monthly | 2001-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2001-12,Stops,0.0,24,3,subscribers,12,subscriber_base_monthly | 2001-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2001-12,Net,48213.0,24,4,subscribers,12,subscriber_base_monthly | 2001-12,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-01,Active,691418.0,25,1,subscribers,12,subscriber_base_monthly | 2002-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-01,Starts,32794.0,25,2,subscribers,12,subscriber_base_monthly | 2002-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-01,Stops,0.0,25,3,subscribers,12,subscriber_base_monthly | 2002-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-01,Net,32794.0,25,4,subscribers,12,subscriber_base_monthly | 2002-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-02,Active,723406.0,26,1,subscribers,12,subscriber_base_monthly | 2002-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-02,Starts,31988.0,26,2,subscribers,12,subscriber_base_monthly | 2002-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-02,Stops,0.0,26,3,subscribers,12,subscriber_base_monthly | 2002-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-02,Net,31988.0,26,4,subscribers,12,subscriber_base_monthly | 2002-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-03,Active,767268.0,27,1,subscribers,12,subscriber_base_monthly | 2002-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-03,Starts,43862.0,27,2,subscribers,12,subscriber_base_monthly | 2002-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-03,Stops,0.0,27,3,subscribers,12,subscriber_base_monthly | 2002-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-03,Net,43862.0,27,4,subscribers,12,subscriber_base_monthly | 2002-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-04,Active,809546.0,28,1,subscribers,12,subscriber_base_monthly | 2002-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-04,Starts,42278.0,28,2,subscribers,12,subscriber_base_monthly | 2002-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-04,Stops,0.0,28,3,subscribers,12,subscriber_base_monthly | 2002-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-04,Net,42278.0,28,4,subscribers,12,subscriber_base_monthly | 2002-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-05,Active,852178.0,29,1,subscribers,12,subscriber_base_monthly | 2002-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-05,Starts,42632.0,29,2,subscribers,12,subscriber_base_monthly | 2002-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-05,Stops,0.0,29,3,subscribers,12,subscriber_base_monthly | 2002-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-05,Net,42632.0,29,4,subscribers,12,subscriber_base_monthly | 2002-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-06,Active,891683.0,30,1,subscribers,12,subscriber_base_monthly | 2002-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-06,Starts,39505.0,30,2,subscribers,12,subscriber_base_monthly | 2002-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-06,Stops,0.0,30,3,subscribers,12,subscriber_base_monthly | 2002-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-06,Net,39505.0,30,4,subscribers,12,subscriber_base_monthly | 2002-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-07,Active,931626.0,31,1,subscribers,12,subscriber_base_monthly | 2002-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-07,Starts,39943.0,31,2,subscribers,12,subscriber_base_monthly | 2002-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-07,Stops,0.0,31,3,subscribers,12,subscriber_base_monthly | 2002-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-07,Net,39943.0,31,4,subscribers,12,subscriber_base_monthly | 2002-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-08,Active,970909.0,32,1,subscribers,12,subscriber_base_monthly | 2002-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-08,Starts,39283.0,32,2,subscribers,12,subscriber_base_monthly | 2002-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-08,Stops,0.0,32,3,subscribers,12,subscriber_base_monthly | 2002-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-08,Net,39283.0,32,4,subscribers,12,subscriber_base_monthly | 2002-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-09,Active,1006346.0,33,1,subscribers,12,subscriber_base_monthly | 2002-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-09,Starts,35437.0,33,2,subscribers,12,subscriber_base_monthly | 2002-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-09,Stops,0.0,33,3,subscribers,12,subscriber_base_monthly | 2002-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-09,Net,35437.0,33,4,subscribers,12,subscriber_base_monthly | 2002-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-10,Active,1038510.0,34,1,subscribers,12,subscriber_base_monthly | 2002-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-10,Starts,32164.0,34,2,subscribers,12,subscriber_base_monthly | 2002-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-10,Stops,0.0,34,3,subscribers,12,subscriber_base_monthly | 2002-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-10,Net,32164.0,34,4,subscribers,12,subscriber_base_monthly | 2002-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-11,Active,1077202.0,35,1,subscribers,12,subscriber_base_monthly | 2002-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-11,Starts,38692.0,35,2,subscribers,12,subscriber_base_monthly | 2002-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-11,Stops,0.0,35,3,subscribers,12,subscriber_base_monthly | 2002-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-11,Net,38692.0,35,4,subscribers,12,subscriber_base_monthly | 2002-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2002-12,Active,1140915.0,36,1,subscribers,12,subscriber_base_monthly | 2002-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2002-12,Starts,63713.0,36,2,subscribers,12,subscriber_base_monthly | 2002-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2002-12,Stops,0.0,36,3,subscribers,12,subscriber_base_monthly | 2002-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2002-12,Net,63713.0,36,4,subscribers,12,subscriber_base_monthly | 2002-12,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-01,Active,1190974.0,37,1,subscribers,12,subscriber_base_monthly | 2003-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-01,Starts,50059.0,37,2,subscribers,12,subscriber_base_monthly | 2003-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-01,Stops,0.0,37,3,subscribers,12,subscriber_base_monthly | 2003-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-01,Net,50059.0,37,4,subscribers,12,subscriber_base_monthly | 2003-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-02,Active,1242637.0,38,1,subscribers,12,subscriber_base_monthly | 2003-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-02,Starts,51663.0,38,2,subscribers,12,subscriber_base_monthly | 2003-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-02,Stops,0.0,38,3,subscribers,12,subscriber_base_monthly | 2003-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-02,Net,51663.0,38,4,subscribers,12,subscriber_base_monthly | 2003-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-03,Active,1301571.0,39,1,subscribers,12,subscriber_base_monthly | 2003-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-03,Starts,58934.0,39,2,subscribers,12,subscriber_base_monthly | 2003-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-03,Stops,0.0,39,3,subscribers,12,subscriber_base_monthly | 2003-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-03,Net,58934.0,39,4,subscribers,12,subscriber_base_monthly | 2003-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-04,Active,1357011.0,40,1,subscribers,12,subscriber_base_monthly | 2003-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-04,Starts,55440.0,40,2,subscribers,12,subscriber_base_monthly | 2003-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-04,Stops,0.0,40,3,subscribers,12,subscriber_base_monthly | 2003-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-04,Net,55440.0,40,4,subscribers,12,subscriber_base_monthly | 2003-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-05,Active,1412551.0,41,1,subscribers,12,subscriber_base_monthly | 2003-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-05,Starts,55540.0,41,2,subscribers,12,subscriber_base_monthly | 2003-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-05,Stops,0.0,41,3,subscribers,12,subscriber_base_monthly | 2003-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-05,Net,55540.0,41,4,subscribers,12,subscriber_base_monthly | 2003-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-06,Active,1479655.0,42,1,subscribers,12,subscriber_base_monthly | 2003-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-06,Starts,67104.0,42,2,subscribers,12,subscriber_base_monthly | 2003-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-06,Stops,0.0,42,3,subscribers,12,subscriber_base_monthly | 2003-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-06,Net,67104.0,42,4,subscribers,12,subscriber_base_monthly | 2003-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-07,Active,1550920.0,43,1,subscribers,12,subscriber_base_monthly | 2003-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-07,Starts,71265.0,43,2,subscribers,12,subscriber_base_monthly | 2003-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-07,Stops,0.0,43,3,subscribers,12,subscriber_base_monthly | 2003-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-07,Net,71265.0,43,4,subscribers,12,subscriber_base_monthly | 2003-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-08,Active,1635563.0,44,1,subscribers,12,subscriber_base_monthly | 2003-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-08,Starts,84643.0,44,2,subscribers,12,subscriber_base_monthly | 2003-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-08,Stops,0.0,44,3,subscribers,12,subscriber_base_monthly | 2003-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-08,Net,84643.0,44,4,subscribers,12,subscriber_base_monthly | 2003-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-09,Active,1728109.0,45,1,subscribers,12,subscriber_base_monthly | 2003-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-09,Starts,92546.0,45,2,subscribers,12,subscriber_base_monthly | 2003-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-09,Stops,0.0,45,3,subscribers,12,subscriber_base_monthly | 2003-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-09,Net,92546.0,45,4,subscribers,12,subscriber_base_monthly | 2003-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-10,Active,1814802.0,46,1,subscribers,12,subscriber_base_monthly | 2003-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-10,Starts,86693.0,46,2,subscribers,12,subscriber_base_monthly | 2003-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-10,Stops,0.0,46,3,subscribers,12,subscriber_base_monthly | 2003-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-10,Net,86693.0,46,4,subscribers,12,subscriber_base_monthly | 2003-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-11,Active,1895127.0,47,1,subscribers,12,subscriber_base_monthly | 2003-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-11,Starts,80325.0,47,2,subscribers,12,subscriber_base_monthly | 2003-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-11,Stops,0.0,47,3,subscribers,12,subscriber_base_monthly | 2003-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-11,Net,80325.0,47,4,subscribers,12,subscriber_base_monthly | 2003-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2003-12,Active,2006134.0,48,1,subscribers,12,subscriber_base_monthly | 2003-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2003-12,Starts,111007.0,48,2,subscribers,12,subscriber_base_monthly | 2003-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2003-12,Stops,0.0,48,3,subscribers,12,subscriber_base_monthly | 2003-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2003-12,Net,111007.0,48,4,subscribers,12,subscriber_base_monthly | 2003-12,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-01,Active,2013812.0,49,1,subscribers,12,subscriber_base_monthly | 2004-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-01,Starts,77945.0,49,2,subscribers,12,subscriber_base_monthly | 2004-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-01,Stops,70267.0,49,3,subscribers,12,subscriber_base_monthly | 2004-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-01,Net,7678.0,49,4,subscribers,12,subscriber_base_monthly | 2004-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-02,Active,2019157.0,50,1,subscribers,12,subscriber_base_monthly | 2004-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-02,Starts,69643.0,50,2,subscribers,12,subscriber_base_monthly | 2004-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-02,Stops,64298.0,50,3,subscribers,12,subscriber_base_monthly | 2004-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-02,Net,5345.0,50,4,subscribers,12,subscriber_base_monthly | 2004-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-03,Active,2025322.0,51,1,subscribers,12,subscriber_base_monthly | 2004-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-03,Starts,62625.0,51,2,subscribers,12,subscriber_base_monthly | 2004-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-03,Stops,56460.0,51,3,subscribers,12,subscriber_base_monthly | 2004-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-03,Net,6165.0,51,4,subscribers,12,subscriber_base_monthly | 2004-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-04,Active,2043093.0,52,1,subscribers,12,subscriber_base_monthly | 2004-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-04,Starts,75282.0,52,2,subscribers,12,subscriber_base_monthly | 2004-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-04,Stops,57511.0,52,3,subscribers,12,subscriber_base_monthly | 2004-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-04,Net,17771.0,52,4,subscribers,12,subscriber_base_monthly | 2004-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-05,Active,2063646.0,53,1,subscribers,12,subscriber_base_monthly | 2004-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-05,Starts,81130.0,53,2,subscribers,12,subscriber_base_monthly | 2004-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-05,Stops,60577.0,53,3,subscribers,12,subscriber_base_monthly | 2004-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-05,Net,20553.0,53,4,subscribers,12,subscriber_base_monthly | 2004-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-06,Active,2098103.0,54,1,subscribers,12,subscriber_base_monthly | 2004-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-06,Starts,92143.0,54,2,subscribers,12,subscriber_base_monthly | 2004-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-06,Stops,57686.0,54,3,subscribers,12,subscriber_base_monthly | 2004-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-06,Net,34457.0,54,4,subscribers,12,subscriber_base_monthly | 2004-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-07,Active,2131098.0,55,1,subscribers,12,subscriber_base_monthly | 2004-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-07,Starts,102182.0,55,2,subscribers,12,subscriber_base_monthly | 2004-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-07,Stops,69187.0,55,3,subscribers,12,subscriber_base_monthly | 2004-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-07,Net,32995.0,55,4,subscribers,12,subscriber_base_monthly | 2004-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-08,Active,2178014.0,56,1,subscribers,12,subscriber_base_monthly | 2004-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-08,Starts,112788.0,56,2,subscribers,12,subscriber_base_monthly | 2004-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-08,Stops,65872.0,56,3,subscribers,12,subscriber_base_monthly | 2004-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-08,Net,46916.0,56,4,subscribers,12,subscriber_base_monthly | 2004-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-09,Active,2209647.0,57,1,subscribers,12,subscriber_base_monthly | 2004-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-09,Starts,95158.0,57,2,subscribers,12,subscriber_base_monthly | 2004-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-09,Stops,63525.0,57,3,subscribers,12,subscriber_base_monthly | 2004-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-09,Net,31633.0,57,4,subscribers,12,subscriber_base_monthly | 2004-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-10,Active,2235801.0,58,1,subscribers,12,subscriber_base_monthly | 2004-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-10,Starts,88515.0,58,2,subscribers,12,subscriber_base_monthly | 2004-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-10,Stops,62361.0,58,3,subscribers,12,subscriber_base_monthly | 2004-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-10,Net,26154.0,58,4,subscribers,12,subscriber_base_monthly | 2004-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-11,Active,2265156.0,59,1,subscribers,12,subscriber_base_monthly | 2004-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-11,Starts,112254.0,59,2,subscribers,12,subscriber_base_monthly | 2004-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-11,Stops,82899.0,59,3,subscribers,12,subscriber_base_monthly | 2004-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-11,Net,29355.0,59,4,subscribers,12,subscriber_base_monthly | 2004-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2004-12,Active,2325710.0,60,1,subscribers,12,subscriber_base_monthly | 2004-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2004-12,Starts,143042.0,60,2,subscribers,12,subscriber_base_monthly | 2004-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2004-12,Stops,82488.0,60,3,subscribers,12,subscriber_base_monthly | 2004-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2004-12,Net,60554.0,60,4,subscribers,12,subscriber_base_monthly | 2004-12,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-01,Active,2373739.0,61,1,subscribers,12,subscriber_base_monthly | 2005-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-01,Starts,124993.0,61,2,subscribers,12,subscriber_base_monthly | 2005-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-01,Stops,76964.0,61,3,subscribers,12,subscriber_base_monthly | 2005-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-01,Net,48029.0,61,4,subscribers,12,subscriber_base_monthly | 2005-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-02,Active,2406873.0,62,1,subscribers,12,subscriber_base_monthly | 2005-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-02,Starts,96294.0,62,2,subscribers,12,subscriber_base_monthly | 2005-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-02,Stops,63160.0,62,3,subscribers,12,subscriber_base_monthly | 2005-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-02,Net,33134.0,62,4,subscribers,12,subscriber_base_monthly | 2005-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-03,Active,2453133.0,63,1,subscribers,12,subscriber_base_monthly | 2005-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-03,Starts,107252.0,63,2,subscribers,12,subscriber_base_monthly | 2005-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-03,Stops,60992.0,63,3,subscribers,12,subscriber_base_monthly | 2005-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-03,Net,46260.0,63,4,subscribers,12,subscriber_base_monthly | 2005-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-04,Active,2491811.0,64,1,subscribers,12,subscriber_base_monthly | 2005-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-04,Starts,96778.0,64,2,subscribers,12,subscriber_base_monthly | 2005-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-04,Stops,58100.0,64,3,subscribers,12,subscriber_base_monthly | 2005-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-04,Net,38678.0,64,4,subscribers,12,subscriber_base_monthly | 2005-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-05,Active,2528283.0,65,1,subscribers,12,subscriber_base_monthly | 2005-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-05,Starts,95399.0,65,2,subscribers,12,subscriber_base_monthly | 2005-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-05,Stops,58927.0,65,3,subscribers,12,subscriber_base_monthly | 2005-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-05,Net,36472.0,65,4,subscribers,12,subscriber_base_monthly | 2005-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-06,Active,2568781.0,66,1,subscribers,12,subscriber_base_monthly | 2005-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-06,Starts,106915.0,66,2,subscribers,12,subscriber_base_monthly | 2005-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-06,Stops,66417.0,66,3,subscribers,12,subscriber_base_monthly | 2005-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-06,Net,40498.0,66,4,subscribers,12,subscriber_base_monthly | 2005-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-07,Active,2589213.0,67,1,subscribers,12,subscriber_base_monthly | 2005-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-07,Starts,97689.0,67,2,subscribers,12,subscriber_base_monthly | 2005-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-07,Stops,77257.0,67,3,subscribers,12,subscriber_base_monthly | 2005-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-07,Net,20432.0,67,4,subscribers,12,subscriber_base_monthly | 2005-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-08,Active,2635073.0,68,1,subscribers,12,subscriber_base_monthly | 2005-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-08,Starts,122953.0,68,2,subscribers,12,subscriber_base_monthly | 2005-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-08,Stops,77093.0,68,3,subscribers,12,subscriber_base_monthly | 2005-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-08,Net,45860.0,68,4,subscribers,12,subscriber_base_monthly | 2005-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-09,Active,2677048.0,69,1,subscribers,12,subscriber_base_monthly | 2005-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-09,Starts,124348.0,69,2,subscribers,12,subscriber_base_monthly | 2005-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-09,Stops,82373.0,69,3,subscribers,12,subscriber_base_monthly | 2005-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-09,Net,41975.0,69,4,subscribers,12,subscriber_base_monthly | 2005-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-10,Active,2706109.0,70,1,subscribers,12,subscriber_base_monthly | 2005-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-10,Starts,109030.0,70,2,subscribers,12,subscriber_base_monthly | 2005-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-10,Stops,79969.0,70,3,subscribers,12,subscriber_base_monthly | 2005-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-10,Net,29061.0,70,4,subscribers,12,subscriber_base_monthly | 2005-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-11,Active,2719258.0,71,1,subscribers,12,subscriber_base_monthly | 2005-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-11,Starts,94389.0,71,2,subscribers,12,subscriber_base_monthly | 2005-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-11,Stops,81240.0,71,3,subscribers,12,subscriber_base_monthly | 2005-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-11,Net,13149.0,71,4,subscribers,12,subscriber_base_monthly | 2005-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2005-12,Active,2743686.0,72,1,subscribers,12,subscriber_base_monthly | 2005-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2005-12,Starts,116779.0,72,2,subscribers,12,subscriber_base_monthly | 2005-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2005-12,Stops,92351.0,72,3,subscribers,12,subscriber_base_monthly | 2005-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2005-12,Net,24428.0,72,4,subscribers,12,subscriber_base_monthly | 2005-12,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-01,Active,2729095.0,73,1,subscribers,12,subscriber_base_monthly | 2006-01,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-01,Starts,78093.0,73,2,subscribers,12,subscriber_base_monthly | 2006-01,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-01,Stops,92684.0,73,3,subscribers,12,subscriber_base_monthly | 2006-01,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-01,Net,-14591.0,73,4,subscribers,12,subscriber_base_monthly | 2006-01,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-02,Active,2715261.0,74,1,subscribers,12,subscriber_base_monthly | 2006-02,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-02,Starts,61749.0,74,2,subscribers,12,subscriber_base_monthly | 2006-02,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-02,Stops,75583.0,74,3,subscribers,12,subscriber_base_monthly | 2006-02,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-02,Net,-13834.0,74,4,subscribers,12,subscriber_base_monthly | 2006-02,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-03,Active,2703845.0,75,1,subscribers,12,subscriber_base_monthly | 2006-03,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-03,Starts,68681.0,75,2,subscribers,12,subscriber_base_monthly | 2006-03,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-03,Stops,80097.0,75,3,subscribers,12,subscriber_base_monthly | 2006-03,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-03,Net,-11416.0,75,4,subscribers,12,subscriber_base_monthly | 2006-03,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-04,Active,2691342.0,76,1,subscribers,12,subscriber_base_monthly | 2006-04,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-04,Starts,58355.0,76,2,subscribers,12,subscriber_base_monthly | 2006-04,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-04,Stops,70858.0,76,3,subscribers,12,subscriber_base_monthly | 2006-04,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-04,Net,-12503.0,76,4,subscribers,12,subscriber_base_monthly | 2006-04,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-05,Active,2667717.0,77,1,subscribers,12,subscriber_base_monthly | 2006-05,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-05,Starts,48393.0,77,2,subscribers,12,subscriber_base_monthly | 2006-05,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-05,Stops,72018.0,77,3,subscribers,12,subscriber_base_monthly | 2006-05,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-05,Net,-23625.0,77,4,subscribers,12,subscriber_base_monthly | 2006-05,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-06,Active,2634387.0,78,1,subscribers,12,subscriber_base_monthly | 2006-06,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-06,Starts,47370.0,78,2,subscribers,12,subscriber_base_monthly | 2006-06,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-06,Stops,80700.0,78,3,subscribers,12,subscriber_base_monthly | 2006-06,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-06,Net,-33330.0,78,4,subscribers,12,subscriber_base_monthly | 2006-06,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-07,Active,2602569.0,79,1,subscribers,12,subscriber_base_monthly | 2006-07,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-07,Starts,48971.0,79,2,subscribers,12,subscriber_base_monthly | 2006-07,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-07,Stops,80789.0,79,3,subscribers,12,subscriber_base_monthly | 2006-07,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-07,Net,-31818.0,79,4,subscribers,12,subscriber_base_monthly | 2006-07,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-08,Active,2567367.0,80,1,subscribers,12,subscriber_base_monthly | 2006-08,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-08,Starts,50522.0,80,2,subscribers,12,subscriber_base_monthly | 2006-08,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-08,Stops,85724.0,80,3,subscribers,12,subscriber_base_monthly | 2006-08,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-08,Net,-35202.0,80,4,subscribers,12,subscriber_base_monthly | 2006-08,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-09,Active,2522465.0,81,1,subscribers,12,subscriber_base_monthly | 2006-09,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-09,Starts,45169.0,81,2,subscribers,12,subscriber_base_monthly | 2006-09,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-09,Stops,90071.0,81,3,subscribers,12,subscriber_base_monthly | 2006-09,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-09,Net,-44902.0,81,4,subscribers,12,subscriber_base_monthly | 2006-09,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-10,Active,2477008.0,82,1,subscribers,12,subscriber_base_monthly | 2006-10,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-10,Starts,44710.0,82,2,subscribers,12,subscriber_base_monthly | 2006-10,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-10,Stops,90167.0,82,3,subscribers,12,subscriber_base_monthly | 2006-10,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-10,Net,-45457.0,82,4,subscribers,12,subscriber_base_monthly | 2006-10,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-11,Active,2433581.0,83,1,subscribers,12,subscriber_base_monthly | 2006-11,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-11,Starts,46237.0,83,2,subscribers,12,subscriber_base_monthly | 2006-11,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-11,Stops,89664.0,83,3,subscribers,12,subscriber_base_monthly | 2006-11,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-11,Net,-43427.0,83,4,subscribers,12,subscriber_base_monthly | 2006-11,subscriber_base_monthly | Net
+subscriber_base_monthly,2006-12,Active,2390793.0,84,1,subscribers,12,subscriber_base_monthly | 2006-12,subscriber_base_monthly | Active
+subscriber_base_monthly,2006-12,Starts,57943.0,84,2,subscribers,12,subscriber_base_monthly | 2006-12,subscriber_base_monthly | Starts
+subscriber_base_monthly,2006-12,Stops,100731.0,84,3,subscribers,12,subscriber_base_monthly | 2006-12,subscriber_base_monthly | Stops
+subscriber_base_monthly,2006-12,Net,-42788.0,84,4,subscribers,12,subscriber_base_monthly | 2006-12,subscriber_base_monthly | Net
+subscriber_anomalies,2006-10-19,net change,-8654.0,1,1,subscribers,12,subscriber_anomalies | 2006-10-19,subscriber_anomalies | net change
+subscriber_anomalies,2004-06-18,net change,4469.0,2,1,subscribers,12,subscriber_anomalies | 2004-06-18,subscriber_anomalies | net change
+active_households_monthly,2009-10,Active households (365 days),2056.0,1,1,households,12,active_households_monthly | 2009-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2009-10,Orders in month,2107.0,1,2,orders,12,active_households_monthly | 2009-10,active_households_monthly | Orders in month
+active_households_monthly,2009-11,Active households (365 days),5581.0,2,1,households,12,active_households_monthly | 2009-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2009-11,Orders in month,3681.0,2,2,orders,12,active_households_monthly | 2009-11,active_households_monthly | Orders in month
+active_households_monthly,2009-12,Active households (365 days),7077.0,3,1,households,12,active_households_monthly | 2009-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2009-12,Orders in month,1905.0,3,2,orders,12,active_households_monthly | 2009-12,active_households_monthly | Orders in month
+active_households_monthly,2010-01,Active households (365 days),7958.0,4,1,households,12,active_households_monthly | 2010-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-01,Orders in month,1019.0,4,2,orders,12,active_households_monthly | 2010-01,active_households_monthly | Orders in month
+active_households_monthly,2010-02,Active households (365 days),8157.0,5,1,households,12,active_households_monthly | 2010-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-02,Orders in month,253.0,5,2,orders,12,active_households_monthly | 2010-02,active_households_monthly | Orders in month
+active_households_monthly,2010-03,Active households (365 days),8561.0,6,1,households,12,active_households_monthly | 2010-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-03,Orders in month,443.0,6,2,orders,12,active_households_monthly | 2010-03,active_households_monthly | Orders in month
+active_households_monthly,2010-04,Active households (365 days),9169.0,7,1,households,12,active_households_monthly | 2010-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-04,Orders in month,683.0,7,2,orders,12,active_households_monthly | 2010-04,active_households_monthly | Orders in month
+active_households_monthly,2010-05,Active households (365 days),9551.0,8,1,households,12,active_households_monthly | 2010-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-05,Orders in month,445.0,8,2,orders,12,active_households_monthly | 2010-05,active_households_monthly | Orders in month
+active_households_monthly,2010-06,Active households (365 days),10221.0,9,1,households,12,active_households_monthly | 2010-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-06,Orders in month,744.0,9,2,orders,12,active_households_monthly | 2010-06,active_households_monthly | Orders in month
+active_households_monthly,2010-07,Active households (365 days),10839.0,10,1,households,12,active_households_monthly | 2010-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-07,Orders in month,700.0,10,2,orders,12,active_households_monthly | 2010-07,active_households_monthly | Orders in month
+active_households_monthly,2010-08,Active households (365 days),11713.0,11,1,households,12,active_households_monthly | 2010-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-08,Orders in month,985.0,11,2,orders,12,active_households_monthly | 2010-08,active_households_monthly | Orders in month
+active_households_monthly,2010-09,Active households (365 days),13897.0,12,1,households,12,active_households_monthly | 2010-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-09,Orders in month,2296.0,12,2,orders,12,active_households_monthly | 2010-09,active_households_monthly | Orders in month
+active_households_monthly,2010-10,Active households (365 days),13534.0,13,1,households,12,active_households_monthly | 2010-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-10,Orders in month,1343.0,13,2,orders,12,active_households_monthly | 2010-10,active_households_monthly | Orders in month
+active_households_monthly,2010-11,Active households (365 days),14026.0,14,1,households,12,active_households_monthly | 2010-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-11,Orders in month,4262.0,14,2,orders,12,active_households_monthly | 2010-11,active_households_monthly | Orders in month
+active_households_monthly,2010-12,Active households (365 days),17101.0,15,1,households,12,active_households_monthly | 2010-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2010-12,Orders in month,5346.0,15,2,orders,12,active_households_monthly | 2010-12,active_households_monthly | Orders in month
+active_households_monthly,2011-01,Active households (365 days),21712.0,16,1,households,12,active_households_monthly | 2011-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-01,Orders in month,6050.0,16,2,orders,12,active_households_monthly | 2011-01,active_households_monthly | Orders in month
+active_households_monthly,2011-02,Active households (365 days),22988.0,17,1,households,12,active_households_monthly | 2011-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-02,Orders in month,1806.0,17,2,orders,12,active_households_monthly | 2011-02,active_households_monthly | Orders in month
+active_households_monthly,2011-03,Active households (365 days),24260.0,18,1,households,12,active_households_monthly | 2011-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-03,Orders in month,1917.0,18,2,orders,12,active_households_monthly | 2011-03,active_households_monthly | Orders in month
+active_households_monthly,2011-04,Active households (365 days),24665.0,19,1,households,12,active_households_monthly | 2011-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-04,Orders in month,1165.0,19,2,orders,12,active_households_monthly | 2011-04,active_households_monthly | Orders in month
+active_households_monthly,2011-05,Active households (365 days),26046.0,20,1,households,12,active_households_monthly | 2011-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-05,Orders in month,2027.0,20,2,orders,12,active_households_monthly | 2011-05,active_households_monthly | Orders in month
+active_households_monthly,2011-06,Active households (365 days),26734.0,21,1,households,12,active_households_monthly | 2011-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-06,Orders in month,1509.0,21,2,orders,12,active_households_monthly | 2011-06,active_households_monthly | Orders in month
+active_households_monthly,2011-07,Active households (365 days),27219.0,22,1,households,12,active_households_monthly | 2011-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-07,Orders in month,1234.0,22,2,orders,12,active_households_monthly | 2011-07,active_households_monthly | Orders in month
+active_households_monthly,2011-08,Active households (365 days),27936.0,23,1,households,12,active_households_monthly | 2011-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-08,Orders in month,1769.0,23,2,orders,12,active_households_monthly | 2011-08,active_households_monthly | Orders in month
+active_households_monthly,2011-09,Active households (365 days),26755.0,24,1,households,12,active_households_monthly | 2011-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-09,Orders in month,1026.0,24,2,orders,12,active_households_monthly | 2011-09,active_households_monthly | Orders in month
+active_households_monthly,2011-10,Active households (365 days),26865.0,25,1,households,12,active_households_monthly | 2011-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-10,Orders in month,1512.0,25,2,orders,12,active_households_monthly | 2011-10,active_households_monthly | Orders in month
+active_households_monthly,2011-11,Active households (365 days),26203.0,26,1,households,12,active_households_monthly | 2011-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-11,Orders in month,3382.0,26,2,orders,12,active_households_monthly | 2011-11,active_households_monthly | Orders in month
+active_households_monthly,2011-12,Active households (365 days),24542.0,27,1,households,12,active_households_monthly | 2011-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2011-12,Orders in month,3488.0,27,2,orders,12,active_households_monthly | 2011-12,active_households_monthly | Orders in month
+active_households_monthly,2012-01,Active households (365 days),21421.0,28,1,households,12,active_households_monthly | 2012-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-01,Orders in month,2676.0,28,2,orders,12,active_households_monthly | 2012-01,active_households_monthly | Orders in month
+active_households_monthly,2012-02,Active households (365 days),21736.0,29,1,households,12,active_households_monthly | 2012-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-02,Orders in month,2227.0,29,2,orders,12,active_households_monthly | 2012-02,active_households_monthly | Orders in month
+active_households_monthly,2012-03,Active households (365 days),21659.0,30,1,households,12,active_households_monthly | 2012-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-03,Orders in month,1822.0,30,2,orders,12,active_households_monthly | 2012-03,active_households_monthly | Orders in month
+active_households_monthly,2012-04,Active households (365 days),21602.0,31,1,households,12,active_households_monthly | 2012-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-04,Orders in month,1125.0,31,2,orders,12,active_households_monthly | 2012-04,active_households_monthly | Orders in month
+active_households_monthly,2012-05,Active households (365 days),20843.0,32,1,households,12,active_households_monthly | 2012-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-05,Orders in month,1150.0,32,2,orders,12,active_households_monthly | 2012-05,active_households_monthly | Orders in month
+active_households_monthly,2012-06,Active households (365 days),20398.0,33,1,households,12,active_households_monthly | 2012-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-06,Orders in month,1033.0,33,2,orders,12,active_households_monthly | 2012-06,active_households_monthly | Orders in month
+active_households_monthly,2012-07,Active households (365 days),20244.0,34,1,households,12,active_households_monthly | 2012-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-07,Orders in month,1080.0,34,2,orders,12,active_households_monthly | 2012-07,active_households_monthly | Orders in month
+active_households_monthly,2012-08,Active households (365 days),19731.0,35,1,households,12,active_households_monthly | 2012-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-08,Orders in month,1221.0,35,2,orders,12,active_households_monthly | 2012-08,active_households_monthly | Orders in month
+active_households_monthly,2012-09,Active households (365 days),19743.0,36,1,households,12,active_households_monthly | 2012-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-09,Orders in month,1082.0,36,2,orders,12,active_households_monthly | 2012-09,active_households_monthly | Orders in month
+active_households_monthly,2012-10,Active households (365 days),19458.0,37,1,households,12,active_households_monthly | 2012-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-10,Orders in month,1138.0,37,2,orders,12,active_households_monthly | 2012-10,active_households_monthly | Orders in month
+active_households_monthly,2012-11,Active households (365 days),18926.0,38,1,households,12,active_households_monthly | 2012-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-11,Orders in month,2803.0,38,2,orders,12,active_households_monthly | 2012-11,active_households_monthly | Orders in month
+active_households_monthly,2012-12,Active households (365 days),18693.0,39,1,households,12,active_households_monthly | 2012-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2012-12,Orders in month,3171.0,39,2,orders,12,active_households_monthly | 2012-12,active_households_monthly | Orders in month
+active_households_monthly,2013-01,Active households (365 days),18068.0,40,1,households,12,active_households_monthly | 2013-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-01,Orders in month,1962.0,40,2,orders,12,active_households_monthly | 2013-01,active_households_monthly | Orders in month
+active_households_monthly,2013-02,Active households (365 days),17460.0,41,1,households,12,active_households_monthly | 2013-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-02,Orders in month,1575.0,41,2,orders,12,active_households_monthly | 2013-02,active_households_monthly | Orders in month
+active_households_monthly,2013-03,Active households (365 days),17438.0,42,1,households,12,active_households_monthly | 2013-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-03,Orders in month,1721.0,42,2,orders,12,active_households_monthly | 2013-03,active_households_monthly | Orders in month
+active_households_monthly,2013-04,Active households (365 days),18446.0,43,1,households,12,active_households_monthly | 2013-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-04,Orders in month,2194.0,43,2,orders,12,active_households_monthly | 2013-04,active_households_monthly | Orders in month
+active_households_monthly,2013-05,Active households (365 days),19227.0,44,1,households,12,active_households_monthly | 2013-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-05,Orders in month,1975.0,44,2,orders,12,active_households_monthly | 2013-05,active_households_monthly | Orders in month
+active_households_monthly,2013-06,Active households (365 days),19556.0,45,1,households,12,active_households_monthly | 2013-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-06,Orders in month,1407.0,45,2,orders,12,active_households_monthly | 2013-06,active_households_monthly | Orders in month
+active_households_monthly,2013-07,Active households (365 days),19932.0,46,1,households,12,active_households_monthly | 2013-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-07,Orders in month,1593.0,46,2,orders,12,active_households_monthly | 2013-07,active_households_monthly | Orders in month
+active_households_monthly,2013-08,Active households (365 days),20114.0,47,1,households,12,active_households_monthly | 2013-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-08,Orders in month,1467.0,47,2,orders,12,active_households_monthly | 2013-08,active_households_monthly | Orders in month
+active_households_monthly,2013-09,Active households (365 days),21395.0,48,1,households,12,active_households_monthly | 2013-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-09,Orders in month,2524.0,48,2,orders,12,active_households_monthly | 2013-09,active_households_monthly | Orders in month
+active_households_monthly,2013-10,Active households (365 days),21590.0,49,1,households,12,active_households_monthly | 2013-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-10,Orders in month,1340.0,49,2,orders,12,active_households_monthly | 2013-10,active_households_monthly | Orders in month
+active_households_monthly,2013-11,Active households (365 days),22414.0,50,1,households,12,active_households_monthly | 2013-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-11,Orders in month,3617.0,50,2,orders,12,active_households_monthly | 2013-11,active_households_monthly | Orders in month
+active_households_monthly,2013-12,Active households (365 days),26165.0,51,1,households,12,active_households_monthly | 2013-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2013-12,Orders in month,7190.0,51,2,orders,12,active_households_monthly | 2013-12,active_households_monthly | Orders in month
+active_households_monthly,2014-01,Active households (365 days),26892.0,52,1,households,12,active_households_monthly | 2014-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-01,Orders in month,2790.0,52,2,orders,12,active_households_monthly | 2014-01,active_households_monthly | Orders in month
+active_households_monthly,2014-02,Active households (365 days),27273.0,53,1,households,12,active_households_monthly | 2014-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-02,Orders in month,1979.0,53,2,orders,12,active_households_monthly | 2014-02,active_households_monthly | Orders in month
+active_households_monthly,2014-03,Active households (365 days),27122.0,54,1,households,12,active_households_monthly | 2014-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-03,Orders in month,1636.0,54,2,orders,12,active_households_monthly | 2014-03,active_households_monthly | Orders in month
+active_households_monthly,2014-04,Active households (365 days),27169.0,55,1,households,12,active_households_monthly | 2014-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-04,Orders in month,2254.0,55,2,orders,12,active_households_monthly | 2014-04,active_households_monthly | Orders in month
+active_households_monthly,2014-05,Active households (365 days),28268.0,56,1,households,12,active_households_monthly | 2014-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-05,Orders in month,3168.0,56,2,orders,12,active_households_monthly | 2014-05,active_households_monthly | Orders in month
+active_households_monthly,2014-06,Active households (365 days),31318.0,57,1,households,12,active_households_monthly | 2014-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-06,Orders in month,4793.0,57,2,orders,12,active_households_monthly | 2014-06,active_households_monthly | Orders in month
+active_households_monthly,2014-07,Active households (365 days),32554.0,58,1,households,12,active_households_monthly | 2014-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-07,Orders in month,2935.0,58,2,orders,12,active_households_monthly | 2014-07,active_households_monthly | Orders in month
+active_households_monthly,2014-08,Active households (365 days),35406.0,59,1,households,12,active_households_monthly | 2014-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-08,Orders in month,4502.0,59,2,orders,12,active_households_monthly | 2014-08,active_households_monthly | Orders in month
+active_households_monthly,2014-09,Active households (365 days),35984.0,60,1,households,12,active_households_monthly | 2014-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-09,Orders in month,3124.0,60,2,orders,12,active_households_monthly | 2014-09,active_households_monthly | Orders in month
+active_households_monthly,2014-10,Active households (365 days),38469.0,61,1,households,12,active_households_monthly | 2014-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-10,Orders in month,4361.0,61,2,orders,12,active_households_monthly | 2014-10,active_households_monthly | Orders in month
+active_households_monthly,2014-11,Active households (365 days),39604.0,62,1,households,12,active_households_monthly | 2014-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-11,Orders in month,4945.0,62,2,orders,12,active_households_monthly | 2014-11,active_households_monthly | Orders in month
+active_households_monthly,2014-12,Active households (365 days),40002.0,63,1,households,12,active_households_monthly | 2014-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2014-12,Orders in month,7694.0,63,2,orders,12,active_households_monthly | 2014-12,active_households_monthly | Orders in month
+active_households_monthly,2015-01,Active households (365 days),39701.0,64,1,households,12,active_households_monthly | 2015-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-01,Orders in month,2717.0,64,2,orders,12,active_households_monthly | 2015-01,active_households_monthly | Orders in month
+active_households_monthly,2015-02,Active households (365 days),39348.0,65,1,households,12,active_households_monthly | 2015-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-02,Orders in month,1837.0,65,2,orders,12,active_households_monthly | 2015-02,active_households_monthly | Orders in month
+active_households_monthly,2015-03,Active households (365 days),40200.0,66,1,households,12,active_households_monthly | 2015-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-03,Orders in month,2638.0,66,2,orders,12,active_households_monthly | 2015-03,active_households_monthly | Orders in month
+active_households_monthly,2015-04,Active households (365 days),39813.0,67,1,households,12,active_households_monthly | 2015-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-04,Orders in month,1726.0,67,2,orders,12,active_households_monthly | 2015-04,active_households_monthly | Orders in month
+active_households_monthly,2015-05,Active households (365 days),38544.0,68,1,households,12,active_households_monthly | 2015-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-05,Orders in month,1837.0,68,2,orders,12,active_households_monthly | 2015-05,active_households_monthly | Orders in month
+active_households_monthly,2015-06,Active households (365 days),36223.0,69,1,households,12,active_households_monthly | 2015-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-06,Orders in month,2629.0,69,2,orders,12,active_households_monthly | 2015-06,active_households_monthly | Orders in month
+active_households_monthly,2015-07,Active households (365 days),35216.0,70,1,households,12,active_households_monthly | 2015-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-07,Orders in month,1770.0,70,2,orders,12,active_households_monthly | 2015-07,active_households_monthly | Orders in month
+active_households_monthly,2015-08,Active households (365 days),32483.0,71,1,households,12,active_households_monthly | 2015-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-08,Orders in month,1765.0,71,2,orders,12,active_households_monthly | 2015-08,active_households_monthly | Orders in month
+active_households_monthly,2015-09,Active households (365 days),31334.0,72,1,households,12,active_households_monthly | 2015-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-09,Orders in month,1817.0,72,2,orders,12,active_households_monthly | 2015-09,active_households_monthly | Orders in month
+active_households_monthly,2015-10,Active households (365 days),29588.0,73,1,households,12,active_households_monthly | 2015-10,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-10,Orders in month,2365.0,73,2,orders,12,active_households_monthly | 2015-10,active_households_monthly | Orders in month
+active_households_monthly,2015-11,Active households (365 days),29516.0,74,1,households,12,active_households_monthly | 2015-11,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-11,Orders in month,4622.0,74,2,orders,12,active_households_monthly | 2015-11,active_households_monthly | Orders in month
+active_households_monthly,2015-12,Active households (365 days),27402.0,75,1,households,12,active_households_monthly | 2015-12,active_households_monthly | Active households (365 days)
+active_households_monthly,2015-12,Orders in month,5392.0,75,2,orders,12,active_households_monthly | 2015-12,active_households_monthly | Orders in month
+active_households_monthly,2016-01,Active households (365 days),26752.0,76,1,households,12,active_households_monthly | 2016-01,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-01,Orders in month,1966.0,76,2,orders,12,active_households_monthly | 2016-01,active_households_monthly | Orders in month
+active_households_monthly,2016-02,Active households (365 days),26335.0,77,1,households,12,active_households_monthly | 2016-02,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-02,Orders in month,1247.0,77,2,orders,12,active_households_monthly | 2016-02,active_households_monthly | Orders in month
+active_households_monthly,2016-03,Active households (365 days),25758.0,78,1,households,12,active_households_monthly | 2016-03,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-03,Orders in month,1993.0,78,2,orders,12,active_households_monthly | 2016-03,active_households_monthly | Orders in month
+active_households_monthly,2016-04,Active households (365 days),25775.0,79,1,households,12,active_households_monthly | 2016-04,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-04,Orders in month,1732.0,79,2,orders,12,active_households_monthly | 2016-04,active_households_monthly | Orders in month
+active_households_monthly,2016-05,Active households (365 days),25660.0,80,1,households,12,active_households_monthly | 2016-05,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-05,Orders in month,1829.0,80,2,orders,12,active_households_monthly | 2016-05,active_households_monthly | Orders in month
+active_households_monthly,2016-06,Active households (365 days),26222.0,81,1,households,12,active_households_monthly | 2016-06,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-06,Orders in month,2960.0,81,2,orders,12,active_households_monthly | 2016-06,active_households_monthly | Orders in month
+active_households_monthly,2016-07,Active households (365 days),26194.0,82,1,households,12,active_households_monthly | 2016-07,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-07,Orders in month,1698.0,82,2,orders,12,active_households_monthly | 2016-07,active_households_monthly | Orders in month
+active_households_monthly,2016-08,Active households (365 days),26067.0,83,1,households,12,active_households_monthly | 2016-08,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-08,Orders in month,1612.0,83,2,orders,12,active_households_monthly | 2016-08,active_households_monthly | Orders in month
+active_households_monthly,2016-09,Active households (365 days),25461.0,84,1,households,12,active_households_monthly | 2016-09,active_households_monthly | Active households (365 days)
+active_households_monthly,2016-09,Orders in month,460.0,84,2,orders,12,active_households_monthly | 2016-09,active_households_monthly | Orders in month
+active_base_speedup,subscribers,SQLite,0.5015324364706344,1,1,x,12,active_base_speedup | subscribers,active_base_speedup | SQLite
+active_base_speedup,households,SQLite,0.7419375971371456,2,1,x,12,active_base_speedup | households,active_base_speedup | SQLite
+active_base_speedup,subscribers,DuckDB,3.255952260465139,1,2,x,12,active_base_speedup | subscribers,active_base_speedup | DuckDB
+active_base_speedup,households,DuckDB,1.6029016329915364,2,2,x,12,active_base_speedup | households,active_base_speedup | DuckDB
+record_price_distribution,1,products,2359.0,1,1,products,13,record_price_distribution | 1,record_price_distribution | products
+record_price_distribution,2,products,1428.0,2,1,products,13,record_price_distribution | 2,record_price_distribution | products
+record_price_distribution,3,products,213.0,3,1,products,13,record_price_distribution | 3,record_price_distribution | products
+record_price_distribution,4,products,32.0,4,1,products,13,record_price_distribution | 4,record_price_distribution | products
+record_price_distribution,5,products,7.0,5,1,products,13,record_price_distribution | 5,record_price_distribution | products
+record_price_distribution,6,products,1.0,6,1,products,13,record_price_distribution | 6,record_price_distribution | products
+price_increases_by_year,2009,price increases to a new high,30.0,2009,1,days,13,price_increases_by_year | 2009,price_increases_by_year | price increases to a new high
+price_increases_by_year,2010,price increases to a new high,56.0,2010,1,days,13,price_increases_by_year | 2010,price_increases_by_year | price increases to a new high
+price_increases_by_year,2011,price increases to a new high,109.0,2011,1,days,13,price_increases_by_year | 2011,price_increases_by_year | price increases to a new high
+price_increases_by_year,2012,price increases to a new high,121.0,2012,1,days,13,price_increases_by_year | 2012,price_increases_by_year | price increases to a new high
+price_increases_by_year,2013,price increases to a new high,273.0,2013,1,days,13,price_increases_by_year | 2013,price_increases_by_year | price increases to a new high
+price_increases_by_year,2014,price increases to a new high,342.0,2014,1,days,13,price_increases_by_year | 2014,price_increases_by_year | price increases to a new high
+price_increases_by_year,2015,price increases to a new high,649.0,2015,1,days,13,price_increases_by_year | 2015,price_increases_by_year | price increases to a new high
+price_increases_by_year,2016,price increases to a new high,403.0,2016,1,days,13,price_increases_by_year | 2016,price_increases_by_year | price increases to a new high
+orders_by_recent_holiday_2015,New Year's Day,orders,1664.0,1,1,orders,13,orders_by_recent_holiday_2015 | New Year's Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Martin Luther King Day,orders,1889.0,2,1,orders,13,orders_by_recent_holiday_2015 | Martin Luther King Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,President's Day,orders,6422.0,3,1,orders,13,orders_by_recent_holiday_2015 | President's Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Memorial Day,orders,3595.0,4,1,orders,13,orders_by_recent_holiday_2015 | Memorial Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Independence Day,orders,3632.0,5,1,orders,13,orders_by_recent_holiday_2015 | Independence Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Labor Day,orders,2133.0,6,1,orders,13,orders_by_recent_holiday_2015 | Labor Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Columbus Day,orders,5288.0,7,1,orders,13,orders_by_recent_holiday_2015 | Columbus Day,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Thanksgiving,orders,6049.0,8,1,orders,13,orders_by_recent_holiday_2015 | Thanksgiving,orders_by_recent_holiday_2015 | orders
+orders_by_recent_holiday_2015,Christmas,orders,443.0,9,1,orders,13,orders_by_recent_holiday_2015 | Christmas,orders_by_recent_holiday_2015 | orders
+holiday_event_study,0,Order index (1 = same year and weekday average),0.8221639569012941,1,1,,13,holiday_event_study | 0,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,1,Order index (1 = same year and weekday average),1.0290849076738575,2,1,,13,holiday_event_study | 1,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,2,Order index (1 = same year and weekday average),1.231527355310577,3,1,,13,holiday_event_study | 2,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,3,Order index (1 = same year and weekday average),1.2056112394900869,4,1,,13,holiday_event_study | 3,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,4,Order index (1 = same year and weekday average),1.2903213631531838,5,1,,13,holiday_event_study | 4,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,5,Order index (1 = same year and weekday average),1.2206430373484596,6,1,,13,holiday_event_study | 5,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,6,Order index (1 = same year and weekday average),1.3190344073870288,7,1,,13,holiday_event_study | 6,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,7,Order index (1 = same year and weekday average),1.2178802551922223,8,1,,13,holiday_event_study | 7,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,8,Order index (1 = same year and weekday average),1.3534580199002275,9,1,,13,holiday_event_study | 8,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,9,Order index (1 = same year and weekday average),1.3115339584088286,10,1,,13,holiday_event_study | 9,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,10,Order index (1 = same year and weekday average),1.2632117142391337,11,1,,13,holiday_event_study | 10,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,11,Order index (1 = same year and weekday average),1.3258623026548524,12,1,,13,holiday_event_study | 11,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,12,Order index (1 = same year and weekday average),1.3198174913030964,13,1,,13,holiday_event_study | 12,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,13,Order index (1 = same year and weekday average),1.1477155725066557,14,1,,13,holiday_event_study | 13,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,14,Order index (1 = same year and weekday average),1.0703066963446777,15,1,,13,holiday_event_study | 14,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,15,Order index (1 = same year and weekday average),1.1211720176105588,16,1,,13,holiday_event_study | 15,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,16,Order index (1 = same year and weekday average),1.0430477668099898,17,1,,13,holiday_event_study | 16,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,17,Order index (1 = same year and weekday average),1.0577706894748868,18,1,,13,holiday_event_study | 17,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,18,Order index (1 = same year and weekday average),0.8713786321426157,19,1,,13,holiday_event_study | 18,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,19,Order index (1 = same year and weekday average),1.205754200029759,20,1,,13,holiday_event_study | 19,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,20,Order index (1 = same year and weekday average),1.1468675584062038,21,1,,13,holiday_event_study | 20,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,21,Order index (1 = same year and weekday average),1.0053277280529094,22,1,,13,holiday_event_study | 21,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,22,Order index (1 = same year and weekday average),0.9671486907088332,23,1,,13,holiday_event_study | 22,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,23,Order index (1 = same year and weekday average),0.974435942117022,24,1,,13,holiday_event_study | 23,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,24,Order index (1 = same year and weekday average),0.8743441848796271,25,1,,13,holiday_event_study | 24,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,25,Order index (1 = same year and weekday average),0.8000772695771998,26,1,,13,holiday_event_study | 25,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,26,Order index (1 = same year and weekday average),0.9264141838689794,27,1,,13,holiday_event_study | 26,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,27,Order index (1 = same year and weekday average),0.9865391484846828,28,1,,13,holiday_event_study | 27,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_event_study,28,Order index (1 = same year and weekday average),1.0231380555905032,29,1,,13,holiday_event_study | 28,holiday_event_study | Order index (1 = same year and weekday average)
+holiday_effect_by_holiday,Thanksgiving,"Order index, days 1 to 7 after",2.988458832937208,1,1,,13,holiday_effect_by_holiday | Thanksgiving,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,New Year's Day,"Order index, days 1 to 7 after",1.5814964114295205,2,1,,13,holiday_effect_by_holiday | New Year's Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,Christmas,"Order index, days 1 to 7 after",1.502333793810131,3,1,,13,holiday_effect_by_holiday | Christmas,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,Martin Luther King Day,"Order index, days 1 to 7 after",1.063920705132966,4,1,,13,holiday_effect_by_holiday | Martin Luther King Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,Memorial Day,"Order index, days 1 to 7 after",0.8684118388095851,5,1,,13,holiday_effect_by_holiday | Memorial Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,Labor Day,"Order index, days 1 to 7 after",0.8415187603574485,6,1,,13,holiday_effect_by_holiday | Labor Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,Columbus Day,"Order index, days 1 to 7 after",0.804394441718056,7,1,,13,holiday_effect_by_holiday | Columbus Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,President's Day,"Order index, days 1 to 7 after",0.6611256486972946,8,1,,13,holiday_effect_by_holiday | President's Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+holiday_effect_by_holiday,Independence Day,"Order index, days 1 to 7 after",0.6454310574381991,9,1,,13,holiday_effect_by_holiday | Independence Day,"holiday_effect_by_holiday | Order index, days 1 to 7 after"
+window_rewrite_speedup,"record price days, all products",DuckDB,16.460648021794707,1,1,x,13,"window_rewrite_speedup | record price days, all products",window_rewrite_speedup | DuckDB
+window_rewrite_speedup,"record price days, 40% of products",SQLite,26.263662388319368,2,2,x,13,"window_rewrite_speedup | record price days, 40% of products",window_rewrite_speedup | SQLite
+window_rewrite_speedup,"most recent holiday, 2015 orders",SQLite,0.3439449591297322,3,2,x,13,"window_rewrite_speedup | most recent holiday, 2015 orders",window_rewrite_speedup | SQLite
+window_rewrite_speedup,"most recent holiday, 2015 orders",DuckDB,0.7729677704414594,3,1,x,13,"window_rewrite_speedup | most recent holiday, 2015 orders",window_rewrite_speedup | DuckDB

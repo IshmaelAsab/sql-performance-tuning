@@ -1,0 +1,103 @@
+/// One row per SQL code pattern (17): headline speed-up of the recommended form with its bootstrap 95% interval, gain class, hypothesis verdicts, correctness finding and recommendation. Related 1:1 to Pattern. Source: pattern_summary.csv.
+table 'Pattern Summary'
+
+	column 'Pattern No'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Pattern No
+
+	/// Which naive and recommended forms the headline speed-up compares, on which engine and data size.
+	column 'Headline Comparison'
+		dataType: string
+		sourceColumn: Headline Comparison
+
+	column Speed-up
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Speed-up
+
+	column 'Speed-up CI Low'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Speed-up CI Low
+
+	column 'Speed-up CI High'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Speed-up CI High
+
+	/// Large (10x or more), Material (2x to 10x), Small (1.2x to 2x) or None, judged on the lower end of the 95% interval.
+	column 'Gain Class'
+		dataType: string
+		sourceColumn: Gain Class
+		sortByColumn: 'Gain Class Sort'
+
+	column 'Gain Class Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Gain Class Sort
+
+	/// Number of distinct tests run for the pattern.
+	column Tests
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Tests
+
+	/// Number of variant timings recorded for the pattern.
+	column 'Variants Timed'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Variants Timed
+
+	/// Engines the pattern was timed on.
+	column Engines
+		dataType: string
+		sourceColumn: Engines
+
+	/// Hypotheses (H1 to H13) the pattern contributes to.
+	column Hypotheses
+		dataType: string
+		sourceColumn: Hypotheses
+
+	/// Verdicts of those hypotheses.
+	column 'Hypothesis Verdicts'
+		dataType: string
+		sourceColumn: Hypothesis Verdicts
+
+	/// Where a supposedly equivalent rewrite returns a different answer on this data, what differs.
+	column 'Correctness Finding'
+		dataType: string
+		sourceColumn: Correctness Finding
+
+	/// Yes when the pattern has a correctness finding.
+	column 'Has Correctness Finding'
+		dataType: string
+		sourceColumn: Has Correctness Finding
+
+	/// Recommended practice for the pattern, based on the measured results.
+	column Recommendation
+		dataType: string
+		sourceColumn: Recommendation
+
+	partition 'Pattern Summary' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Python Outputs Folder" & "pattern_summary.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"pattern_no", "headline_comparison", "speedup", "ci_low", "ci_high", "gain_class", "gain_sort", "tests", "variants_timed", "engines", "hypotheses", "hypothesis_verdicts", "correctness_finding", "has_correctness_finding", "recommendation"}),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"pattern_no", Int64.Type}, {"speedup", type number}, {"ci_low", type number}, {"ci_high", type number}, {"gain_sort", Int64.Type}, {"tests", Int64.Type}, {"variants_timed", Int64.Type}, {"has_correctness_finding", Int64.Type}, {"headline_comparison", type text}, {"gain_class", type text}, {"engines", type text}, {"hypotheses", type text}, {"hypothesis_verdicts", type text}, {"correctness_finding", type text}, {"recommendation", type text}}, "en-US"),
+				    Flag = Table.TransformColumns(Typed, {{"has_correctness_finding", each if _ = 1 then "Yes" else "No", type text}}),
+				    Renamed = Table.RenameColumns(Flag, {{"pattern_no", "Pattern No"}, {"headline_comparison", "Headline Comparison"}, {"speedup", "Speed-up"}, {"ci_low", "Speed-up CI Low"}, {"ci_high", "Speed-up CI High"}, {"gain_class", "Gain Class"}, {"gain_sort", "Gain Class Sort"}, {"tests", "Tests"}, {"variants_timed", "Variants Timed"}, {"engines", "Engines"}, {"hypotheses", "Hypotheses"}, {"hypothesis_verdicts", "Hypothesis Verdicts"}, {"correctness_finding", "Correctness Finding"}, {"has_correctness_finding", "Has Correctness Finding"}, {"recommendation", "Recommendation"}})
+				in
+				    Renamed
+

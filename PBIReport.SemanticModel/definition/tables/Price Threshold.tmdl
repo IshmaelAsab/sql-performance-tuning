@@ -1,0 +1,16 @@
+/// What-if parameter: order line price used by the selectivity measures. Disconnected.
+table 'Price Threshold'
+	lineageTag: bb96da23-7845-4bf1-b61c-6f2e4203f542
+
+	/// Order line total price selected for the selectivity measures.
+	column 'Price Threshold'
+		formatString: $#,##0
+		lineageTag: 623d8e91-4f6e-471c-b62f-d08a7f35c09e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Price Threshold]
+
+	partition 'Price Threshold' = calculated
+		mode: import
+		source = SELECTCOLUMNS ( GENERATESERIES ( 0, 1000, 5 ), "Price Threshold", [Value] )
+

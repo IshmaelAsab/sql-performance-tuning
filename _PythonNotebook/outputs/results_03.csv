@@ -1,0 +1,49 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+scaling_exponent,Median row by full sort,slope,1.0722196929187744,,,,3
+scaling_exponent,Median row by full sort,ci_low,1.0629178626759959,,,,3
+scaling_exponent,Median row by full sort,ci_high,1.0830754127062097,,,,3
+scaling_exponent,"MAX, full scan",slope,0.9917051558291353,,,,3
+scaling_exponent,"MAX, full scan",ci_low,0.9494316192872159,,,,3
+scaling_exponent,"MAX, full scan",ci_high,1.0178413495385994,,,,3
+scaling_exponent,"MAX, columnar scan",slope,0.4274446075448072,,,,3
+scaling_exponent,"MAX, columnar scan",ci_low,0.4101475680658968,,,,3
+scaling_exponent,"MAX, columnar scan",ci_high,0.43967292784722645,,,,3
+scaling_exponent,"MAX, index edge",slope,0.004965266635891688,,,,3
+scaling_exponent,"MAX, index edge",ci_low,-0.021474587947092023,,,,3
+scaling_exponent,"MAX, index edge",ci_high,0.03957051084818205,,,,3
+scaling_exponent,First row (LIMIT 1),slope,-0.019269198455339538,,,,3
+scaling_exponent,First row (LIMIT 1),ci_low,-0.05461770629052774,,,,3
+scaling_exponent,First row (LIMIT 1),ci_high,0.011289158607744428,,,,3
+scaling_curve,10000,Median row by full sort,6.464299978688359,10000.0,1.0,ms,3
+scaling_curve,30000,Median row by full sort,22.556399984750897,30000.0,1.0,ms,3
+scaling_curve,100000,Median row by full sort,81.37029997305945,100000.0,1.0,ms,3
+scaling_curve,300000,Median row by full sort,253.822400001809,300000.0,1.0,ms,3
+scaling_curve,1000000,Median row by full sort,954.4703999999911,1000000.0,1.0,ms,3
+scaling_curve,3000000,Median row by full sort,2945.909100002609,3000000.0,1.0,ms,3
+scaling_curve,10000,"MAX, full scan",0.8493000059388578,10000.0,2.0,ms,3
+scaling_curve,30000,"MAX, full scan",2.058400015812367,30000.0,2.0,ms,3
+scaling_curve,100000,"MAX, full scan",7.6360999955795705,100000.0,2.0,ms,3
+scaling_curve,300000,"MAX, full scan",24.45530000841245,300000.0,2.0,ms,3
+scaling_curve,1000000,"MAX, full scan",78.93560000229627,1000000.0,2.0,ms,3
+scaling_curve,3000000,"MAX, full scan",240.156699961517,3000000.0,2.0,ms,3
+scaling_curve,10000,"MAX, columnar scan",0.7036000024527311,10000.0,3.0,ms,3
+scaling_curve,30000,"MAX, columnar scan",1.0328000062145293,30000.0,3.0,ms,3
+scaling_curve,100000,"MAX, columnar scan",1.3796999701298773,100000.0,3.0,ms,3
+scaling_curve,300000,"MAX, columnar scan",1.8836000235751271,300000.0,3.0,ms,3
+scaling_curve,1000000,"MAX, columnar scan",3.57220001751557,1000000.0,3.0,ms,3
+scaling_curve,3000000,"MAX, columnar scan",9.332899993751198,3000000.0,3.0,ms,3
+scaling_curve,10000,"MAX, index edge",0.13960001524537802,10000.0,4.0,ms,3
+scaling_curve,30000,"MAX, index edge",0.13639999087899923,30000.0,4.0,ms,3
+scaling_curve,100000,"MAX, index edge",0.14479999663308263,100000.0,4.0,ms,3
+scaling_curve,300000,"MAX, index edge",0.13729999773204327,300000.0,4.0,ms,3
+scaling_curve,1000000,"MAX, index edge",0.1449999981559813,1000000.0,4.0,ms,3
+scaling_curve,3000000,"MAX, index edge",0.13920001219958067,3000000.0,4.0,ms,3
+scaling_curve,10000,First row (LIMIT 1),0.1770000089891255,10000.0,5.0,ms,3
+scaling_curve,30000,First row (LIMIT 1),0.13679999392479658,30000.0,5.0,ms,3
+scaling_curve,100000,First row (LIMIT 1),0.16420002793893218,100000.0,5.0,ms,3
+scaling_curve,300000,First row (LIMIT 1),0.13810000382363796,300000.0,5.0,ms,3
+scaling_curve,1000000,First row (LIMIT 1),0.1357999863103032,1000000.0,5.0,ms,3
+scaling_curve,3000000,First row (LIMIT 1),0.15269999857991934,3000000.0,5.0,ms,3
+pattern_headline,1,speedup,1725.2634979455875,1.0,1.0,MAX at 3 million rows: full scan vs index edge (SQLite),3
+pattern_headline,1,ci_low,1515.6482728710555,1.0,2.0,MAX at 3 million rows: full scan vs index edge (SQLite),3
+pattern_headline,1,ci_high,1855.8664847925045,1.0,3.0,MAX at 3 million rows: full scan vs index edge (SQLite),3

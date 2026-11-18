@@ -1,0 +1,71 @@
+/// One row per hypothesis (H1 to H13): statement, decision rule fixed before measurement, measured statistic, verdict (Supported / Partly supported / Rejected) and evidence. Source: hypothesis_results.csv.
+table 'Hypothesis Results'
+
+	/// Hypothesis identifier, H1 to H13.
+	column Hypothesis
+		dataType: string
+		sourceColumn: Hypothesis
+		sortByColumn: 'Hypothesis Sort'
+
+	/// Solution pillar of the hypothesis.
+	column Pillar
+		dataType: string
+		sourceColumn: Pillar
+
+	/// The hypothesis as stated in the plan.
+	column Statement
+		dataType: string
+		sourceColumn: Statement
+
+	/// The rule, fixed before measurement, that decides the verdict.
+	column 'Decision Rule'
+		dataType: string
+		sourceColumn: Decision Rule
+
+	/// The statistic measured against the rule.
+	column Measured
+		dataType: string
+		sourceColumn: Measured
+
+	/// Supported, Partly supported or Rejected under the decision rule fixed before measurement.
+	column Verdict
+		dataType: string
+		sourceColumn: Verdict
+		sortByColumn: 'Verdict Sort'
+
+	/// Supporting evidence and caveats.
+	column Evidence
+		dataType: string
+		sourceColumn: Evidence
+
+	/// Python notebook that tested the hypothesis.
+	column Notebook
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Notebook
+
+	column 'Hypothesis Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Hypothesis Sort
+
+	column 'Verdict Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Verdict Sort
+
+	partition 'Hypothesis Results' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Python Outputs Folder" & "hypothesis_results.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"id", "pillar", "statement", "decision_rule", "statistic", "verdict", "evidence", "notebook", "sort", "verdict_sort"}),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"notebook", Int64.Type}, {"sort", Int64.Type}, {"verdict_sort", Int64.Type}, {"id", type text}, {"pillar", type text}, {"statement", type text}, {"decision_rule", type text}, {"statistic", type text}, {"verdict", type text}, {"evidence", type text}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"id", "Hypothesis"}, {"pillar", "Pillar"}, {"statement", "Statement"}, {"decision_rule", "Decision Rule"}, {"statistic", "Measured"}, {"verdict", "Verdict"}, {"evidence", "Evidence"}, {"notebook", "Notebook"}, {"sort", "Hypothesis Sort"}, {"verdict_sort", "Verdict Sort"}})
+				in
+				    Renamed
+

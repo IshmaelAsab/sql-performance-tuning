@@ -1,0 +1,909 @@
+[
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Executive"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Executive",
+  "slug": "executive",
+  "file": "executive_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Patterns Tested",
+   "_Measures.Patterns with Large Gain",
+   "_Measures.Patterns with No Gain",
+   "_Measures.Patterns with Correctness Finding",
+   "_Measures.Hypotheses Supported",
+   "_Measures.Hypotheses Rejected"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1240,
+  "h": 76,
+  "page": "Executive",
+  "slug": "executive",
+  "file": "executive_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "Speed-up of the recommended form by pattern (log scale; below 1 = slower)",
+  "fields": [
+   "Pattern.Pattern",
+   "_Measures.Headline Speed-up"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 620,
+  "h": 440,
+  "page": "Executive",
+  "slug": "executive",
+  "file": "executive_03.png",
+  "role": "core"
+ },
+ {
+  "type": "tableEx",
+  "title": "Hypothesis register (rules fixed before measurement)",
+  "fields": [
+   "Hypothesis Results.Hypothesis",
+   "Hypothesis Results.Verdict",
+   "Hypothesis Results.Statement"
+  ],
+  "x": 660,
+  "y": 240,
+  "w": 600,
+  "h": 216,
+  "page": "Executive",
+  "slug": "executive",
+  "file": "executive_04.png",
+  "role": "core"
+ },
+ {
+  "type": "tableEx",
+  "title": "Correctness findings: a faster form that changes the answer",
+  "fields": [
+   "Pattern.Pattern",
+   "Pattern Summary.Correctness Finding"
+  ],
+  "x": 660,
+  "y": 464,
+  "w": 600,
+  "h": 216,
+  "page": "Executive",
+  "slug": "executive",
+  "file": "executive_05.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Scaling"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Scaling",
+  "slug": "scaling",
+  "file": "scaling_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Variants Timed",
+   "_Measures.Median Runtime (ms)",
+   "_Measures.Median Headline Speed-up",
+   "_Measures.Variants with Different Result"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1240,
+  "h": 76,
+  "page": "Scaling",
+  "slug": "scaling",
+  "file": "scaling_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "lineChart",
+  "title": "Median runtime by access path as the table grows (ms, log-log)",
+  "fields": [
+   "Scaling Curves.Rows in Table",
+   "Scaling Curves.Access Path",
+   "_Measures.Scaling Runtime (ms)"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 760,
+  "h": 440,
+  "page": "Scaling",
+  "slug": "scaling",
+  "file": "scaling_03.png",
+  "role": "core"
+ },
+ {
+  "type": "tableEx",
+  "title": "Scaling exponent (1 = linear, 0 = constant)",
+  "fields": [
+   "Scaling Curves.Access Path",
+   "_Measures.Scaling Exponent"
+  ],
+  "x": 800,
+  "y": 240,
+  "w": 460,
+  "h": 216,
+  "page": "Scaling",
+  "slug": "scaling",
+  "file": "scaling_04.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "Same SQL on two engines (median ms, log scale)",
+  "fields": [
+   "Analytics Results.Item",
+   "Analytics Results.Series",
+   "_Measures.Result Value"
+  ],
+  "x": 800,
+  "y": 464,
+  "w": 460,
+  "h": 216,
+  "page": "Scaling",
+  "slug": "scaling",
+  "file": "scaling_05.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Index Lab"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Index lab",
+  "slug": "index_lab",
+  "file": "index_lab_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Lines at Price Threshold",
+   "_Measures.Price Selectivity %",
+   "_Measures.Free Lines",
+   "_Measures.Distinct Line Prices"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 960,
+  "h": 76,
+  "page": "Index lab",
+  "slug": "index_lab",
+  "file": "index_lab_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "slicer",
+  "title": "",
+  "fields": [
+   "Price Threshold.Price Threshold"
+  ],
+  "x": 1000,
+  "y": 156,
+  "w": 260,
+  "h": 76,
+  "page": "Index lab",
+  "slug": "index_lab",
+  "file": "index_lab_03.png",
+  "role": "kpi"
+ },
+ {
+  "type": "lineChart",
+  "title": "Seek vs scan as more rows match (median ms, log scale; x = share of rows matched)",
+  "fields": [
+   "Analytics Results.Item",
+   "Analytics Results.Series",
+   "_Measures.Result Value"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 620,
+  "h": 440,
+  "page": "Index lab",
+  "slug": "index_lab",
+  "file": "index_lab_04.png",
+  "role": "core"
+ },
+ {
+  "type": "lineChart",
+  "title": "Top-N by price: index walk vs scan and sort (median ms, log)",
+  "fields": [
+   "Analytics Results.Item",
+   "Analytics Results.Series",
+   "_Measures.Result Value"
+  ],
+  "x": 660,
+  "y": 240,
+  "w": 600,
+  "h": 216,
+  "page": "Index lab",
+  "slug": "index_lab",
+  "file": "index_lab_05.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "Speed-up from leaving the column bare in the predicate (x)",
+  "fields": [
+   "Analytics Results.Item",
+   "_Measures.Result Value"
+  ],
+  "x": 660,
+  "y": 464,
+  "w": 600,
+  "h": 216,
+  "page": "Index lab",
+  "slug": "index_lab",
+  "file": "index_lab_06.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Pattern"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Composite",
+  "slug": "composite",
+  "file": "composite_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Subscriber Starts",
+   "_Measures.Cohort Stops",
+   "_Measures.Stop Rate",
+   "_Measures.Stop Rate CI Lower",
+   "_Measures.Stop Rate CI Upper"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1240,
+  "h": 76,
+  "page": "Composite",
+  "slug": "composite",
+  "file": "composite_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "pivotTable",
+  "title": "Median ms: seven queries under four index designs",
+  "fields": [
+   "Analytics Results.Series",
+   "Analytics Results.Item",
+   "_Measures.Result Value"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 620,
+  "h": 440,
+  "page": "Composite",
+  "slug": "composite",
+  "file": "composite_03.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "Stop rate by market, subscribers who started on 26 Dec 2005",
+  "fields": [
+   "Subscribers.Market",
+   "_Measures.Stop Rate"
+  ],
+  "x": 660,
+  "y": 240,
+  "w": 600,
+  "h": 216,
+  "page": "Composite",
+  "slug": "composite",
+  "file": "composite_04.png",
+  "role": "core"
+ },
+ {
+  "type": "lineChart",
+  "title": "Average unit price by month, products under $100 (USD), 2015-2016",
+  "fields": [
+   "Calendar.Year Month",
+   "_Measures.Avg Calendar Unit Price under 100",
+   "_Measures.Avg Book Unit Price under 100"
+  ],
+  "x": 660,
+  "y": 464,
+  "w": 600,
+  "h": 216,
+  "page": "Composite",
+  "slug": "composite",
+  "file": "composite_05.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Rewrites"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Rewrites",
+  "slug": "rewrites",
+  "file": "rewrites_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Join Inflation Factor",
+   "_Measures.Unrecognised States",
+   "_Measures.States without Top Product",
+   "_Measures.Holiday Ship-or-Bill Lines",
+   "_Measures.Variants with Different Result"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1240,
+  "h": 76,
+  "page": "Rewrites",
+  "slug": "rewrites",
+  "file": "rewrites_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "Patterns 9 to 12: naive, recommended and alternative forms (median ms, log)",
+  "fields": [
+   "Benchmark Results.Test",
+   "Benchmark Results.Variant Role",
+   "_Measures.Median Runtime (ms)"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 620,
+  "h": 440,
+  "page": "Rewrites",
+  "slug": "rewrites",
+  "file": "rewrites_03.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "True orders vs rows after joining to ZIP codes (four largest states, log)",
+  "fields": [
+   "Analytics Results.Item",
+   "Analytics Results.Series",
+   "_Measures.Result Value"
+  ],
+  "x": 660,
+  "y": 240,
+  "w": 600,
+  "h": 216,
+  "page": "Rewrites",
+  "slug": "rewrites",
+  "file": "rewrites_04.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "States with no order for each top-10 product (product id)",
+  "fields": [
+   "Analytics Results.Item",
+   "_Measures.Result Value"
+  ],
+  "x": 660,
+  "y": 464,
+  "w": 600,
+  "h": 216,
+  "page": "Rewrites",
+  "slug": "rewrites",
+  "file": "rewrites_05.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Subscriber Base"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Subscribers",
+  "slug": "subscribers",
+  "file": "subscribers_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Active Subscribers",
+   "_Measures.Subscriber Starts",
+   "_Measures.Subscriber Stops",
+   "_Measures.Net Subscriber Change"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 960,
+  "h": 76,
+  "page": "Subscribers",
+  "slug": "subscribers",
+  "file": "subscribers_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "slicer",
+  "title": "",
+  "fields": [
+   "Subscribers.Market"
+  ],
+  "x": 1000,
+  "y": 156,
+  "w": 260,
+  "h": 76,
+  "page": "Subscribers",
+  "slug": "subscribers",
+  "file": "subscribers_03.png",
+  "role": "kpi"
+ },
+ {
+  "type": "lineChart",
+  "title": "Active subscribers on the first day of each month (event method)",
+  "fields": [
+   "Calendar.Date",
+   "_Measures.Active Subscribers"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 820,
+  "h": 440,
+  "page": "Subscribers",
+  "slug": "subscribers",
+  "file": "subscribers_04.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "Starts and stops by year",
+  "fields": [
+   "Calendar.Year",
+   "_Measures.Subscriber Starts",
+   "_Measures.Subscriber Stops"
+  ],
+  "x": 860,
+  "y": 240,
+  "w": 400,
+  "h": 216,
+  "page": "Subscribers",
+  "slug": "subscribers",
+  "file": "subscribers_05.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "Active subscribers by market (end of data)",
+  "fields": [
+   "Subscribers.Market",
+   "_Measures.Active Subscribers"
+  ],
+  "x": 860,
+  "y": 464,
+  "w": 400,
+  "h": 216,
+  "page": "Subscribers",
+  "slug": "subscribers",
+  "file": "subscribers_06.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Households"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Households",
+  "slug": "households",
+  "file": "households_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Active Households",
+   "_Measures.Ordering Households",
+   "_Measures.Household Entries",
+   "_Measures.Household Exits"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 960,
+  "h": 76,
+  "page": "Households",
+  "slug": "households",
+  "file": "households_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "slicer",
+  "title": "",
+  "fields": [
+   "Active Window Days.Active Window Days"
+  ],
+  "x": 1000,
+  "y": 156,
+  "w": 260,
+  "h": 76,
+  "page": "Households",
+  "slug": "households",
+  "file": "households_03.png",
+  "role": "kpi"
+ },
+ {
+  "type": "lineChart",
+  "title": "Households with an order in the window ending on the first day of each month",
+  "fields": [
+   "Calendar.Date",
+   "_Measures.Active Households"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 820,
+  "h": 440,
+  "page": "Households",
+  "slug": "households",
+  "file": "households_04.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "Households entering and leaving the active base (365-day window)",
+  "fields": [
+   "Calendar.Year",
+   "_Measures.Household Entries",
+   "_Measures.Household Exits"
+  ],
+  "x": 860,
+  "y": 240,
+  "w": 400,
+  "h": 216,
+  "page": "Households",
+  "slug": "households",
+  "file": "households_05.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "Orders by year",
+  "fields": [
+   "Calendar.Year",
+   "_Measures.Orders"
+  ],
+  "x": 860,
+  "y": 464,
+  "w": 400,
+  "h": 216,
+  "page": "Households",
+  "slug": "households",
+  "file": "households_06.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Prices and Holidays"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Prices",
+  "slug": "prices",
+  "file": "prices_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Record Price Days",
+   "_Measures.Price Increase Days",
+   "_Measures.Products with Price History",
+   "_Measures.Average Days Since Holiday",
+   "_Measures.Orders per Day"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1240,
+  "h": 76,
+  "page": "Prices",
+  "slug": "prices",
+  "file": "prices_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "Orders vs same-year weekday average, by days since a national holiday (1 = average)",
+  "fields": [
+   "Analytics Results.Item",
+   "_Measures.Result Value"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 700,
+  "h": 440,
+  "page": "Prices",
+  "slug": "prices",
+  "file": "prices_03.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredColumnChart",
+  "title": "Products by number of record-price days (first ship date counts)",
+  "fields": [
+   "Products.Record Price Days",
+   "_Measures.Products"
+  ],
+  "x": 740,
+  "y": 240,
+  "w": 520,
+  "h": 216,
+  "page": "Prices",
+  "slug": "prices",
+  "file": "prices_04.png",
+  "role": "core"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "2015 orders by most recent national holiday (top five)",
+  "fields": [
+   "Calendar.Most Recent National Holiday",
+   "_Measures.Orders"
+  ],
+  "x": 740,
+  "y": 464,
+  "w": 520,
+  "h": 216,
+  "page": "Prices",
+  "slug": "prices",
+  "file": "prices_05.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Data Quality"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Data quality",
+  "slug": "data_quality",
+  "file": "data_quality_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Unrecognised State Orders",
+   "_Measures.Orders ZIP Not in Census",
+   "_Measures.Orders without Customer",
+   "_Measures.Top ZIP Share of State",
+   "_Measures.Population"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1240,
+  "h": 76,
+  "page": "Data quality",
+  "slug": "data_quality",
+  "file": "data_quality_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "clusteredBarChart",
+  "title": "Largest single ZIP code's share of state population (top 12 states)",
+  "fields": [
+   "ZipCensus.Stab",
+   "_Measures.Top ZIP Share of State"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 620,
+  "h": 440,
+  "page": "Data quality",
+  "slug": "data_quality",
+  "file": "data_quality_03.png",
+  "role": "core"
+ },
+ {
+  "type": "tableEx",
+  "title": "Order state codes not in the census list",
+  "fields": [
+   "Orders.State",
+   "_Measures.Unrecognised State Orders"
+  ],
+  "x": 660,
+  "y": 240,
+  "w": 600,
+  "h": 216,
+  "page": "Data quality",
+  "slug": "data_quality",
+  "file": "data_quality_04.png",
+  "role": "core"
+ },
+ {
+  "type": "lineChart",
+  "title": "Cumulative population share (y) by share of ZIP codes, smallest first (x)",
+  "fields": [
+   "Analytics Results.Item",
+   "_Measures.Result Value"
+  ],
+  "x": 660,
+  "y": 464,
+  "w": 600,
+  "h": 216,
+  "page": "Data quality",
+  "slug": "data_quality",
+  "file": "data_quality_05.png",
+  "role": "core"
+ },
+ {
+  "type": "textbox",
+  "title": "",
+  "fields": [],
+  "x": 20,
+  "y": 100,
+  "w": 600,
+  "h": 580,
+  "page": "Glossary",
+  "slug": "glossary",
+  "file": "glossary_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "textbox",
+  "title": "",
+  "fields": [],
+  "x": 640,
+  "y": 100,
+  "w": 620,
+  "h": 300,
+  "page": "Glossary",
+  "slug": "glossary",
+  "file": "glossary_02.png",
+  "role": "headline"
+ },
+ {
+  "type": "tableEx",
+  "title": "Decision rules and verdicts",
+  "fields": [
+   "Hypothesis Results.Hypothesis",
+   "Hypothesis Results.Verdict",
+   "Hypothesis Results.Decision Rule"
+  ],
+  "x": 640,
+  "y": 410,
+  "w": 620,
+  "h": 270,
+  "page": "Glossary",
+  "slug": "glossary",
+  "file": "glossary_03.png",
+  "role": "core"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Pattern"
+  ],
+  "x": 20,
+  "y": 98,
+  "w": 1240,
+  "h": 52,
+  "page": "Pattern detail",
+  "slug": "pattern_detail",
+  "file": "pattern_detail_01.png",
+  "role": "headline"
+ },
+ {
+  "type": "cardVisual",
+  "title": "",
+  "fields": [
+   "_Measures.Headline Speed-up",
+   "_Measures.Headline Speed-up CI Low",
+   "_Measures.Headline Speed-up CI High",
+   "_Measures.Variants Timed",
+   "_Measures.Variants with Different Result"
+  ],
+  "x": 20,
+  "y": 156,
+  "w": 1100,
+  "h": 76,
+  "page": "Pattern detail",
+  "slug": "pattern_detail",
+  "file": "pattern_detail_02.png",
+  "role": "kpi"
+ },
+ {
+  "type": "tableEx",
+  "title": "Every variant timed for this pattern",
+  "fields": [
+   "Benchmark Results.Test",
+   "Benchmark Results.Engine",
+   "Benchmark Results.Variant",
+   "Benchmark Results.Variant Role",
+   "Benchmark Results.Rows in Table",
+   "_Measures.Median Runtime (ms)",
+   "Benchmark Results.Result Match",
+   "Benchmark Results.Plan Type"
+  ],
+  "x": 20,
+  "y": 240,
+  "w": 820,
+  "h": 440,
+  "page": "Pattern detail",
+  "slug": "pattern_detail",
+  "file": "pattern_detail_03.png",
+  "role": "core"
+ },
+ {
+  "type": "tableEx",
+  "title": "Headline comparison, verdicts and recommendation",
+  "fields": [
+   "Pattern Summary.Headline Comparison",
+   "Pattern Summary.Hypothesis Verdicts",
+   "Pattern Summary.Recommendation"
+  ],
+  "x": 860,
+  "y": 240,
+  "w": 400,
+  "h": 440,
+  "page": "Pattern detail",
+  "slug": "pattern_detail",
+  "file": "pattern_detail_04.png",
+  "role": "core"
+ }
+]

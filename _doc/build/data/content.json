@@ -1,0 +1,4112 @@
+{
+ "notebooks": [
+  {
+   "no": 1,
+   "file": "01_data_preparation.ipynb",
+   "title": "01 Data preparation",
+   "question": "",
+   "review": "The reference chapter runs its 17 code patterns against the SQLBook tables `Orders`, `OrderLines`, `Customers`,\n`Products`, `Campaigns`, `Subscribers`, `Calendar` and `ZipCensus`. The same eight tables are prepared here.\n`ZipCensus` keeps the 13 columns the semantic model keeps.",
+   "method": "* **Extract conventions.** The files were written by `bcp`: an empty field is `NULL`; a single NUL character is an empty string. Both are preserved.\n* **Types.** Money columns are `DECIMAL(19,4)` in parquet and DuckDB, and `REAL` in SQLite. Dates are `DATE` (ISO text in SQLite).\n* **No keys, no indexes** in SQLite: every index in later notebooks is created deliberately and dropped afterwards.\n* **Event tables** follow the SQL listings: household activity (pattern 15), product price history (pattern 16), subscriber events (pattern 14).",
+   "conclusion": "* All eight source tables load with the row counts in the manifest; the raw files are unchanged since extraction.\n* SQLite and DuckDB hold identical data, and **23 base figures equal the Power BI measures exactly**, including revenue of $13,708,896.30 at both order and line grain.\n* The three event tables reproduce the model's event logic: 167,519 household entries and exits, 6,023 record-price days, and an active base of 2,390,793 subscribers.",
+   "recommendations": "* Use these layers, not the raw files, in every later notebook, so that all results share one reconciled base.\n* Rerun this notebook first whenever the raw files change; it fails if any figure stops matching Power BI.",
+   "caveats": "3,424 orders have no customer record; 41 order state codes and the ZIP codes of 6,513 orders are not in the census; 181 subscribers have no start date and one stops before it starts (excluded from the active base). SQLite stores money as floating point; the totals above still match to the cent.",
+   "figures": []
+  },
+  {
+   "no": 2,
+   "file": "02_method_crosschecks.ipynb",
+   "title": "02 Method cross-checks",
+   "question": "",
+   "review": "The reference chapter insists that performance measurement is an evidence problem: repeated runs, cache effects and concurrency all matter.\nA single timing proves little, and a faster query with a different answer proves nothing.",
+   "method": "* **Protocol under test:** 1 warm-up run, 7 timed runs, each fetching the full result; median and interquartile range reported.\n* **M1** times one query 60 times and resamples groups of 7 to estimate how much a median-of-7 moves by chance.\n* **M3** computes each figure four ways. The Power BI value is the DAX measure exported in Phase 2.",
+   "conclusion": "The timer, the equivalence check and the bootstrap behave as required, and the four computation routes agree on every figure.\nThe benchmark protocol approved in the plan (1 warm-up, 7 runs, median) is fit for purpose on this machine.",
+   "recommendations": "* Report a speed-up only together with its interval and only after the equivalence check has passed.\n* Treat differences smaller than 10% (the M1 pass threshold; the measured relative standard error of a median-of-7 was at most 3.7%, and single runs varied by up to 7.1%) as \"no material difference\".\n* Simulated coverage of the bootstrap interval was 96% over 200 simulations (nominal 95%), so the intervals are not optimistic on this evidence; verdicts still use thresholds well away from 1x.",
+   "caveats": "Timings are from one laptop with other programs running. They describe ratios and growth rates, not what SQL Server would take.",
+   "figures": [
+    "02_timer_stability"
+   ]
+  },
+  {
+   "no": 3,
+   "file": "03_scaling_access_paths.ipynb",
+   "title": "03 Scaling and access paths (code pattern 1)",
+   "question": "How should query cost be described as data grows, and why do two short statements behave so differently at scale?",
+   "review": "Pattern 1 contrasts `SELECT TOP 1 *` (can stop after one row) with `SELECT MAX(TotalPrice)` (must look at every row unless an index\nlets the engine read the answer from one end of a B-tree). The declarative SQL is identical in the scan and the index case; only the access path differs.",
+   "method": "* **Unit of analysis:** one timed execution of one query at one table size on one engine.\n* **Data:** `OrderLines` replicated to 10 thousand, 30 thousand, 100 thousand, 300 thousand, 1 million and 3 million rows in a temporary SQLite file (deleted at the end).\n* **Access paths (SQLite):** first row (`LIMIT 1`); `MAX` forced to scan (`NOT INDEXED`); `MAX` through an index on `TotalPrice`; a full sort (median row by `ORDER BY ... LIMIT 1 OFFSET n/2`, no index).\n* **Columnar comparison:** the same `MAX` in DuckDB (scan, parallel, vectorised).\n* **Statistic:** slope *k* of log(runtime) on log(rows) using every individual run, with a bootstrap 95% interval. *k* near 0 is constant time, near 1 linear, slightly above 1 for sorting.",
+   "conclusion": "**Reading the result.** The table above gives the verdict computed from the measured slopes. In plain terms:\n\n* The scanned `MAX` costs time in proportion to the rows it reads; ten times the data costs about ten times the time.\n* The indexed `MAX` reads one end of the B-tree and takes the same fraction of a millisecond at every size, so its advantage grows without limit as the table grows.\n* Sorting grows slightly faster than linearly, and is the most expensive path at every size.\n* The columnar engine also scans, with a slope well below 1 at these sizes because fixed start-up cost dominates small tables; it is far faster per row than the row store but cannot beat an index for a single-value lookup.\n* **Secondary test met for the row-store scan and the sort, not for the columnar scan.** A straight line fitted on the five smaller sizes predicts the 3-million-row runtime of the row-store scan within 7% and overestimates the sort by 4%. It underestimates the columnar scan by 48% (its curve bends upward once fixed costs stop dominating). Extrapolating from small tables was reliable for the row-store paths in this run, not for the columnar engine; in earlier development runs the scan and sort errors were larger, so treat any extrapolation with caution.",
+   "recommendations": "* Describe expensive queries by their growth class, not their current runtime: a linear query that is acceptable today is ten times slower at ten times the volume.\n* For \"latest\", \"largest\", \"smallest\" and top-N questions on large tables, provide an index on the ordering column; the saving grows with the table.\n* Do not judge a query by how short it is. `MAX` and `LIMIT 1` look alike and differ by orders of magnitude.",
+   "caveats": "Larger tables are replications of the 286,017 real order lines, so the value distribution is constant by construction. The floor of about 0.14 ms for the indexed lookup and the first-row query is mostly Python call overhead, not engine work; it does not change their growth class.",
+   "figures": [
+    "03_complexity_simulation",
+    "03_scaling_curves"
+   ]
+  },
+  {
+   "no": 4,
+   "file": "04_engine_differences_cte.ipynb",
+   "title": "04 Engine differences and CTEs (code pattern 2)",
+   "question": "Does wrapping logic in a common table expression (CTE) cost performance, and how much does the answer depend on the engine?",
+   "review": "Pattern 2 makes two points. First, a non-recursive CTE is usually inlined by the optimiser, so the CTE and the \"substituted\" query\nshould run the same, but not every engine does this. Second, `COUNT(DISTINCT ...)` is sort- or hash-heavy and its cost varies by engine.\nThe printed example filters orders with recency under 100 days in Florida, measured from a fixed reference date of 1 October 2016.",
+   "method": "* **Engines:** SQLite (row store) and DuckDB (columnar, parallel). Same data, no indexes.\n* **Test A, recency filter:** CTE form, inline form, and a third form that leaves `OrderDate` bare (`OrderDate > reference - 100 days`).\n* **Test B, distinct count:** `COUNT(DISTINCT PaymentType)` per order date against a two-step rewrite (distinct pairs, then count).\n* **Test C, engine ratio:** four aggregation queries run unchanged on both engines.\n* Every variant passes the result-equivalence check before timings are compared. Speed-ups carry bootstrap 95% intervals.",
+   "conclusion": "**Reading the result.** The verdict above is computed from the measurements.\n\n* **The CTE was not free in this run.** The CTE form was slower than the inline form on both engines, by more than the 10% allowed in advance, so H2's CTE part fails and the hypothesis is only partly supported.\n  The measured gaps were 10.4% on SQLite and 15.1% on DuckDB; the SQLite interval includes 1x, the DuckDB interval does not. In earlier development runs both gaps were within a few percent, so this part of H2 sits close to its threshold and should be re-measured on the target platform. The reference's warning still applies: inlining is an optimiser decision, to be checked per platform.\n* **The predicate matters on both engines.** Leaving `OrderDate` bare lets the engine compare the stored value directly instead of computing a date difference for every row;\n  it is the fastest form on both engines even without an index. With an index (notebook 07) the gain becomes much larger.\n* **Engines are not interchangeable.** The same aggregation SQL runs between 7.2 and 82 times faster on the columnar engine, with the widest gap on the 5-million-row table.\n  A tuning rule learned on one platform must be re-measured on another.",
+   "recommendations": "* Use CTEs for clarity; confirm once per platform that the CTE and the inline form take the same time.\n* Write filters against the stored column, never against an expression of it.\n* Re-benchmark the query library whenever the platform changes; do not carry timing folklore across engines.",
+   "caveats": "Two embedded engines bracket the range of behaviour but neither is SQL Server. `COUNT(DISTINCT PaymentType)` has only six distinct values, a mild case; high-cardinality distinct counts are costlier.",
+   "figures": [
+    "04_cte_vs_inline",
+    "04_engine_comparison"
+   ]
+  },
+  {
+   "no": 5,
+   "file": "05_performance_101.ipynb",
+   "title": "05 Performance improvement 101 (code pattern 3)",
+   "question": "How much unnecessary work do everyday query habits create, before any index is considered?",
+   "review": "Pattern 3 lists the cheapest improvements: do not join a table that contributes nothing, filter rows in `WHERE` rather than groups in `HAVING`,\navoid `DISTINCT` and `UNION` when no duplicates can occur, and return only the columns needed. The reference states that\n`COUNT(*)` over `Orders JOIN Customers` gives \"the same business answer\" as `COUNT(*)` over `Orders`.",
+   "method": "* Five naive/lean pairs, each timed on SQLite and DuckDB with the standard protocol.\n* **Result-equivalence first:** a pair whose two forms return different results is reported as a correctness finding, not as a speed-up.\n* A row-count audit shows how many rows each stage of the pipeline handles.",
+   "conclusion": "**Reading the result.** The verdict is computed above. The findings behind it:\n\n* **The \"unnecessary\" join is not harmless, it is wrong.** It is slower *and* it silently loses 3,424 orders whose customer id has no\n  customer record. An inner join is a filter. Remove it when the question does not need it; keep it only when that filter is intended.\n* **Filtering early is the cheaper form** on the row store (3.0x here); the columnar engine pushes the filter down by itself, so the two forms cost almost the same there (1.17x, interval including 1x). On a 33-thousand-row table the absolute saving is small either way. The audit shows why the principle\n  matters at scale: the late filter aggregates every row and builds every group only to discard most of them.\n* `UNION` pays for a de-duplication that cannot change the result when the branches are disjoint; `UNION ALL` was faster on both engines. For `DISTINCT` on already-unique rows the difference was modest, 1.34x on the row store and 1.04x on the columnar engine, because fetching 193 thousand rows dominates.\n* Fewer columns means less data to move: selecting two columns instead of all of them was 2.9x faster on the row store and 1.8x faster on the columnar engine.",
+   "recommendations": "* Treat every join in a counting query as a claim about the data, and test it: compare the count with and without the join.\n* Put row filters in `WHERE`; reserve `HAVING` for conditions on aggregates.\n* Use `UNION ALL` and plain `SELECT` unless duplicates are possible and unwanted.\n* Name the columns needed instead of `SELECT *`.",
+   "caveats": "The only sub-millisecond queries are the lean counts of pair A (about 0.3 ms on SQLite and 0.5 ms on DuckDB); their ratios carry the widest intervals. Pair E returns different column sets by design and is excluded from the equivalence check.",
+   "figures": [
+    "05_perf101_duckdb",
+    "05_perf101_sqlite"
+   ]
+  },
+  {
+   "no": 6,
+   "file": "06_index_basics_ordering.ipynb",
+   "title": "06 Index basics, ordering and aggregation (code patterns 4 and 5)",
+   "question": "When does a single-column index pay off, and when does it stop paying?",
+   "review": "Patterns 4 and 5 introduce the B-tree index on `OrderLines(TotalPrice)`: equality (`= 0`), a second non-indexed predicate applied after\nthe seek, index-only counting, range and `IN` predicates, then ordered access for `TOP n ... ORDER BY`, `WITH TIES`, `GROUP BY` and `MIN`/`MAX`.\nThe equality predicate `TotalPrice = 0` matches 44,852 of 286,017 lines (15.7%): frequent enough that an index is not an obvious win.",
+   "method": "* **Engine:** SQLite, the row store with B-tree indexes. (DuckDB scans columns and has no comparable seek path; it is the comparison engine in other notebooks.)\n* **Forcing the path:** `NOT INDEXED` forces a table scan; `INDEXED BY` forces the index. The optimiser's own choice is timed as well.\n* **Selectivity ladder:** equality predicates on prices of increasing frequency, then range predicates up to 100% of rows; each returns full rows (`SELECT *`), so every match needs a row lookup.\n* **Break-even:** the selectivity at which forced index and scan take the same time, by log-linear interpolation between ladder steps.\n* Indexes are created at the start and dropped at the end.",
+   "conclusion": "**Reading the result.** The verdict is computed above. What the measurements show:\n\n* **Selectivity decides.** For a predicate that matches 1 to 100 rows the index is 67x to 174x faster than reading the table, and still about 10x faster at 0.34% of rows (the exact multiples are in the ladder table).\n  The advantage shrinks as more rows match, because each match costs a separate row lookup.\n* **The scan's cost changes far less.** It reads the whole table every time, so it takes about 25 ms for a few rows; its cost then rises with the rows it must return (131 ms at 15.7%, 765 ms at 100%), while the index's row lookups grow faster still (1,262 ms at 100%).\n* **Covering beats seeking.** When the query needs only the indexed column (`COUNT(*)`, `MIN`, `GROUP BY TotalPrice`), the index answers alone and stays ahead even at low selectivity.\n* **Ordered access makes small top-N nearly free**; the benefit fades as N grows (253x at N = 10, 2.3x at N = 100,000), although walking the index was still faster at the largest N tested.\n* The optimiser chose the index plan in all five equality and range tests. Where the predicate keeps 15.7% of rows and full rows are returned, that choice is only marginally better than a scan (1.1x when forced), so the optimiser's choice is not a guarantee of a large gain.",
+   "recommendations": "* Index columns used in highly selective filters and in \"top / latest / lowest\" queries.\n* Do not expect an index to help a filter that keeps a large share of the table; prefer a covering index or accept the scan.\n* Keep statistics fresh (`ANALYZE` here, statistics maintenance on a server) so that the optimiser can make the seek-or-scan choice itself; avoid index hints in production code.",
+   "caveats": "All data fits in memory, so row lookups are cheap; on a disk-bound server each lookup can be a random read and the break-even moves to a much lower selectivity. `WITH TIES` does not exist in SQLite; the boundary-value form returns the same rows.",
+   "figures": [
+    "06_price_selectivity",
+    "06_seek_vs_scan_breakeven",
+    "06_topn_cost"
+   ]
+  },
+  {
+   "no": 7,
+   "file": "07_sargability_thrashing.ipynb",
+   "title": "07 Sargability limits and index thrashing (code pattern 6)",
+   "question": "Which ways of writing a filter stop an index from being used, and when is an index a burden rather than a help?",
+   "review": "A predicate is *sargable* when the engine can turn it into a search on an index: the column stands alone on one side, compared with a\nconstant of the same type. Pattern 6 lists the usual ways this is broken (`CAST(col AS date) = ...`, `LEFT(col, 1) = 'Q'`,\n`col + 0 = 0`, comparing a column with a constant of another type) and then warns about *thrashing*: an index that causes more random\nreads, or more maintenance, than it saves.",
+   "method": "* **Engine:** SQLite with indexes on `Orders(OrderDate)`, `Orders(ZipCode)`, `ZipCensus(County)` and `OrderLines(TotalPrice)`.\n* **Pairs:** each predicate is written once with the column wrapped and once with the column bare. The optimiser chooses the plan freely; the plan is recorded.\n* **Thrashing, read side:** returning rows in index order needs one row lookup per row; compared with scan-and-sort as the number of rows grows.\n* **Thrashing, write side:** time to load all order lines into an empty table carrying 0, 1 or 3 indexes.\n* SQLite converts a constant to the column's type rather than the column to the constant's, so the implicit-conversion case is shown with the explicit `CAST` a stricter engine would apply.",
+   "conclusion": "**Reading the result.** The verdict is computed above from the plans and timings.\n\n* **The plan tells the story.** With the column wrapped, the engine has to evaluate the expression for every row, so it reads the whole table (or the whole index) even though a\n  perfectly good index exists. With the column bare, it seeks straight to the matching rows.\n* **The size of the gain follows selectivity.** Pairs that match fewer than a thousand rows gain 7.3x to 245x (date function 245x, arithmetic 12.0x, prefix 11.0x, type conversion 7.3x). The recency pair, which returns over four thousand full rows, gains least\n  and falls below the 5x threshold set in advance; that is why the hypothesis is not fully supported even though every plan changes as predicted.\n* **Reading through an index pays for small results only.** Fetching the first 50 rows in index order is about 120 times faster than sorting the table; for the whole table the advantage shrinks to about 1.3x.\n* **Indexes have a price on every write.** One index made the bulk load nearly four times slower and three indexes about 32 times slower.",
+   "recommendations": "* Review checklist for every `WHERE` and `JOIN`: column alone on one side; constant of the column's own type; date ranges written as `>= start AND < end`; prefix searches as `LIKE 'x%'`.\n* Store data in the type it is compared in (dates as dates, numbers as numbers) so that no conversion is needed.\n* Index for the queries that are selective and frequent; remove indexes nothing uses, because every one of them slows each load.",
+   "caveats": "In-memory lookups understate the read-side cost of index order on a disk-bound system. Pattern 6's \"today\" filter uses 20 September 2016, the last order date, because the data ends in 2016.",
+   "figures": [
+    "07_index_write_cost",
+    "07_sargable_pairs"
+   ]
+  },
+  {
+   "no": 8,
+   "file": "08_composite_indexes_joins.ipynb",
+   "title": "08 Composite indexes on one table and across joins (code patterns 7 and 8)",
+   "question": "Which index design fits which query? And, from the same pattern, do subscriber stop rates differ by market?",
+   "review": "Pattern 7 walks through seven single-table queries on `OrderLines(TotalPrice, NumUnits)`: two equalities, an equality plus a range,\ngrouping, and sorting. Its eighth query computes a stop rate with a confidence interval by market for one start date on the\n5-million-row `Subscribers` table, and argues for an index starting with `StartDate`, then `Market`.\nPattern 8 extends the idea to joins: the table carrying the filter should drive the join, and multi-table queries need a portfolio of indexes.",
+   "method": "* **Engine:** SQLite. For each index design, all other benchmark indexes are dropped, the design is created, statistics are refreshed, and the query is run as written (the optimiser chooses).\n* **Designs on OrderLines:** none; single `(TotalPrice)`; composite `(TotalPrice, NumUnits)`; reversed `(NumUnits, TotalPrice)`.\n* **Designs on Subscribers:** none; `(Market, StartDate)`; `(StartDate, Market)`; covering `(StartDate, Market, StopType)`.\n* **H12 statistics:** normal-approximation interval as in the reference SQL, Wilson interval as a check, pairwise two-proportion z-tests with Holm adjustment, Cohen's *h* as effect size. Stop counts are reconciled to the Power BI measures.",
+   "conclusion": "**Reading the result.** Both verdicts are computed above.\n\n* **The equality-first composite index `(TotalPrice, NumUnits)` beat no index on every query,** usually by a wide margin, and the single-column index on six of the seven queries (on the group-by-price query the single-column index was about 1.1x faster).\n* **Column order mattered, but less than expected where the hypothesis predicted it.** For the three queries with an equality on `TotalPrice`, the reversed index took 1.0x to 1.4x the runtime of the equality-first index (Q2 1.4x, Q4 1.2x, Q6 1.0x):\n  `NumUnits` has few distinct values, so the engine can still reach the `TotalPrice = 0` entries cheaply inside each `NumUnits` group. None of the three reaches the 2x threshold set in advance, so H6 is rejected. (In development runs one ratio occasionally exceeded 2x, so the result is not robust either way.)\n  Order mattered most elsewhere: grouping by price needs the index led by `TotalPrice`, and \"range on price, sort by units\" needs the index led by `NumUnits`, because an index can deliver rows in the order of its leading column only.\n* **A well-chosen index turns a 5-million-row scan into a lookup.** The stop-rate query for one start date reads a few thousand index entries instead of every subscriber, whichever composite design is used; with only three markets, leading with `Market` costs three short seeks instead of one.\n* **Across joins**, the row store builds a temporary index on every run when none exists. A permanent index on the join key removes that cost, and a covering index led by the filter column lets the filtered table drive the join. The gain is large for the selective two-table join (about 9x) and modest for the three-table aggregate (about 1.4x), which still reads most of the order lines; the columnar engine's hash join is faster than every indexed variant there.\n* **Business finding:** for the 26 December 2005 cohort the smallest market's stop rate is 13 to 14 points below the two larger markets'; the intervals do not overlap. The two larger markets are statistically indistinguishable.",
+   "recommendations": "* Design composite indexes from the workload and test the candidates; rules of thumb about column order did not predict the fastest design for these queries. Put equality filters first; when the filter is a range, lead with the column the query must read *in order* (group or sort) instead.\n* Add the selected columns to cover frequent queries.\n* For cohort analysis on the subscriber table, provide an index containing `StartDate` and `Market`.\n* Index join keys on the larger side of frequent joins, with the filter column first on the driving table; for large aggregating joins expect more from a columnar engine than from indexes.\n* Investigate why the smallest market retains this cohort better (plan mix, channel, tenure) before applying its practices elsewhere; one start date is one cohort.",
+   "caveats": "Stop status is as of the end of the data (28 Dec 2006), so the cohort has been observed for about one year. The normal-approximation interval is adequate at these sample sizes (the Wilson interval agrees to within a fraction of a point). Index build time and storage are not included in query timings.",
+   "figures": [
+    "08_avg_price_by_month",
+    "08_index_design_matrix",
+    "08_join_three_tables",
+    "08_join_two_tables",
+    "08_stop_rate_by_market",
+    "08_stop_rate_index_designs"
+   ]
+  },
+  {
+   "no": 9,
+   "file": "09_or_rewrites.ipynb",
+   "title": "09 Rewriting OR conditions (code pattern 9)",
+   "question": "When is `OR` harmless, and when should it be rewritten as `UNION ALL`, separate joins or separate subqueries?",
+   "review": "Pattern 9 moves from an `OR` on one column (usually fine), through an `OR` of two-column conditions, the same across a join, an `OR`\ninside a join predicate (order lines shipped *or* billed on a national holiday), to an `OR` of two different columns inside a subquery\n(ZIP codes with high household *or* family income). The suggested rewrites give each branch its own access path.",
+   "method": "* **Engines:** SQLite with indexes on every column the branches filter or join on; DuckDB without indexes as the columnar comparison.\n* **Equivalence first.** `UNION ALL` does not remove duplicates, so a rewrite is only valid if no row satisfies two branches; this is tested for each case.\n* The business figures behind the cases are reconciled to the Power BI measures.",
+   "conclusion": "**Reading the result.** The verdict is computed above; the table of speed-ups shows where it comes from.\n\n* **On the row store, with indexes in place, no rewrite was materially faster.** SQLite splits most `OR` conditions (O2, O3, O5) into separate index searches by itself, so the hand-written `UNION ALL`, split joins and split subqueries\n  run in about the same time as the `OR` form. The hypothesis is rejected for this engine.\n* **On the columnar engine the picture is mixed.** The `OR` inside a join predicate is the one case where a rewrite pays off clearly: two equality joins can use hash joins, the `OR` join cannot, and the rewrite is\n  about 12 times faster. The `UNION ALL` rewrites, in contrast, are *slower* there, because each branch scans the table again.\n* **`OR` on one column is harmless** on both engines; it behaves like an `IN` list.\n* **Rewrites are not automatically equivalent.** `UNION ALL` double-counts any row that satisfies two branches, and an `OR` join returns one row per matching calendar day where the two-join form returns one per order line.\n  On this data no row satisfies two branches in O1 to O4. In O5 ten ZIP codes meet both income thresholds, but its rewrite keeps two `IN` subqueries joined by `OR` rather than `UNION ALL`, so it still returns the same 1,054 orders. The duplicate-risk table is the test that must pass before a rewrite is trusted.",
+   "recommendations": "* Do not rewrite `OR` by habit. Look at the plan first; rewrite only where it shows a scan or a nested-loop join that the rewrite would avoid, and measure.\n* Prefer two equality joins to one join with `OR` in its condition on engines that rely on hash joins.\n* Before any `UNION ALL` rewrite, run the duplicate-risk query (rows satisfying more than one branch must be zero).",
+   "caveats": "SQLite applies its own OR-to-index-union optimisation; engines without it would show larger gains from the rewrites, engines with a stronger one smaller gains. High-income ZIP codes are rare (1,054 orders), so case O5 is a small-result case.",
+   "figures": [
+    "09_or_rewrites_duckdb",
+    "09_or_rewrites_sqlite"
+   ]
+  },
+  {
+   "no": 10,
+   "file": "10_antijoin_inflation_absence.ipynb",
+   "title": "10 Anti-joins, join inflation and absence tests (code patterns 10, 11 and 12)",
+   "question": "Which order states are not valid? How badly does joining before aggregating inflate counts?",
+   "review": "* **Pattern 10** finds order states missing from the census reference list, moving from `NOT IN` over every order to anti-joins that first reduce orders to distinct states.\n* **Pattern 11** joins `Orders` to `ZipCensus` on state. Every order matches every ZIP code of its state, so counts taken after the join are inflated; `COUNT(DISTINCT)` repairs the answer at a price, pre-aggregation avoids the problem.\n* **Pattern 12** asks for states with zero orders containing the most popular product and warns that counting everything to learn that \"none exist\" is wasted work.",
+   "method": "* **Engines:** SQLite and DuckDB. Pattern 12's correlated forms need an index on `OrderLines(OrderId, ProductId)` (with `Orders(State, OrderId)`) in SQLite to be feasible at all; both are created for all variants of that test.\n* **Equivalence first:** variants are compared with a reference form; a mismatch is investigated as a correctness finding.\n* **Heavy naive forms:** the full state join produces 223 million rows. DuckDB runs it in full. For SQLite it is timed on 5%, 10% and 20% samples of orders and extrapolated linearly; extrapolated values are labelled.\n* **NULL safety:** `NOT IN` is re-run against a reference list containing one `NULL`.",
+   "conclusion": "**Reading the result.** Both verdicts are computed above.\n\n* **Join inflation is a correctness problem before it is a performance problem.** The naive query reports order counts that are about 1,157 times too high.\n  `COUNT(DISTINCT)` repairs the numbers but still builds 223 million rows and is the slowest form of all. Aggregating each side first never builds them and is several hundred to over a thousand times faster (the speed-up table gives the exact figures; the row-store figure is extrapolated).\n* **Anti-joins: the syntax mattered less than the access path.** All four forms return the same 41 states. On the columnar engine all four run in about 5 to 12 ms, with the forms that reduce orders to distinct states first about twice as fast as `NOT IN` over every order.\n  On the row store without an index on the reference column, `NOT EXISTS` was the *slowest* form, because it rescans the reference list for each state, while `NOT IN` builds a lookup once. That is why H9 is only partly supported.\n* **`NOT EXISTS` is still the safe form.** With a single `NULL` in the reference list, `NOT IN` silently returns no states at all; `NOT EXISTS` still returns 41.\n* **Two of the reference's \"equivalent\" absence queries answer a different question.** The per-order forms (`COUNT(*) = 0` and `NOT EXISTS` inside `Orders`) list every state\n  that has *some* order without the product: all 92. Only the per-state forms answer \"states with *zero* orders containing it\": 21, in agreement with the Power BI measure.\n* Among forms that answer the same question, `NOT EXISTS` was clearly faster than `COUNT(*) = 0` only per order on the columnar engine; per order on the row store the two tied, and per state on the columnar engine the pre-filtered anti-join and the join with `HAVING` both beat it. Its advantage is correctness, not speed.",
+   "recommendations": "* Never count across a one-to-many join; aggregate to the join grain first. Add a control to KPI queries: the sum of grouped counts must equal the base-table count.\n* Use `NOT EXISTS` for \"is not in\" and \"has none\" questions, and give it an index on the looked-up column on a row store; never use `NOT IN` against a column that can hold `NULL`.\n* State the grain of an absence question explicitly (\"no order in the state\" versus \"an order without\"), and test the query on a case with a known answer.\n* Act on the reference-data finding: 41 state codes on 3,154 orders are not in the census list (Canadian provinces, military codes, typing errors, one empty value).",
+   "caveats": "The row-store timing of the naive 223-million-row join is an extrapolation from samples, labelled as such. Pattern 12 runs with an index on `OrderLines(OrderId, ProductId)` in SQLite because the correlated forms are infeasible without one; all variants benefit from it equally.",
+   "figures": [
+    "10_join_inflation"
+   ]
+  },
+  {
+   "no": 11,
+   "file": "11_window_shares.ipynb",
+   "title": "11 Window shares by state (code pattern 13)",
+   "question": "What share of its state's population does each ZIP code hold, and how concentrated is population within states?",
+   "review": "\"Share of group total\" is the most common analytic calculation. The join form computes the group totals in a derived table and joins them back;\nthe window form (`SUM(...) OVER (PARTITION BY ...)`) keeps row-level detail and the group total in one pass. The same shape appears in DAX as a measure divided by\nthe same measure with a filter removed (`ZIP Share of State Population` in the model).",
+   "method": "* **Engines:** SQLite and DuckDB, no indexes.\n* **Two sizes:** ZIP share of state population (32,989 rows, the reference example) and each order line's share of its order total (286,017 rows, the same shape on a larger table).\n* **Concentration:** Gini coefficient of ZIP populations within each state, the largest ZIP's share, and the Lorenz curve for the country. The largest share is reconciled to the Power BI measure `Top ZIP Share of State`.",
+   "conclusion": "**Reading the result.** The table above gives the outcome of both checks, computed from the measurements.\n\n* The window form and the join form return identical rows. The window form is shorter and cannot go wrong through a mismatched join key.\n* It ran within about 5% of the join form on the columnar engine and on the larger order-line table, but took about 1.2x the join form's time for ZIP shares on the row store, so check W2 fails: a window needs the rows of each partition together (a sort or a hash), a join needs a lookup structure on the totals. Neither is dramatically cheaper for this\n  shape. The large gains from window functions come from the patterns in notebooks 12 and 13, where they replace *repeated* work.\n* **Business finding:** population is highly concentrated. Half of the residents live in a small fraction of ZIP codes, and in the least populous states a single ZIP code holds\n  close to a tenth of the state.",
+   "recommendations": "* Use the window form for share-of-total calculations: one pass, no join to get wrong.\n* Do not expect a speed-up from it by itself; judge it on clarity and correctness.\n* Use the state concentration table when planning by ZIP code: in highly concentrated states a handful of ZIP codes cover most of the market.",
+   "caveats": "Census population is a snapshot (309.1 million in total). ZIP code areas vary greatly in size, so \"share of state\" reflects both settlement and how areas are drawn. The 51 \"states\" include the District of Columbia, which has few ZIP codes.",
+   "figures": [
+    "11_lorenz_population",
+    "11_top_zip_share_by_state",
+    "11_window_vs_join"
+   ]
+  },
+  {
+   "no": 12,
+   "file": "12_active_base_events.ipynb",
+   "title": "12 Active subscribers and active households (code patterns 14 and 15)",
+   "question": "How many subscribers are active on each day? How many households have ordered in the last 365 days?",
+   "review": "* **Pattern 14.** The calendar method asks, for every day, \"how many subscribers started on or before this day and have not stopped?\", rescanning the subscriber table per day.\n  The event method turns each start into +1 and each stop into -1, sums by date, and takes a running total: one pass, whatever the number of days.\n* **Pattern 15.** A household is active for 365 days after an order. The calendar method counts distinct households per day over a date-range join. The event method uses `LAG` and `LEAD` to find where a household's\n  active spell begins and ends, then applies the same running total.",
+   "method": "* **Engines:** SQLite and DuckDB. The calendar method is timed for 3, 7 and 14 reporting days to show how its cost grows; the event method's cost depends little on the number of days.\n* **Three event variants:** the query as printed in the reference; a corrected query where needed; and a read from the pre-aggregated event table built in notebook 01.\n* **Equivalence** is checked on the reporting window and, for the whole history, day by day in DuckDB.\n* Daily counts are reconciled to the Power BI measures `Active Subscribers` and `Active Households` (reference case G04).",
+   "conclusion": "**Reading the result.** The verdict is computed above for the four question-engine combinations.\n\n* **The hypothesis as stated is not supported.** On a 7-day window the event *query* was not ten times faster than the calendar query on either engine, and on the row store it was slower:\n  it has a large fixed cost (ten million start and stop events must be grouped and ordered every time), while seven per-day counts over 5 million rows cost less than that.\n* **The cost structures differ exactly as the pattern says.** The calendar method's cost grows with every reporting day; the event method's cost grows far more slowly. The lines cross at about 18 days on the row store (extrapolated; at 14 days the calendar method is still about 20% cheaper)\n  and before three days on the columnar engine. For a month or a year of daily values the event method wins on both.\n* **The decisive gain comes from storing the events, not from the query form.** Reading the pre-aggregated subscriber event table returns the same daily counts in about a millisecond, hundreds to thousands of times faster than either query; for households the stored table gains less (a few times), because its running total is still computed at query time.\n* **The printed event queries are not exact.** For subscribers, the printed query subtracts the stops of subscribers who have no start date, so it runs slightly below the calendar method; restricting to valid dates makes it equal to the calendar method and to Power BI.\n  For households, the printed query removes a household on day 365, one day early, and differs from the calendar method on most days of the history; moving the exit to day 366 makes it exact on every day.\n* **Business findings:** the subscriber base peaked and has since declined as monthly stops overtook starts; the active household base tracks order volume with a one-year memory.",
+   "recommendations": "* Maintain the event tables (daily starts and stops; household entries and exits) as part of the data load, as this solution does, and report \"active on each day\" from them.\n* Use the event query form when many days are needed and no event table exists; for a handful of days the calendar form can be the cheaper one.\n* Validate any event rewrite against the calendar formulation on a sample of days before trusting it: both printed rewrites needed a correction.\n* Review the days flagged in the anomaly scan (listed above; they include spikes in both starts and stops) with the business owner; isolated spikes often mark bulk administrative changes, not customer behaviour.",
+   "caveats": "181 subscribers have no start date and one stops before starting; they are excluded from the active base (and from the Power BI measures). Subscriber data ends on 28 Dec 2006, order data on 20 Sep 2016. The anomaly scan is descriptive: it flags days for review and makes no causal claim.",
+   "figures": [
+    "12_active_households",
+    "12_active_subscribers",
+    "12_active_subscribers_scaling",
+    "12_calendar_vs_event_households",
+    "12_calendar_vs_event_subscribers",
+    "12_starts_vs_stops"
+   ]
+  },
+  {
+   "no": 13,
+   "file": "13_price_records_holidays.ipynb",
+   "title": "13 Record-setting prices and the most recent holiday (code patterns 16 and 17)",
+   "question": "How often does each product reach a new all-time maximum price? Which national holiday most recently preceded each order, and does demand change after a holiday?",
+   "review": "* **Pattern 16.** The correlated form asks, for every order line, whether its unit price exceeds the maximum of all earlier lines of the same product. The window form computes a running maximum per product once and compares it with its previous value.\n* **Pattern 17.** The correlated form looks up, for every order, the latest national holiday on or before the order date. The window form merges orders and holidays into one time-ordered stream and carries the latest holiday date forward.",
+   "method": "* **Engines:** SQLite and DuckDB. The correlated forms need indexes in SQLite to be feasible (`OrderLines(ProductId, ShipDate, UnitPrice)`, `Calendar(HolidayType, Date)`); they are present for every variant of the test.\n* **Pattern 16 in SQLite** is timed on products whose id ends in 1 to 4 (about 40% of products); the correlated form is quadratic in the number of lines per product and the full table takes minutes per run. DuckDB runs the full table.\n* **Equivalence:** the printed window query counts a product's first ship date as a record; the correlated query cannot. Both definitions are compared.\n* **H13:** daily orders are divided by the average for the same year and weekday. The statistic is the mean of that index on days 1 to 7 after a national holiday against all other days. The permutation test shifts the holiday calendar by a random number of days (5,000 shifts), which preserves the autocorrelation of orders. A regression with year-month and weekday effects is a cross-check.",
+   "conclusion": "**Reading the result.** Both verdicts are computed above.\n\n* **Record-price days: the window rewrite wins clearly on both engines.** The correlated form looks back over all earlier lines of the product for every line, so its cost grows with the square of the lines per product;\n  the window form makes one ordered pass. The gain is an order of magnitude or more.\n* **Most recent holiday: the correlated lookup was the faster form.** With an index on the holiday calendar, each order finds its holiday in one short seek, while the window form has to sort orders and holidays together.\n  This is the case the reference itself calls \"reasonable if the calendar table is small and well indexed\". The window rewrite is not a universal improvement; H11 is only partly supported.\n* **Where the engine offers an as-of join, that was the fastest and most direct form** for \"most recent X as of each row\".\n* **The two record-price queries in the reference do not count the same thing.** The window query counts a product's first ship date as a \"record\"; the correlated query counts only days on which the price rose above every earlier price.\n  The second is the business meaning of a price increase. Most products never have one.\n* **Holiday effect: not established.** Orders in the week after a national holiday are higher on the simple index, but the permutation test does not rule out chance, and the excess is concentrated after Thanksgiving, New Year and Christmas, that is, in the seasonal peak.\n  Once year-month effects are included in the regression, the estimate is small and its interval includes zero. The hypothesis table reports this as partly supported under the pre-set rule (large point estimate, no statistical support); it should not be read as evidence of a holiday effect.",
+   "recommendations": "* Replace per-row \"look back over history\" subqueries with running aggregates (`MAX() OVER`, `LAG`).\n* Keep a correlated or as-of lookup for \"latest reference row\" questions when the reference table is small and indexed; do not rewrite it as a window by default.\n* Define \"record price\" explicitly (with or without the first price) before publishing the number; the two definitions differ by one per product.\n* Do not plan on a general post-holiday uplift. Treat the fourth quarter as seasonality and model it as such.",
+   "caveats": "The row-store timing for pattern 16 covers 40% of products. Unit price changes can reflect discounts and campaign pricing as well as list-price changes. The event study covers six years and 54 holidays; individual holidays have only six occurrences each, so the by-holiday table is descriptive.",
+   "figures": [
+    "13_holiday_correlated_vs_window",
+    "13_holiday_event_study",
+    "13_record_days_correlated_vs_window",
+    "13_record_price_distribution"
+   ]
+  },
+  {
+   "no": 14,
+   "file": "14_consolidated_exports.ipynb",
+   "title": "14 Consolidated exports for Power BI",
+   "question": "",
+   "review": "The plan (Section 6.4) defines the hand-over: `benchmark_results.csv` (pattern x variant x engine), `pattern_summary.csv` (one row per pattern),\n`hypothesis_results.csv` (one row per hypothesis), `analytics_results.csv` (long table of plotted points) and `scaling_curves.csv`.",
+   "method": "* Every notebook wrote four files to `outputs\\`: `bench_NN`, `runs_NN`, `hyp_NN`, `results_NN`. They are concatenated here; nothing is recomputed.\n* The scorecard classifies each pattern's headline speed-up: large (10x or more), material (2x to 10x), small (1.2x to 2x), none (below 1.2x). The class uses the lower end of the bootstrap interval, so a wide interval cannot inflate it.\n* Correctness findings are listed next to the speed-ups: a pattern can be fast and wrong.",
+   "conclusion": "The exports are complete and structurally valid. The hypothesis register above is the single list of verdicts for the solution; the scorecard chart ranks the 17 patterns by\nmeasured speed-up and marks those where the faster form also changed the answer.",
+   "recommendations": "* Load the five hand-over files into Power BI through one folder parameter (Phase 4); relate `benchmark_results` and `pattern_summary` to the `Pattern` table on `pattern_no`.\n* Sort `item` by `item_sort` and `series` by `series_sort` within a result set; use `item_key` and `series_key` when a visual mixes result sets.\n* Read the scorecard with the correctness column: where a finding is listed, the first action is to fix the query's meaning, then its speed.",
+   "caveats": "Speed-ups are ratios measured on two embedded engines on one laptop. They rank the patterns and show orders of magnitude; they are not forecasts for SQL Server. Headline comparisons differ in table size and in whether an index is present, as each label states, so compare classes rather than exact multiples across patterns.",
+   "figures": [
+    "14_pattern_scorecard"
+   ]
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "pillar": "P1 Scaling and access paths",
+   "statement": "A full-scan aggregate grows linearly with rows; an index-edge lookup is near constant.",
+   "decision_rule": "Scan slope 0.8-1.2 and indexed slope < 0.2",
+   "statistic": "scan slope 0.99 [0.95, 1.02]; index slope 0.00 [-0.02, 0.04]; at 3M rows the index is 1,725x faster [1,516, 1,856]",
+   "verdict": "Supported",
+   "evidence": "Sort slope 1.07; columnar scan slope 0.43; hold-out error 48%",
+   "notebook": "3",
+   "sort": "1",
+   "verdict_sort": "1"
+  },
+  {
+   "id": "H2",
+   "pillar": "P1 Scaling and access paths",
+   "statement": "Engines differ materially on the same SQL; CTE versus inline form does not.",
+   "decision_rule": "Engine ratio >= 5x on every aggregation query and CTE vs inline < 10% within each engine",
+   "statistic": "engine ratio 7.2x to 81.8x over 4 aggregation queries; CTE vs inline differs by 10.4% on SQLite and 15.1% on DuckDB",
+   "verdict": "Partly supported",
+   "evidence": "Queries with ratio >= 5x: 4 of 4",
+   "notebook": "4",
+   "sort": "2",
+   "verdict_sort": "2"
+  },
+  {
+   "id": "H3",
+   "pillar": "P1 Scaling and access paths",
+   "statement": "Removing an unnecessary join and filtering before aggregation cuts work without changing the answer.",
+   "decision_rule": "Both examples: identical results and >= 1.2x on both engines",
+   "statistic": "join example: 31.8x to 529.2x but results differ by 3,424 orders; HAVING vs WHERE: 1.17x to 3.03x with identical results",
+   "verdict": "Partly supported",
+   "evidence": "The reference's claim that the join gives the same answer is false on this data: 3,424 orders have no customer record",
+   "notebook": "5",
+   "sort": "3",
+   "verdict_sort": "2"
+  },
+  {
+   "id": "H4",
+   "pillar": "P2 Indexing and sargability",
+   "statement": "An index helps selective predicates, but the benefit disappears as selectivity falls.",
+   "decision_rule": ">= 5x below 1% selectivity and a break-even below 100%",
+   "statistic": "below 1% selectivity the index is 10x to 174x faster; break-even at 18% of rows; at 100% of rows the forced index takes 1.65x the scan time",
+   "verdict": "Supported",
+   "evidence": "TotalPrice = 0 (15.7% of rows): index speed-up 1.07x for full rows; index-only COUNT(*) is far cheaper",
+   "notebook": "6",
+   "sort": "4",
+   "verdict_sort": "1"
+  },
+  {
+   "id": "H5",
+   "pillar": "P2 Indexing and sargability",
+   "statement": "Wrapping an indexed column in a function, arithmetic or a type conversion forfeits the index.",
+   "decision_rule": "Every pair: scan for wrapped, seek for bare, and bare >= 5x faster",
+   "statistic": "bare-column form 3.1x to 245x faster; wrapped form scans without a seek in 5 of 5 pairs, bare form seeks in 5 of 5; pairs with identical results: 5 of 5",
+   "verdict": "Partly supported",
+   "evidence": "Thrashing: returning all rows in index order takes 0.77x the scan-and-sort time; 3 indexes make a bulk load 32.4x slower",
+   "notebook": "7",
+   "sort": "5",
+   "verdict_sort": "2"
+  },
+  {
+   "id": "H6",
+   "pillar": "P2 Indexing and sargability",
+   "statement": "Composite index column order matters once a range, grouping or sort is involved.",
+   "decision_rule": "(TotalPrice, NumUnits) at least 2x faster than (NumUnits, TotalPrice) on Q2, Q4 and Q6",
+   "statistic": "reversed / equality-first runtime: Q2 1.4x, Q4 1.2x, Q6 1.0x",
+   "verdict": "Rejected",
+   "evidence": "Fastest design per query: {'Q1 equality + equality': '(TotalPrice, NumUnits)', 'Q2 equality + range': '(TotalPrice, NumUnits)', 'Q3 group by price': '(TotalPrice)', 'Q4 equality, group by units': '(TotalPrice, NumUnits)', 'Q5 range, group by units': '(NumUnits, TotalPrice)', 'Q6 equality, sort by units': '(TotalPrice, NumUnits)', 'Q7 range, sort by units': '(NumUnits, TotalPrice)'}",
+   "notebook": "8",
+   "sort": "6",
+   "verdict_sort": "3"
+  },
+  {
+   "id": "H7",
+   "pillar": "P3 Query rewrites and correctness",
+   "statement": "Multi-column OR conditions are slower than UNION ALL or split-join rewrites.",
+   "decision_rule": "Four multi-column OR cases on SQLite with indexes: every rewrite same rows and >= 2x faster",
+   "statistic": "SQLite, indexes in place: O2 0.97x; O3 0.99x; O4 1.10x; O5 1.02x",
+   "verdict": "Rejected",
+   "evidence": "Same-column OR vs UNION ALL: 1.11x; rewrites at least 2x faster with identical rows: 0 of 4",
+   "notebook": "9",
+   "sort": "7",
+   "verdict_sort": "3"
+  },
+  {
+   "id": "H8",
+   "pillar": "P3 Query rewrites and correctness",
+   "statement": "Joining before aggregating inflates rows and cost; pre-aggregation removes both.",
+   "decision_rule": "Naive counts wrong, pre-aggregated counts reconcile, and pre-aggregation >= 10x faster on the full data",
+   "statistic": "inflation factor 1,157x; pre-aggregated totals reconcile: True; DuckDB speed-up at least 552x; SQLite about 1,926x (extrapolated)",
+   "verdict": "Supported",
+   "evidence": "SQLite naive time extrapolated from samples",
+   "notebook": "10",
+   "sort": "8",
+   "verdict_sort": "1"
+  },
+  {
+   "id": "H9",
+   "pillar": "P3 Query rewrites and correctness",
+   "statement": "NOT EXISTS beats NOT IN on the full table and COUNT(*) = 0 for absence tests.",
+   "decision_rule": "Identical lists and NOT EXISTS fastest or within 10% of fastest in all four engine-test combinations",
+   "statistic": "NOT EXISTS fastest or within 10% in 2 of 4 combinations; lists identical: True",
+   "verdict": "Partly supported",
+   "evidence": "The reference's per-order absence queries return 92 states, not the 21 states with zero orders containing the product",
+   "notebook": "10",
+   "sort": "9",
+   "verdict_sort": "2"
+  },
+  {
+   "id": "H10",
+   "pillar": "P4 Window functions and event logic",
+   "statement": "Event-based window logic beats calendar-driven correlated counting for active bases.",
+   "decision_rule": "Same daily counts and >= 10x faster for subscribers and households on both engines (7-day window)",
+   "statistic": "subscribers on SQLite: 0.5x; households on SQLite: 0.7x; subscribers on DuckDB: 3.3x; households on DuckDB: 1.6x",
+   "verdict": "Rejected",
+   "evidence": "Event query as printed: subscribers differ from the calendar method by [-9]; households differ on 2,177 of 2,544 days",
+   "notebook": "12",
+   "sort": "10",
+   "verdict_sort": "3"
+  },
+  {
+   "id": "H11",
+   "pillar": "P4 Window functions and event logic",
+   "statement": "Cumulative-max and carry-forward window rewrites beat correlated lookups.",
+   "decision_rule": "Identical results and >= 5x faster in all four pattern-engine combinations",
+   "statistic": "record price days on DuckDB: 16.5x; record price days on SQLite: 26.3x; most recent holiday on SQLite: 0.3x; most recent holiday on DuckDB: 0.8x",
+   "verdict": "Partly supported",
+   "evidence": "The window query as printed counts each product's first ship date; identical to the correlated form: False",
+   "notebook": "13",
+   "sort": "11",
+   "verdict_sort": "2"
+  },
+  {
+   "id": "H12",
+   "pillar": "P5 Business outcomes",
+   "statement": "Stop rates differ by market for a single start cohort.",
+   "decision_rule": "At least one pair of 95% intervals does not overlap, with a gap of at least 2 points",
+   "statistic": "Gotham 35.2% [33.2%, 37.2%]; Metropolis 34.0% [31.2%, 36.7%]; Smallville 20.9% [17.8%, 24.0%]",
+   "verdict": "Supported",
+   "evidence": "Gotham vs Metropolis: +1.2 pts, Holm p 0.47, h 0.03; Gotham vs Smallville: +14.3 pts, Holm p 9.7e-12, h 0.32; Metropolis vs Smallville: +13.1 pts, Holm p 7.4e-09, h 0.30",
+   "notebook": "8",
+   "sort": "12",
+   "verdict_sort": "1"
+  },
+  {
+   "id": "H13",
+   "pillar": "P5 Business outcomes",
+   "statement": "Order volume changes in the days after a national holiday.",
+   "decision_rule": "|effect| >= 10% on days 1-7 after a holiday (year and weekday adjusted) and permutation p < 0.05",
+   "statistic": "effect +27.3%, permutation p = 0.1334; regression cross-check +4.5% [-4.4%, +14.1%]",
+   "verdict": "Partly supported",
+   "evidence": "54 national holidays, 2010-2015; strongest and weakest holidays listed in the notebook",
+   "notebook": "13",
+   "sort": "13",
+   "verdict_sort": "2"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern_no": "1",
+   "pattern": "01 Order growth and access paths",
+   "pillar": "P1 Scaling and access paths",
+   "pillar_sort": "1",
+   "headline_comparison": "MAX at 3 million rows: full scan vs index edge (SQLite)",
+   "speedup": "1725.2634979455877",
+   "ci_low": "1515.6482728710555",
+   "ci_high": "1855.8664847925045",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "1",
+   "variants_timed": "30",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H1",
+   "hypothesis_verdicts": "H1 Supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Give 'latest / largest / top-N' queries an index on the ordering column; describe queries by growth class."
+  },
+  {
+   "pattern_no": "2",
+   "pattern": "02 Engine differences and CTEs",
+   "pillar": "P1 Scaling and access paths",
+   "pillar_sort": "1",
+   "headline_comparison": "Recency filter: CTE vs inline expression (SQLite)",
+   "speedup": "1.1041046599947115",
+   "ci_low": "0.9344602529262236",
+   "ci_high": "1.896861559128352",
+   "gain_class": "None (below 1.2x)",
+   "gain_sort": "4",
+   "tests": "6",
+   "variants_timed": "20",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H2",
+   "hypothesis_verdicts": "H2 Partly supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Use CTEs freely where the engine inlines them; re-benchmark when the platform changes."
+  },
+  {
+   "pattern_no": "3",
+   "pattern": "03 Performance improvement 101",
+   "pillar": "P1 Scaling and access paths",
+   "pillar_sort": "1",
+   "headline_comparison": "Count orders with and without a join to Customers (SQLite); results differ",
+   "speedup": "529.1845571417905",
+   "ci_low": "454.6976458069277",
+   "ci_high": "569.1819511845536",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "5",
+   "variants_timed": "20",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H3",
+   "hypothesis_verdicts": "H3 Partly supported",
+   "correctness_finding": "The join the reference calls unnecessary changes the answer: it drops 3,424 orders with no customer record.",
+   "has_correctness_finding": "1",
+   "recommendation": "Remove joins the question does not need, and test each join's effect on the count; filter in WHERE."
+  },
+  {
+   "pattern_no": "4",
+   "pattern": "04 Index creation and equality access",
+   "pillar": "P2 Indexing and sargability",
+   "pillar_sort": "2",
+   "headline_comparison": "Equality lookup matching 1 row(s): table scan vs index seek (SQLite)",
+   "speedup": "173.99449370752353",
+   "ci_low": "138.54583642798704",
+   "ci_high": "184.98601874629324",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "16",
+   "variants_timed": "37",
+   "engines": "SQLite",
+   "hypotheses": "H4",
+   "hypothesis_verdicts": "H4 Supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Index columns used in highly selective filters; expect nothing from an index on a low-selectivity filter."
+  },
+  {
+   "pattern_no": "5",
+   "pattern": "05 Indexes for ordering and aggregation",
+   "pillar": "P2 Indexing and sargability",
+   "pillar_sort": "2",
+   "headline_comparison": "Top 10 order lines by price: scan and sort vs index walk (SQLite)",
+   "speedup": "253.0450179050748",
+   "ci_low": "229.47538132830823",
+   "ci_high": "291.3722970688095",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "10",
+   "variants_timed": "20",
+   "engines": "SQLite",
+   "hypotheses": "H4",
+   "hypothesis_verdicts": "H4 Supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Use ordered indexes for top-N, MIN/MAX and grouping on the indexed column."
+  },
+  {
+   "pattern_no": "6",
+   "pattern": "06 Sargability and thrashing",
+   "pillar": "P2 Indexing and sargability",
+   "pillar_sort": "2",
+   "headline_comparison": "Prefix by function: wrapped vs bare column (SQLite, median of five pairs)",
+   "speedup": "10.95557092397163",
+   "ci_low": "9.676718394046762",
+   "ci_high": "13.432372442299236",
+   "gain_class": "Material (2x to 10x)",
+   "gain_sort": "2",
+   "tests": "9",
+   "variants_timed": "18",
+   "engines": "SQLite",
+   "hypotheses": "H5",
+   "hypothesis_verdicts": "H5 Partly supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Keep the column bare in every predicate; store data in the type it is compared in."
+  },
+  {
+   "pattern_no": "7",
+   "pattern": "07 Composite indexes on one table",
+   "pillar": "P2 Indexing and sargability",
+   "pillar_sort": "2",
+   "headline_comparison": "Stop rate for one start date in 5 million subscribers: no index vs covering index (SQLite)",
+   "speedup": "348.4779756194102",
+   "ci_low": "276.1799042541673",
+   "ci_high": "708.6854245726795",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "8",
+   "variants_timed": "33",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H6, H12",
+   "hypothesis_verdicts": "H6 Rejected; H12 Supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Design composite indexes from the workload and test candidates; put equality columns first; with a range filter, lead with the column read in order (group or sort)."
+  },
+  {
+   "pattern_no": "8",
+   "pattern": "08 Composite indexes across joins",
+   "pillar": "P2 Indexing and sargability",
+   "pillar_sort": "2",
+   "headline_comparison": "Three-table monthly average price: no index vs covering index portfolio (SQLite)",
+   "speedup": "1.3845059742831325",
+   "ci_low": "1.352161287716459",
+   "ci_high": "1.5690451861496597",
+   "gain_class": "Small (1.2x to 2x)",
+   "gain_sort": "3",
+   "tests": "2",
+   "variants_timed": "8",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H6",
+   "hypothesis_verdicts": "H6 Rejected",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Index join keys; put the filter column first on the driving table."
+  },
+  {
+   "pattern_no": "9",
+   "pattern": "09 Rewriting OR conditions",
+   "pillar": "P3 Query rewrites and correctness",
+   "pillar_sort": "3",
+   "headline_comparison": "Two-column OR across a join vs UNION ALL (SQLite, indexes in place)",
+   "speedup": "0.9873286659504616",
+   "ci_low": "0.930672062654017",
+   "ci_high": "1.058005693598982",
+   "gain_class": "None (below 1.2x)",
+   "gain_sort": "4",
+   "tests": "5",
+   "variants_timed": "22",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H7",
+   "hypothesis_verdicts": "H7 Rejected",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Do not rewrite OR by habit; rewrite only where the plan shows a scan or nested-loop join, and prove equivalence."
+  },
+  {
+   "pattern_no": "10",
+   "pattern": "10 Anti-joins for unrecognised states",
+   "pillar": "P3 Query rewrites and correctness",
+   "pillar_sort": "3",
+   "headline_comparison": "Unrecognised states: NOT IN on every order vs DISTINCT first + NOT EXISTS (SQLite)",
+   "speedup": "0.1650137705107779",
+   "ci_low": "0.1556724555948754",
+   "ci_high": "0.1762133456934994",
+   "gain_class": "None (below 1.2x)",
+   "gain_sort": "4",
+   "tests": "1",
+   "variants_timed": "8",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H9",
+   "hypothesis_verdicts": "H9 Partly supported",
+   "correctness_finding": "With one NULL in the reference list, NOT IN returns no states at all; NOT EXISTS still returns the 41 unrecognised states.",
+   "has_correctness_finding": "1",
+   "recommendation": "Use NOT EXISTS for NULL safety; on a row store index the looked-up column (unindexed it was slower than NOT IN here); never NOT IN against a nullable column."
+  },
+  {
+   "pattern_no": "11",
+   "pattern": "11 Group-by inflation",
+   "pillar": "P3 Query rewrites and correctness",
+   "pillar_sort": "3",
+   "headline_comparison": "Orders and ZIP codes per state: join then COUNT(DISTINCT) vs pre-aggregation (DuckDB, full 223M-row join)",
+   "speedup": "2791.0360147608108",
+   "ci_low": "2714.349016861791",
+   "ci_high": "3247.579911628671",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "1",
+   "variants_timed": "9",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H8",
+   "hypothesis_verdicts": "H8 Supported",
+   "correctness_finding": "Counting after the state join inflates order counts about 1,157 times.",
+   "has_correctness_finding": "1",
+   "recommendation": "Aggregate to the join grain before joining; reconcile grouped counts to the base table."
+  },
+  {
+   "pattern_no": "12",
+   "pattern": "12 Zero-count anti-existence",
+   "pillar": "P3 Query rewrites and correctness",
+   "pillar_sort": "3",
+   "headline_comparison": "Absence test per order: COUNT(*) = 0 vs NOT EXISTS (SQLite, index on OrderLines)",
+   "speedup": "1.039546723625462",
+   "ci_low": "0.8836996227868846",
+   "ci_high": "1.3562992076271054",
+   "gain_class": "None (below 1.2x)",
+   "gain_sort": "4",
+   "tests": "2",
+   "variants_timed": "10",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H9",
+   "hypothesis_verdicts": "H9 Partly supported",
+   "correctness_finding": "The reference's per-order absence queries list states with some order lacking the product, not states with none.",
+   "has_correctness_finding": "1",
+   "recommendation": "State the grain of an absence question explicitly; prefer NOT EXISTS for correctness, and measure, since a pre-filtered anti-join can be faster."
+  },
+  {
+   "pattern_no": "13",
+   "pattern": "13 Window shares by state",
+   "pillar": "P4 Window functions and event logic",
+   "pillar_sort": "4",
+   "headline_comparison": "Order line share of order total: join to derived totals vs window function (SQLite)",
+   "speedup": "0.9828357500587264",
+   "ci_low": "0.867661456907764",
+   "ci_high": "1.035022335317768",
+   "gain_class": "None (below 1.2x)",
+   "gain_sort": "4",
+   "tests": "2",
+   "variants_timed": "8",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "",
+   "hypothesis_verdicts": "",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Use window functions for share-of-total: one pass, no join to get wrong."
+  },
+  {
+   "pattern_no": "14",
+   "pattern": "14 Active subscribers by day",
+   "pillar": "P4 Window functions and event logic",
+   "pillar_sort": "4",
+   "headline_comparison": "Active subscribers for 7 days: calendar method vs pre-aggregated event table (SQLite, 5.07M rows); the event query itself was not faster",
+   "speedup": "12758.874804747473",
+   "ci_low": "11459.507502112208",
+   "ci_high": "15716.294807339003",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "3",
+   "variants_timed": "16",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H10",
+   "hypothesis_verdicts": "H10 Rejected",
+   "correctness_finding": "The printed event query subtracts stops of subscribers with no start date; restricted to valid dates it equals the calendar method.",
+   "has_correctness_finding": "1",
+   "recommendation": "Keep a daily event table of starts and stops and report the active base from it."
+  },
+  {
+   "pattern_no": "15",
+   "pattern": "15 Active households over a rolling window",
+   "pillar": "P4 Window functions and event logic",
+   "pillar_sort": "4",
+   "headline_comparison": "Active households for 7 days: calendar method vs pre-aggregated event table (SQLite); the event query itself was not faster",
+   "speedup": "2.3805090068656893",
+   "ci_low": "1.912131290256172",
+   "ci_high": "3.3725543157056537",
+   "gain_class": "Small (1.2x to 2x)",
+   "gain_sort": "3",
+   "tests": "2",
+   "variants_timed": "16",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H10",
+   "hypothesis_verdicts": "H10 Rejected",
+   "correctness_finding": "The printed event query removes a household one day early (day 365 instead of 366).",
+   "has_correctness_finding": "1",
+   "recommendation": "Keep household entry and exit events (LAG / LEAD); validate against the calendar formulation."
+  },
+  {
+   "pattern_no": "16",
+   "pattern": "16 Record-setting product prices",
+   "pillar": "P4 Window functions and event logic",
+   "pillar_sort": "4",
+   "headline_comparison": "Record price days on 40% of products: correlated subquery vs window function (SQLite, index present)",
+   "speedup": "26.263662388319368",
+   "ci_low": "25.793658220632192",
+   "ci_high": "36.14858465687625",
+   "gain_class": "Large (10x or more)",
+   "gain_sort": "1",
+   "tests": "2",
+   "variants_timed": "6",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H11",
+   "hypothesis_verdicts": "H11 Partly supported",
+   "correctness_finding": "The printed window query counts each product's first ship date as a record; the correlated query does not.",
+   "has_correctness_finding": "1",
+   "recommendation": "Replace per-row look-backs with running aggregates; define 'record' explicitly."
+  },
+  {
+   "pattern_no": "17",
+   "pattern": "17 Most recent holiday",
+   "pillar": "P4 Window functions and event logic",
+   "pillar_sort": "4",
+   "headline_comparison": "Most recent holiday for 2015 orders: correlated lookup vs window carry-forward (SQLite, index present)",
+   "speedup": "0.3439449591297322",
+   "ci_low": "0.3388929393103198",
+   "ci_high": "0.3622834283242888",
+   "gain_class": "None (below 1.2x)",
+   "gain_sort": "4",
+   "tests": "1",
+   "variants_timed": "5",
+   "engines": "DuckDB, SQLite",
+   "hypotheses": "H11, H13",
+   "hypothesis_verdicts": "H11 Partly supported; H13 Partly supported",
+   "correctness_finding": "",
+   "has_correctness_finding": "0",
+   "recommendation": "Keep an indexed correlated lookup, or an as-of join where the engine has one, for 'most recent X as of each row'; the window carry-forward was slower here."
+  }
+ ],
+ "output_dictionary": [
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "notebook",
+   "dtype": "int64",
+   "non_null": "286",
+   "example": "3"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "pattern_no",
+   "dtype": "int64",
+   "non_null": "286",
+   "example": "1"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "test",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "access paths"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "variant",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "First row (LIMIT 1)"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "variant_type",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "alt"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "engine",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "SQLite"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "n_rows",
+   "dtype": "float64",
+   "non_null": "148",
+   "example": "10000.0"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "runs",
+   "dtype": "int64",
+   "non_null": "286",
+   "example": "7"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "median_ms",
+   "dtype": "float64",
+   "non_null": "286",
+   "example": "0.1770000089891255"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "iqr_ms",
+   "dtype": "float64",
+   "non_null": "285",
+   "example": "0.0480999879073351"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "min_ms",
+   "dtype": "float64",
+   "non_null": "285",
+   "example": "0.1355999847874045"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "result_rows",
+   "dtype": "float64",
+   "non_null": "223",
+   "example": "253.0"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "checksum",
+   "dtype": "object",
+   "non_null": "223",
+   "example": "3cd9f8e8b55a"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "result_match",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "Not compared"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "plan_type",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "table scan"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "note",
+   "dtype": "object",
+   "non_null": "1",
+   "example": "extrapolated linearly from 5%, 10% and 20% samples of orders"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "pattern",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "01 Order growth and access paths"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "pillar",
+   "dtype": "object",
+   "non_null": "286",
+   "example": "P1 Scaling and access paths"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "variant_type_sort",
+   "dtype": "int64",
+   "non_null": "286",
+   "example": "3"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "engine_sort",
+   "dtype": "int64",
+   "non_null": "286",
+   "example": "1"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "file_description": "One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",
+   "column": "row_id",
+   "dtype": "int64",
+   "non_null": "286",
+   "example": "1"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "notebook",
+   "dtype": "int64",
+   "non_null": "1935",
+   "example": "3"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "pattern_no",
+   "dtype": "int64",
+   "non_null": "1935",
+   "example": "1"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "test",
+   "dtype": "object",
+   "non_null": "1935",
+   "example": "access paths"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "variant",
+   "dtype": "object",
+   "non_null": "1935",
+   "example": "First row (LIMIT 1)"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "engine",
+   "dtype": "object",
+   "non_null": "1935",
+   "example": "SQLite"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "n_rows",
+   "dtype": "float64",
+   "non_null": "973",
+   "example": "10000.0"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "run",
+   "dtype": "int64",
+   "non_null": "1935",
+   "example": "1"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "file_description": "One row per individual timed run behind benchmark_results.csv.",
+   "column": "ms",
+   "dtype": "float64",
+   "non_null": "1935",
+   "example": "0.2203999902121722"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "pattern_no",
+   "dtype": "int64",
+   "non_null": "17",
+   "example": "1"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "pattern",
+   "dtype": "object",
+   "non_null": "17",
+   "example": "01 Order growth and access paths"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "pillar",
+   "dtype": "object",
+   "non_null": "17",
+   "example": "P1 Scaling and access paths"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "pillar_sort",
+   "dtype": "int64",
+   "non_null": "17",
+   "example": "1"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "headline_comparison",
+   "dtype": "object",
+   "non_null": "17",
+   "example": "MAX at 3 million rows: full scan vs index edge (SQLite)"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "speedup",
+   "dtype": "float64",
+   "non_null": "17",
+   "example": "1725.2634979455877"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "ci_low",
+   "dtype": "float64",
+   "non_null": "17",
+   "example": "1515.6482728710555"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "ci_high",
+   "dtype": "float64",
+   "non_null": "17",
+   "example": "1855.8664847925045"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "gain_class",
+   "dtype": "object",
+   "non_null": "17",
+   "example": "Large (10x or more)"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "gain_sort",
+   "dtype": "int64",
+   "non_null": "17",
+   "example": "1"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "tests",
+   "dtype": "int64",
+   "non_null": "17",
+   "example": "1"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "variants_timed",
+   "dtype": "int64",
+   "non_null": "17",
+   "example": "30"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "engines",
+   "dtype": "object",
+   "non_null": "17",
+   "example": "DuckDB, SQLite"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "hypotheses",
+   "dtype": "object",
+   "non_null": "16",
+   "example": "H1"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "hypothesis_verdicts",
+   "dtype": "object",
+   "non_null": "16",
+   "example": "H1 Supported"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "correctness_finding",
+   "dtype": "object",
+   "non_null": "7",
+   "example": "The join the reference calls unnecessary changes the answer:"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "has_correctness_finding",
+   "dtype": "int64",
+   "non_null": "17",
+   "example": "0"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "file_description": "One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",
+   "column": "recommendation",
+   "dtype": "object",
+   "non_null": "17",
+   "example": "Give 'latest / largest / top-N' queries an index on the orde"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "id",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "H1"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "pillar",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "P1 Scaling and access paths"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "statement",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "A full-scan aggregate grows linearly with rows; an index-edg"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "decision_rule",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "Scan slope 0.8-1.2 and indexed slope < 0.2"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "statistic",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "scan slope 0.99 [0.95, 1.02]; index slope 0.00 [-0.02, 0.04]"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "verdict",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "Supported"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "evidence",
+   "dtype": "object",
+   "non_null": "13",
+   "example": "Sort slope 1.07; columnar scan slope 0.43; hold-out error 48"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "notebook",
+   "dtype": "int64",
+   "non_null": "13",
+   "example": "3"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "sort",
+   "dtype": "int64",
+   "non_null": "13",
+   "example": "1"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "file_description": "One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",
+   "column": "verdict_sort",
+   "dtype": "int64",
+   "non_null": "13",
+   "example": "1"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "result_set",
+   "dtype": "object",
+   "non_null": "1429",
+   "example": "timer_stability"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "item",
+   "dtype": "object",
+   "non_null": "1429",
+   "example": "1"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "series",
+   "dtype": "object",
+   "non_null": "1429",
+   "example": "SQLite"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "value",
+   "dtype": "float64",
+   "non_null": "1426",
+   "example": "148.43029994517565"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "item_sort",
+   "dtype": "int64",
+   "non_null": "1429",
+   "example": "1"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "series_sort",
+   "dtype": "int64",
+   "non_null": "1429",
+   "example": "1"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "unit",
+   "dtype": "object",
+   "non_null": "1116",
+   "example": "ms"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "notebook",
+   "dtype": "int64",
+   "non_null": "1429",
+   "example": "2"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "item_key",
+   "dtype": "object",
+   "non_null": "1429",
+   "example": "timer_stability | 1"
+  },
+  {
+   "file": "analytics_results.csv",
+   "file_description": "Long table of plotted points: result_set, item, series, value, sort orders, unit.",
+   "column": "series_key",
+   "dtype": "object",
+   "non_null": "1429",
+   "example": "timer_stability | SQLite"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "access_path",
+   "dtype": "object",
+   "non_null": "30",
+   "example": "Median row by full sort"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "access_path_sort",
+   "dtype": "float64",
+   "non_null": "30",
+   "example": "1.0"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "n_rows",
+   "dtype": "int64",
+   "non_null": "30",
+   "example": "10000"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "median_ms",
+   "dtype": "float64",
+   "non_null": "30",
+   "example": "6.464299978688359"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "exponent_ci_high",
+   "dtype": "float64",
+   "non_null": "30",
+   "example": "1.0830754127062097"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "exponent_ci_low",
+   "dtype": "float64",
+   "non_null": "30",
+   "example": "1.062917862675996"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "file_description": "Median runtime by access path and table size, with the fitted scaling exponent.",
+   "column": "scaling_exponent",
+   "dtype": "float64",
+   "non_null": "30",
+   "example": "1.0722196929187744"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "table",
+   "dtype": "object",
+   "non_null": "100",
+   "example": "Orders"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "table_description",
+   "dtype": "object",
+   "non_null": "100",
+   "example": "One row per order (4 Oct 2009 to 20 Sep 2016)"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "column",
+   "dtype": "object",
+   "non_null": "100",
+   "example": "OrderId"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "type",
+   "dtype": "object",
+   "non_null": "100",
+   "example": "BIGINT"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "rows",
+   "dtype": "int64",
+   "non_null": "100",
+   "example": "192983"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "non_null",
+   "dtype": "int64",
+   "non_null": "100",
+   "example": "192983"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "file_description": "Columns of the parquet layers and event tables (from notebook 01).",
+   "column": "distinct",
+   "dtype": "int64",
+   "non_null": "100",
+   "example": "192983"
+  }
+ ],
+ "data_dictionary": [
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "OrderId",
+   "type": "BIGINT",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "192983"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "CustomerId",
+   "type": "BIGINT",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "189560"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "CampaignId",
+   "type": "BIGINT",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "239"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "OrderDate",
+   "type": "DATE",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "2541"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "City",
+   "type": "VARCHAR",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "12825"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "State",
+   "type": "VARCHAR",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "92"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "ZipCode",
+   "type": "VARCHAR",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "15596"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "PaymentType",
+   "type": "VARCHAR",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "6"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "TotalPrice",
+   "type": "DECIMAL(19,4)",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "7653"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "NumOrderLines",
+   "type": "BIGINT",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "41"
+  },
+  {
+   "table": "Orders",
+   "table_description": "One row per order (4 Oct 2009 to 20 Sep 2016)",
+   "column": "NumUnits",
+   "type": "BIGINT",
+   "rows": "192983",
+   "non_null": "192983",
+   "distinct": "142"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "OrderLineId",
+   "type": "BIGINT",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "286017"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "OrderId",
+   "type": "BIGINT",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "192983"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "ProductId",
+   "type": "BIGINT",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "4040"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "ShipDate",
+   "type": "DATE",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "1887"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "BillDate",
+   "type": "DATE",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "1901"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "UnitPrice",
+   "type": "DECIMAL(19,4)",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "3194"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "NumUnits",
+   "type": "BIGINT",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "158"
+  },
+  {
+   "table": "OrderLines",
+   "table_description": "One row per order line",
+   "column": "TotalPrice",
+   "type": "DECIMAL(19,4)",
+   "rows": "286017",
+   "non_null": "286017",
+   "distinct": "4082"
+  },
+  {
+   "table": "Customers",
+   "table_description": "One row per customer, with household",
+   "column": "CustomerId",
+   "type": "BIGINT",
+   "rows": "189559",
+   "non_null": "189559",
+   "distinct": "189559"
+  },
+  {
+   "table": "Customers",
+   "table_description": "One row per customer, with household",
+   "column": "HouseholdId",
+   "type": "BIGINT",
+   "rows": "189559",
+   "non_null": "189559",
+   "distinct": "156258"
+  },
+  {
+   "table": "Customers",
+   "table_description": "One row per customer, with household",
+   "column": "Gender",
+   "type": "VARCHAR",
+   "rows": "189559",
+   "non_null": "189559",
+   "distinct": "3"
+  },
+  {
+   "table": "Customers",
+   "table_description": "One row per customer, with household",
+   "column": "FirstName",
+   "type": "VARCHAR",
+   "rows": "189559",
+   "non_null": "189559",
+   "distinct": "10146"
+  },
+  {
+   "table": "Products",
+   "table_description": "One row per product",
+   "column": "ProductId",
+   "type": "BIGINT",
+   "rows": "4040",
+   "non_null": "4040",
+   "distinct": "4040"
+  },
+  {
+   "table": "Products",
+   "table_description": "One row per product",
+   "column": "Name",
+   "type": "VARCHAR",
+   "rows": "4040",
+   "non_null": "4040",
+   "distinct": "1"
+  },
+  {
+   "table": "Products",
+   "table_description": "One row per product",
+   "column": "GroupCode",
+   "type": "VARCHAR",
+   "rows": "4040",
+   "non_null": "4040",
+   "distinct": "9"
+  },
+  {
+   "table": "Products",
+   "table_description": "One row per product",
+   "column": "GroupName",
+   "type": "VARCHAR",
+   "rows": "4040",
+   "non_null": "4040",
+   "distinct": "9"
+  },
+  {
+   "table": "Products",
+   "table_description": "One row per product",
+   "column": "IsInStock",
+   "type": "VARCHAR",
+   "rows": "4040",
+   "non_null": "4040",
+   "distinct": "2"
+  },
+  {
+   "table": "Products",
+   "table_description": "One row per product",
+   "column": "FullPrice",
+   "type": "DECIMAL(19,4)",
+   "rows": "4040",
+   "non_null": "4040",
+   "distinct": "305"
+  },
+  {
+   "table": "Campaigns",
+   "table_description": "One row per marketing campaign",
+   "column": "CampaignId",
+   "type": "BIGINT",
+   "rows": "239",
+   "non_null": "239",
+   "distinct": "239"
+  },
+  {
+   "table": "Campaigns",
+   "table_description": "One row per marketing campaign",
+   "column": "CampaignName",
+   "type": "VARCHAR",
+   "rows": "239",
+   "non_null": "239",
+   "distinct": "1"
+  },
+  {
+   "table": "Campaigns",
+   "table_description": "One row per marketing campaign",
+   "column": "Channel",
+   "type": "VARCHAR",
+   "rows": "239",
+   "non_null": "239",
+   "distinct": "13"
+  },
+  {
+   "table": "Campaigns",
+   "table_description": "One row per marketing campaign",
+   "column": "Discount",
+   "type": "BIGINT",
+   "rows": "239",
+   "non_null": "239",
+   "distinct": "10"
+  },
+  {
+   "table": "Campaigns",
+   "table_description": "One row per marketing campaign",
+   "column": "FreeShppingFlag",
+   "type": "VARCHAR",
+   "rows": "239",
+   "non_null": "239",
+   "distinct": "2"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "SubscriberId",
+   "type": "BIGINT",
+   "rows": "5068035",
+   "non_null": "5068035",
+   "distinct": "5068035"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "RatePlan",
+   "type": "VARCHAR",
+   "rows": "5068035",
+   "non_null": "5068035",
+   "distinct": "3"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "MonthlyFee",
+   "type": "DOUBLE",
+   "rows": "5068035",
+   "non_null": "5068035",
+   "distinct": "51"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "Market",
+   "type": "VARCHAR",
+   "rows": "5068035",
+   "non_null": "5068035",
+   "distinct": "3"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "Channel",
+   "type": "VARCHAR",
+   "rows": "5068035",
+   "non_null": "5068035",
+   "distinct": "4"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "StartDate",
+   "type": "DATE",
+   "rows": "5068035",
+   "non_null": "5067854",
+   "distinct": "6095"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "StopDate",
+   "type": "DATE",
+   "rows": "5068035",
+   "non_null": "2677076",
+   "distinct": "1093"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "StopType",
+   "type": "VARCHAR",
+   "rows": "5068035",
+   "non_null": "2677076",
+   "distinct": "3"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "Tenure",
+   "type": "BIGINT",
+   "rows": "5068035",
+   "non_null": "5067891",
+   "distinct": "6129"
+  },
+  {
+   "table": "Subscribers",
+   "table_description": "One row per subscriber with start, stop and stop type",
+   "column": "IsActive",
+   "type": "BIGINT",
+   "rows": "5068035",
+   "non_null": "5068035",
+   "distinct": "2"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Date",
+   "type": "DATE",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "36890"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "ISO",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "36890"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "datenum",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "36890"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "DOW",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "7"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "DOWint",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "7"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Year",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "101"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Month",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "12"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "DOM",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "31"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "MonthAbbr",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "12"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "DOY",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "366"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Mondays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5271"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Tuesdays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5271"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Wednesdays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5271"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Thursdays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5271"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Fridays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5271"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Saturdays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5270"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "Sundays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "5271"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "NumHolidays",
+   "type": "BIGINT",
+   "rows": "36890",
+   "non_null": "36890",
+   "distinct": "4"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "HolidayName",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "3734",
+   "distinct": "39"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "HolidayType",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "3683",
+   "distinct": "7"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_National",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "909",
+   "distinct": "9"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_Minor",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "960",
+   "distinct": "10"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_Christian",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "303",
+   "distinct": "3"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_Jewish",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "808",
+   "distinct": "8"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_Muslim",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "208",
+   "distinct": "2"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_Chinese",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "101",
+   "distinct": "1"
+  },
+  {
+   "table": "Calendar",
+   "table_description": "One row per day 1950-2050 with holiday attributes",
+   "column": "hol_Other",
+   "type": "VARCHAR",
+   "rows": "36890",
+   "non_null": "606",
+   "distinct": "6"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "state",
+   "type": "VARCHAR",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "51"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "zcta5",
+   "type": "VARCHAR",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "32989"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "ZIPName",
+   "type": "VARCHAR",
+   "rows": "32989",
+   "non_null": "32845",
+   "distinct": "27772"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "County",
+   "type": "VARCHAR",
+   "rows": "32989",
+   "non_null": "32845",
+   "distinct": "3136"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "Stab",
+   "type": "VARCHAR",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "51"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "Latitude",
+   "type": "DOUBLE",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "32960"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "Longitude",
+   "type": "DOUBLE",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "32975"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "LandSQMI",
+   "type": "DOUBLE",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "14471"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "TotPop",
+   "type": "BIGINT",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "15297"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "TotHHs",
+   "type": "BIGINT",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "10330"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "MedianAge",
+   "type": "DOUBLE",
+   "rows": "32989",
+   "non_null": "32591",
+   "distinct": "676"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "MedianHHInc",
+   "type": "DECIMAL(19,4)",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "19935"
+  },
+  {
+   "table": "ZipCensus",
+   "table_description": "One row per census ZIP code area (13 columns kept)",
+   "column": "MedianFamInc",
+   "type": "DECIMAL(19,4)",
+   "rows": "32989",
+   "non_null": "32989",
+   "distinct": "19403"
+  },
+  {
+   "table": "HouseholdActivity",
+   "table_description": "Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",
+   "column": "HouseholdId",
+   "type": "BIGINT",
+   "rows": "187468",
+   "non_null": "187468",
+   "distinct": "156258"
+  },
+  {
+   "table": "HouseholdActivity",
+   "table_description": "Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",
+   "column": "OrderDate",
+   "type": "DATE",
+   "rows": "187468",
+   "non_null": "187468",
+   "distinct": "2541"
+  },
+  {
+   "table": "HouseholdActivity",
+   "table_description": "Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",
+   "column": "PrevOrderDate",
+   "type": "DATE",
+   "rows": "187468",
+   "non_null": "31210",
+   "distinct": "2464"
+  },
+  {
+   "table": "HouseholdActivity",
+   "table_description": "Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",
+   "column": "NextOrderDate",
+   "type": "DATE",
+   "rows": "187468",
+   "non_null": "31210",
+   "distinct": "2448"
+  },
+  {
+   "table": "HouseholdActivity",
+   "table_description": "Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",
+   "column": "IsEntry",
+   "type": "INTEGER",
+   "rows": "187468",
+   "non_null": "187468",
+   "distinct": "2"
+  },
+  {
+   "table": "HouseholdActivity",
+   "table_description": "Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",
+   "column": "ExitDate",
+   "type": "DATE",
+   "rows": "187468",
+   "non_null": "167519",
+   "distinct": "2541"
+  },
+  {
+   "table": "ProductPriceHistory",
+   "table_description": "Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",
+   "column": "ProductId",
+   "type": "BIGINT",
+   "rows": "86422",
+   "non_null": "86422",
+   "distinct": "4040"
+  },
+  {
+   "table": "ProductPriceHistory",
+   "table_description": "Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",
+   "column": "ShipDate",
+   "type": "DATE",
+   "rows": "86422",
+   "non_null": "86422",
+   "distinct": "1887"
+  },
+  {
+   "table": "ProductPriceHistory",
+   "table_description": "Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",
+   "column": "MaxUnitPrice",
+   "type": "DECIMAL(19,4)",
+   "rows": "86422",
+   "non_null": "86422",
+   "distinct": "2092"
+  },
+  {
+   "table": "ProductPriceHistory",
+   "table_description": "Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",
+   "column": "PrevRunningMax",
+   "type": "DECIMAL(19,4)",
+   "rows": "86422",
+   "non_null": "82382",
+   "distinct": "457"
+  },
+  {
+   "table": "ProductPriceHistory",
+   "table_description": "Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",
+   "column": "ShipDayNo",
+   "type": "BIGINT",
+   "rows": "86422",
+   "non_null": "86422",
+   "distinct": "663"
+  },
+  {
+   "table": "ProductPriceHistory",
+   "table_description": "Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",
+   "column": "IsRecordPrice",
+   "type": "INTEGER",
+   "rows": "86422",
+   "non_null": "86422",
+   "distinct": "2"
+  },
+  {
+   "table": "SubscriberEvents",
+   "table_description": "Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",
+   "column": "Date",
+   "type": "DATE",
+   "rows": "6095",
+   "non_null": "6095",
+   "distinct": "6095"
+  },
+  {
+   "table": "SubscriberEvents",
+   "table_description": "Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",
+   "column": "Starts",
+   "type": "DOUBLE",
+   "rows": "6095",
+   "non_null": "6095",
+   "distinct": "2109"
+  },
+  {
+   "table": "SubscriberEvents",
+   "table_description": "Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",
+   "column": "Stops",
+   "type": "DOUBLE",
+   "rows": "6095",
+   "non_null": "6095",
+   "distinct": "949"
+  },
+  {
+   "table": "SubscriberEvents",
+   "table_description": "Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",
+   "column": "Active",
+   "type": "DOUBLE",
+   "rows": "6095",
+   "non_null": "6095",
+   "distinct": "6094"
+  }
+ ],
+ "manifest_raw": [
+  {
+   "table": "Calendar",
+   "file": "Calendar.tsv",
+   "rows": "36890",
+   "columns": "27",
+   "bytes": "3710714",
+   "sha256": "666F79C90ACC157917D3B7743D15817A5F1B5CE010A9FABF65AC985604068C10",
+   "file_modified_utc": "2026-11-03T08:44:00"
+  },
+  {
+   "table": "Campaigns",
+   "file": "Campaigns.tsv",
+   "rows": "239",
+   "columns": "5",
+   "bytes": "4237",
+   "sha256": "D1577DCD98FA3DB8AC0E40A037995C9224BC6E9950FCB401A5C3F03D58D17E76",
+   "file_modified_utc": "2026-11-03T08:44:00"
+  },
+  {
+   "table": "Customers",
+   "file": "Customers.tsv",
+   "rows": "189559",
+   "columns": "4",
+   "bytes": "4716036",
+   "sha256": "40D7B689854EEA95416CEBBE21953B9B1FE133D85D55078ABF005B1947540E99",
+   "file_modified_utc": "2026-11-03T08:44:02"
+  },
+  {
+   "table": "OrderLines",
+   "file": "OrderLines.tsv",
+   "rows": "286017",
+   "columns": "8",
+   "bytes": "17870632",
+   "sha256": "1913DBA88E63478A0483B15E33A662782C5E06DCFA06AD0617A73A65FBEFEC7B",
+   "file_modified_utc": "2026-11-03T08:44:08"
+  },
+  {
+   "table": "Orders",
+   "file": "Orders.tsv",
+   "rows": "192983",
+   "columns": "11",
+   "bytes": "12635524",
+   "sha256": "FC165CB7DF82B71A586B5E87B82751DFF69E2C6E33F7842747B9BAF092A8C0F7",
+   "file_modified_utc": "2026-11-03T08:44:13"
+  },
+  {
+   "table": "Products",
+   "file": "Products.tsv",
+   "rows": "4040",
+   "columns": "6",
+   "bytes": "122964",
+   "sha256": "CD2F5E3FE3F0E6ED80849ABDAFC6C96DE54E2C58E081C2AED908C9D63BF136B8",
+   "file_modified_utc": "2026-11-03T08:44:13"
+  },
+  {
+   "table": "Subscribers",
+   "file": "Subscribers.tsv",
+   "rows": "5068035",
+   "columns": "10",
+   "bytes": "316474024",
+   "sha256": "BB8FDB8B25CC3BB98672F557D93B5D913B1BC6337D374FEDB7C7CD4A99FB3C86",
+   "file_modified_utc": "2026-11-03T13:10:42"
+  },
+  {
+   "table": "ZipCensus",
+   "file": "ZipCensus.tsv",
+   "rows": "32989",
+   "columns": "666",
+   "bytes": "111308691",
+   "sha256": "497FFDF890EC182820FB6D7180073DAE7373BA64779FA3184EA5883C8C05198B",
+   "file_modified_utc": "2026-11-03T13:09:03"
+  },
+  {
+   "table": "ZipCounty",
+   "file": "ZipCounty.tsv",
+   "rows": "42092",
+   "columns": "12",
+   "bytes": "4876417",
+   "sha256": "536250F4E55DD62FBCB2913BBF812241B6FBD5F95011E656AEACA055FB6A4DFE",
+   "file_modified_utc": "2026-11-03T08:46:35"
+  }
+ ],
+ "manifest_outputs": [
+  {
+   "file": "analytics_results.csv",
+   "rows": "1429",
+   "bytes": "196924",
+   "sha256": "AECC934D3C12C0C5312370EF47CB29D9359443755BB240549A15205A07F096F4"
+  },
+  {
+   "file": "bench_03.csv",
+   "rows": "30",
+   "bytes": "4195",
+   "sha256": "550D6F65A7DFFE2F1A68C3F8F6EC5EEEF19695553F555D95D01AB2A3CF2AF440"
+  },
+  {
+   "file": "bench_04.csv",
+   "rows": "20",
+   "bytes": "3349",
+   "sha256": "269615D1EF283D81A58A03A92340B7B09DD02415543D6FCFAEFECDD76EFA9315"
+  },
+  {
+   "file": "bench_05.csv",
+   "rows": "20",
+   "bytes": "3221",
+   "sha256": "B86B5B1CFE7473688612B1EFCB77D30E61E4E90A029062C273392FD75C0231EC"
+  },
+  {
+   "file": "bench_06.csv",
+   "rows": "57",
+   "bytes": "9122",
+   "sha256": "C0A1FFE1978C0CBF148E86DB529D0E718CE0F1AD9D0FE8C91C8B5A404938D0D9"
+  },
+  {
+   "file": "bench_07.csv",
+   "rows": "18",
+   "bytes": "2968",
+   "sha256": "478B6DD57FE482338DE9612D03ADFCADD01ECEE0BDFA15FC8F9F3125003BA134"
+  },
+  {
+   "file": "bench_08.csv",
+   "rows": "41",
+   "bytes": "6948",
+   "sha256": "C3A34382748E8FB51AF000F2D39A73523F242356F94BA32FA9B86E0568CCFD2E"
+  },
+  {
+   "file": "bench_09.csv",
+   "rows": "22",
+   "bytes": "3568",
+   "sha256": "22F62E62E3B3D61A2FD50BD779D485D58818792089D88D7411749610D9266B89"
+  },
+  {
+   "file": "bench_10.csv",
+   "rows": "27",
+   "bytes": "5532",
+   "sha256": "D2EEFDE560B0D6E53B3668DBFC44B77FD60262D5D4A9C448FB2B95C3C5949566"
+  },
+  {
+   "file": "bench_11.csv",
+   "rows": "8",
+   "bytes": "1652",
+   "sha256": "54B5C9B206C1F9E502D934F4C4E99EC4C0A90DB33CABE77B1DABA2043C77D83D"
+  },
+  {
+   "file": "bench_12.csv",
+   "rows": "32",
+   "bytes": "6549",
+   "sha256": "F0911E27BD2FE2757BACB480324B6222C20E9C9C4C99BE7A66E4690C99130106"
+  },
+  {
+   "file": "bench_13.csv",
+   "rows": "11",
+   "bytes": "2492",
+   "sha256": "674A95352307CC095B5387F6DFD3FDD92B2C751D4EAD73F16406404833FF0FC9"
+  },
+  {
+   "file": "benchmark_results.csv",
+   "rows": "286",
+   "bytes": "71137",
+   "sha256": "2127998978F5CED262E1490301C1D35A5BD1D1BB290B0B4C105A0FA8B502A39A"
+  },
+  {
+   "file": "benchmark_runs.csv",
+   "rows": "1935",
+   "bytes": "164062",
+   "sha256": "55D025FFF84A368000FBAD84D3108E63CCADB4E70B5EF760FD5035B4F09DC7FC"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "rows": "100",
+   "bytes": "9859",
+   "sha256": "B1B21BB137984A037A2C96DAE9D6976F2D685A15C566FD27B508CD6D6B3BEBEA"
+  },
+  {
+   "file": "hyp_03.csv",
+   "rows": "1",
+   "bytes": "424",
+   "sha256": "5148E6C5ACCF6D0CF8A157F45C5ED37806C17BCED5D98D0F6E1CAE8256CF2D69"
+  },
+  {
+   "file": "hyp_04.csv",
+   "rows": "1",
+   "bytes": "436",
+   "sha256": "A135947376E9397A53FA0B33287105BACAD3DADD739AF67ACBEDB8176B804761"
+  },
+  {
+   "file": "hyp_05.csv",
+   "rows": "1",
+   "bytes": "527",
+   "sha256": "2ADFDBCB8F6D85F2960B004F7F005D56E7BBFC51E394308420CB89E168817835"
+  },
+  {
+   "file": "hyp_06.csv",
+   "rows": "1",
+   "bytes": "501",
+   "sha256": "0F4B9FDA9D80249D7C18F2A19834B06B904BB45BE82214ECCF84D7AAAFBCCB6E"
+  },
+  {
+   "file": "hyp_07.csv",
+   "rows": "1",
+   "bytes": "563",
+   "sha256": "526B5E309C38F85897B1F38810A9607F9365AC3ECEB453A4A4D090EAEC5CB83F"
+  },
+  {
+   "file": "hyp_08.csv",
+   "rows": "2",
+   "bytes": "1184",
+   "sha256": "419138F18BE1C2EBCD3616852C313BA0F32B078EC7FEF914725FE6FCC1E09472"
+  },
+  {
+   "file": "hyp_09.csv",
+   "rows": "1",
+   "bytes": "448",
+   "sha256": "D13C20488C43C3C3D34EE1C6681A32F7BDD2289372141E9108F604D618119EF5"
+  },
+  {
+   "file": "hyp_10.csv",
+   "rows": "2",
+   "bytes": "921",
+   "sha256": "7E8B542CAE0D7AACBBEDCA91E91CB2BE4F4FBE4A88967313A0C485B121F7868A"
+  },
+  {
+   "file": "hyp_12.csv",
+   "rows": "1",
+   "bytes": "540",
+   "sha256": "91F5DA38C3A614A8419ECA06B891D83584701E40D277CF75BA623467771BAA4C"
+  },
+  {
+   "file": "hyp_13.csv",
+   "rows": "2",
+   "bytes": "910",
+   "sha256": "3D08508DDF63A58615A281B3AD7870E663BAA60393D078E9F43AF2AE7379B24A"
+  },
+  {
+   "file": "hypothesis_results.csv",
+   "rows": "13",
+   "bytes": "5889",
+   "sha256": "7E3640CC673A49764540CBACEEC2BCEB4381C2F89889090DD1442349A1094632"
+  },
+  {
+   "file": "output_dictionary.csv",
+   "rows": "81",
+   "bytes": "13087",
+   "sha256": "75F9B926FB72355EE42962F140A56A4F865BA347DCC9D914C3164ADFD02AC4AA"
+  },
+  {
+   "file": "pattern_summary.csv",
+   "rows": "17",
+   "bytes": "7450",
+   "sha256": "067547E766994A4C16732F363F1CE0AF6735E49F60C83D0252425B3D97CD7354"
+  },
+  {
+   "file": "results_02.csv",
+   "rows": "124",
+   "bytes": "6966",
+   "sha256": "BD88F10C180AF93E6F9C873F3C430A768D55140E5DA7416D7428DD45E98262EB"
+  },
+  {
+   "file": "results_03.csv",
+   "rows": "48",
+   "bytes": "3818",
+   "sha256": "021408029F2832DD96A37A8C5DC3D26D128AF19299C49B9C1527A5975F14BD9B"
+  },
+  {
+   "file": "results_04.csv",
+   "rows": "15",
+   "bytes": "1483",
+   "sha256": "31F534011A1DBE2BA80072DC8906CD79F0B6FE1AF99CE1D2902623E5F0CF33C1"
+  },
+  {
+   "file": "results_05.csv",
+   "rows": "21",
+   "bytes": "1747",
+   "sha256": "AF96F9328D7101290DB7561F34F68214055DE4795AF16C41E5E251AB755C157A"
+  },
+  {
+   "file": "results_06.csv",
+   "rows": "59",
+   "bytes": "4585",
+   "sha256": "F3F90AA706A356E694A682514FB7FCE3A03C5DF0F48C9D64D9B1C26897AF3893"
+  },
+  {
+   "file": "results_07.csv",
+   "rows": "19",
+   "bytes": "1778",
+   "sha256": "24825DF03525A5165DFEC9BA2C607BDD77DF6BEE16932B23842B5F838C2F6D8C"
+  },
+  {
+   "file": "results_08.csv",
+   "rows": "211",
+   "bytes": "16684",
+   "sha256": "90D162FC0A41FB95C2BE8F5EE3BC861B571D16AA2AFC2F17A73A54CF588A7FC7"
+  },
+  {
+   "file": "results_09.csv",
+   "rows": "13",
+   "bytes": "1234",
+   "sha256": "3BDC35D67C382E7E16DB31EDD56E7D904E93B9EDA55A10D682AAC9580026C759"
+  },
+  {
+   "file": "results_10.csv",
+   "rows": "98",
+   "bytes": "6956",
+   "sha256": "40DB540431CFD04C8CAD0B240EAC724F1D2CA0FB7753C31CCD98761A4DDCFE6F"
+  },
+  {
+   "file": "results_11.csv",
+   "rows": "273",
+   "bytes": "19567",
+   "sha256": "1BE30C08064992DFADD65695CA1D764BE0A7E304F92E6E8487C720480B2B6E4A"
+  },
+  {
+   "file": "results_12.csv",
+   "rows": "528",
+   "bytes": "39748",
+   "sha256": "E290EE46BC9D25814B01F6FBD94E948263A99A25D0D4EB2AA0E87F4569DEB045"
+  },
+  {
+   "file": "results_13.csv",
+   "rows": "71",
+   "bytes": "6800",
+   "sha256": "42992BA2910F21A7B83CC9493A43D9E59CFACFD6185FDBE4E09747746D33C359"
+  },
+  {
+   "file": "runs_03.csv",
+   "rows": "210",
+   "bytes": "15372",
+   "sha256": "0E557BA27780B48D1D58CCDB77A0E16D61E058AB81CA2E145B79D51F1403F353"
+  },
+  {
+   "file": "runs_04.csv",
+   "rows": "136",
+   "bytes": "10818",
+   "sha256": "D1330A18D302517BEE78B85A3B5461B19C5EAA23CBDA7899FE792B15FBABDD64"
+  },
+  {
+   "file": "runs_05.csv",
+   "rows": "140",
+   "bytes": "10452",
+   "sha256": "C7E43A079708D07F9778A37183E99D7FF509211A5BB6EFF48ECDAAFB8B4375DD"
+  },
+  {
+   "file": "runs_06.csv",
+   "rows": "399",
+   "bytes": "31842",
+   "sha256": "2FA0A6C07E46A3D9EDA3C2A05CD94AC1FA8656505E8A40DD31B41B590D4CE68D"
+  },
+  {
+   "file": "runs_07.csv",
+   "rows": "126",
+   "bytes": "10852",
+   "sha256": "B65236923C181F7AD3D0936D49277E614F508D6C1305C059D81A692A71C582B5"
+  },
+  {
+   "file": "runs_08.csv",
+   "rows": "287",
+   "bytes": "23499",
+   "sha256": "D7D50B58928D01000012A641BB2D5AF8CCF3843CE63FC22C68E2BF69734A9A4E"
+  },
+  {
+   "file": "runs_09.csv",
+   "rows": "154",
+   "bytes": "10742",
+   "sha256": "69DCADFFCC8DCB56841570A60D74EC9A50EAF7CF41677412A3854C598A912B0D"
+  },
+  {
+   "file": "runs_10.csv",
+   "rows": "162",
+   "bytes": "15097",
+   "sha256": "D11D79D624E87371F6D0266CE382BFBE5C1148B5001B326411AA615C05FCE22D"
+  },
+  {
+   "file": "runs_11.csv",
+   "rows": "56",
+   "bytes": "5336",
+   "sha256": "DDD14717E16B44C78058FECFA1409A95DFB496721337F70814BF402513660E26"
+  },
+  {
+   "file": "runs_12.csv",
+   "rows": "200",
+   "bytes": "22278",
+   "sha256": "D781C92530D912D1114D1E380C1AFFF17C785FA18E717E07FE3A962CBF7E32C5"
+  },
+  {
+   "file": "runs_13.csv",
+   "rows": "65",
+   "bytes": "7270",
+   "sha256": "26BAB0D46A8AA527657FF5C3C56A020A736FB9D6EBFE0A03B568DFBC896FCE34"
+  },
+  {
+   "file": "scaling_curves.csv",
+   "rows": "30",
+   "bytes": "3313",
+   "sha256": "33BDFD13624785E8958602B836CB46C9D968730DFFF2A0EF4F21E3E1AEE97E95"
+  }
+ ],
+ "manifest_images": [
+  {
+   "file": "02_timer_stability.png",
+   "rows": "1",
+   "bytes": "63242",
+   "sha256": "3C6A76D4D0D5078DA36E2A7675E43AEFB4A42C4F5C611887300E4F521EEEAF1B"
+  },
+  {
+   "file": "03_complexity_simulation.png",
+   "rows": "1",
+   "bytes": "73750",
+   "sha256": "39A5F95DF114D87344569105C2C842199CC36C4B494308281DB9A23850549066"
+  },
+  {
+   "file": "03_scaling_curves.png",
+   "rows": "1",
+   "bytes": "83916",
+   "sha256": "46D0F3F1CD9A04840426E8E4CFF45A103D0D37C1BC37F71FDC68EE717DE8527D"
+  },
+  {
+   "file": "04_cte_vs_inline.png",
+   "rows": "1",
+   "bytes": "57884",
+   "sha256": "EE016B4AC0EAB63A765CC5D34122CDB2E6513AD3C59CBEB1970B69D627C2AFC5"
+  },
+  {
+   "file": "04_engine_comparison.png",
+   "rows": "1",
+   "bytes": "55439",
+   "sha256": "FCE0CF03AE66D0D7BB2E1CA3CD4A2890B19B720C639256E7CB988F103A2DEB3A"
+  },
+  {
+   "file": "05_perf101_duckdb.png",
+   "rows": "1",
+   "bytes": "76789",
+   "sha256": "13D52A9F7A579A689DE65DB065C53D0E1869CFCD5FCE2A2BA202D9ED6AC8D149"
+  },
+  {
+   "file": "05_perf101_sqlite.png",
+   "rows": "1",
+   "bytes": "76299",
+   "sha256": "D5E5A86EDC91116DC993CD59DBE7942F5AFEA94A97DD093F0774797EEB003DE9"
+  },
+  {
+   "file": "06_price_selectivity.png",
+   "rows": "1",
+   "bytes": "59063",
+   "sha256": "40156618B888BC1648EE4B31117B6102F30A8F8F6382E49771A6B548A827687F"
+  },
+  {
+   "file": "06_seek_vs_scan_breakeven.png",
+   "rows": "1",
+   "bytes": "72330",
+   "sha256": "6E1DB1F2445E6475C17EC304EA72D1DE225A31ACCBA619F01CFDD3F0768D9FB3"
+  },
+  {
+   "file": "06_topn_cost.png",
+   "rows": "1",
+   "bytes": "60834",
+   "sha256": "6189E4FDEC416BC5285A9392BECD21F6CEA968F0FC047DDB3CAB46806582A1AF"
+  },
+  {
+   "file": "07_index_write_cost.png",
+   "rows": "1",
+   "bytes": "37016",
+   "sha256": "6CD6B9CFAA3939B53512371C4F0496E176081EBE37459DBC797701B3E25CCD88"
+  },
+  {
+   "file": "07_sargable_pairs.png",
+   "rows": "1",
+   "bytes": "76520",
+   "sha256": "DD041BB8C360160DFD0A4651A5C282284F9638013032ED23989F29CBFEDD7B14"
+  },
+  {
+   "file": "08_avg_price_by_month.png",
+   "rows": "1",
+   "bytes": "111105",
+   "sha256": "C88BA443324E0BB52C5435DC1786E190BD91BB7A46A83072130030AE565DB968"
+  },
+  {
+   "file": "08_index_design_matrix.png",
+   "rows": "1",
+   "bytes": "94737",
+   "sha256": "10AC26F1BA8A4FDEF8A88C699B6D563E1B885E5FE7E36FF8B962C1390CA58CDC"
+  },
+  {
+   "file": "08_join_three_tables.png",
+   "rows": "1",
+   "bytes": "52803",
+   "sha256": "E0587C3862A52757A7A1CB21EBBC33EA1152C52BAEFDD69D7FE3DDC2AE64D473"
+  },
+  {
+   "file": "08_join_two_tables.png",
+   "rows": "1",
+   "bytes": "53375",
+   "sha256": "612516C5ABD957D200897320593CEC7416978E93562611EFBD3C9C019B72B3F1"
+  },
+  {
+   "file": "08_stop_rate_by_market.png",
+   "rows": "1",
+   "bytes": "38493",
+   "sha256": "F76CB321EE1E89AD320128AD93B7CE24057A0F69E8494845C5D672DBACBF9AEC"
+  },
+  {
+   "file": "08_stop_rate_index_designs.png",
+   "rows": "1",
+   "bytes": "60449",
+   "sha256": "6F16249F4B16874C1B8E36D351BCD045337F918C7B71630E39CC5FAC9045833E"
+  },
+  {
+   "file": "09_or_rewrites_duckdb.png",
+   "rows": "1",
+   "bytes": "78048",
+   "sha256": "BB749019199BB066DD9C54BDF6B90A4193CB03AE8D7F6B6E6618A7FE9C3996DB"
+  },
+  {
+   "file": "09_or_rewrites_sqlite.png",
+   "rows": "1",
+   "bytes": "82316",
+   "sha256": "C9B4D32C3BDB0083150CD087D43E7A6E821631B8D7509D8895F0A4821ED62137"
+  },
+  {
+   "file": "10_join_inflation.png",
+   "rows": "1",
+   "bytes": "102489",
+   "sha256": "F4A0B38C14EFE9784B89B147397AE1B5816AF22627AA59C6D5BBB15CFD1EED54"
+  },
+  {
+   "file": "11_lorenz_population.png",
+   "rows": "1",
+   "bytes": "70137",
+   "sha256": "F003CF5F26BF95F8FC4048C36A33905CE93361A4B6EEE3ADD66C1C59AB388716"
+  },
+  {
+   "file": "11_top_zip_share_by_state.png",
+   "rows": "1",
+   "bytes": "48391",
+   "sha256": "C8B10EE8E3B204EA639B07AF116E17874E3AFEA111191F20004A07876EA8C2CB"
+  },
+  {
+   "file": "11_window_vs_join.png",
+   "rows": "1",
+   "bytes": "91479",
+   "sha256": "F5E0B5C4F326A5171676463B0757302FB17AB213993FD5BB3F5F3477B67F1087"
+  },
+  {
+   "file": "12_active_households.png",
+   "rows": "1",
+   "bytes": "60616",
+   "sha256": "9B659DAE1C2124821AEC63E97B54F4E602222190765C506D97378A0A21592448"
+  },
+  {
+   "file": "12_active_subscribers.png",
+   "rows": "1",
+   "bytes": "49591",
+   "sha256": "A51ADDAA24E9B2670F6BA823526EB1D0544F505F3A325EC7E0EFB9B72AE6668B"
+  },
+  {
+   "file": "12_active_subscribers_scaling.png",
+   "rows": "1",
+   "bytes": "83648",
+   "sha256": "8AC31404D74A189C5BD3FF7A3564B6BB4B8ABDE79CBA99AE657CEC83C1B54FF7"
+  },
+  {
+   "file": "12_calendar_vs_event_households.png",
+   "rows": "1",
+   "bytes": "90756",
+   "sha256": "0E61D2C94FEF82BB2781A4EEB10CE3CFA994996E467E8059C5A703300715DBE8"
+  },
+  {
+   "file": "12_calendar_vs_event_subscribers.png",
+   "rows": "1",
+   "bytes": "84786",
+   "sha256": "ECF222E458B3E229D0E1DE43A3B3E8123153C030586E1FFC81DD55F167228431"
+  },
+  {
+   "file": "12_starts_vs_stops.png",
+   "rows": "1",
+   "bytes": "92462",
+   "sha256": "A00757FDB3A58AF899B0DE7E31B6FDB8E2F7E9DE51CB8A56E206C9B11B63A5E1"
+  },
+  {
+   "file": "13_holiday_correlated_vs_window.png",
+   "rows": "1",
+   "bytes": "58738",
+   "sha256": "25792F56ADDC6C39079A803D3EEF7666532E99F483DF9BC599737D071BB00BC0"
+  },
+  {
+   "file": "13_holiday_event_study.png",
+   "rows": "1",
+   "bytes": "48782",
+   "sha256": "0D27D59864C5EC719012668FC505444EA02E6C79B56B12CE0DCE651E13840B58"
+  },
+  {
+   "file": "13_record_days_correlated_vs_window.png",
+   "rows": "1",
+   "bytes": "71996",
+   "sha256": "F133EB8F0B19EDB13755F336901E26F4F0095BFDDB444A2A2D0F852B598508B1"
+  },
+  {
+   "file": "13_record_price_distribution.png",
+   "rows": "1",
+   "bytes": "36247",
+   "sha256": "27E84E81144F4FAC86929DC0D8C6831640A0AE1163F018BDE8342A06D852916C"
+  },
+  {
+   "file": "14_pattern_scorecard.png",
+   "rows": "1",
+   "bytes": "149158",
+   "sha256": "453E830F34A59195390E3BA4FA92DE5AD32DBB9C5F200AAD43F69E88D5234486"
+  }
+ ],
+ "environment": {
+  "python": "3.12.10",
+  "os": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+  "logical_cpus": 4,
+  "sqlite": "3.49.1",
+  "duckdb": "1.5.3",
+  "pandas": "2.3.3",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "matplotlib": "3.10.9",
+  "repeats": 7,
+  "warmup": 1,
+  "seed": 42
+ },
+ "validation": {
+  "measures_in_model": 113,
+  "measures_implemented": 113,
+  "measures_passing": 113,
+  "cases": 32,
+  "cells": 84637,
+  "cells_passed": 84637,
+  "cells_failed": 0,
+  "tolerance": 1e-09,
+  "max_abs_diff": 2.980232238769531e-07,
+  "python_only_measures": [],
+  "run_utc": "2026-11-17T22:16:44"
+ },
+ "remediation": [
+  {
+   "id": "R01",
+   "phase": "1 (found during build)",
+   "measures": "Active Subscribers; Active Subscribers (Scan Method); Subscriber Starts",
+   "classification": "DAX logic defect",
+   "finding": "181 subscribers have no start date and 1 stops before it starts. DAX treats BLANK as earlier than any date, so the active count was 172 higher than the SQL definition on 1 Jan 2006.",
+   "action": "Added Subscribers[Has Valid Dates]; Subscriber Starts excludes blank start dates; active-base measures exclude invalid rows.",
+   "changed": "DAX (approved model build)",
+   "status": "Closed: 2,742,965 on 1 Jan 2006 in DAX, SQL and Python"
+  },
+  {
+   "id": "R02",
+   "phase": "2",
+   "measures": "Households; Headline Households",
+   "classification": "Python engine defect",
+   "finding": "Engine counted the relationship blank row in DISTINCTCOUNT (156,259 against 156,258).",
+   "action": "Engine corrected: DISTINCTCOUNT counts BLANK values stored in the column but not the blank row. Confirmed with probe query reference/probes/P01_distinctcount_blank_row.dax.",
+   "changed": "Python",
+   "status": "Closed: 654 + 654 cells now match"
+  },
+  {
+   "id": "R03",
+   "phase": "2",
+   "measures": "Stop Rate Std Error; Stop Rate CI Lower; Stop Rate CI Upper",
+   "classification": "Python engine defect",
+   "finding": "Engine returned 0 where the cohort has starts but no stops; DAX returns BLANK because BLANK propagates through multiplication, DIVIDE and SQRT.",
+   "action": "Engine corrected to propagate BLANK.",
+   "changed": "Python",
+   "status": "Closed: 12 cells now match"
+  },
+  {
+   "id": "R04",
+   "phase": "4 (Python engine)",
+   "measures": "Selected Price Threshold; Selected Window Days and the 6 measures that use them",
+   "classification": "Python engine defect",
+   "finding": "A new Phase 4 helper reused the name of an existing helper, so 8 older measures raised errors in Python (5,949 cells).",
+   "action": "Helper renamed.",
+   "changed": "Python",
+   "status": "Closed: all 113 measures pass"
+  },
+  {
+   "id": "R05",
+   "phase": "4 (Python engine)",
+   "measures": "All Phase 4 measures on Pattern / Pattern Summary",
+   "classification": "Engine extension",
+   "finding": "Pattern Summary is related one-to-one to Pattern with filtering in both directions; the engine propagated filters only from the one side to the many side.",
+   "action": "Modelled as two filter paths, and a table is no longer visited twice on one filter path (prevents cycles).",
+   "changed": "Python",
+   "status": "Closed: grains G26, G30 and G32 pass"
+  }
+ ],
+ "benchmark": {
+  "variants": 286,
+  "runs": 1935
+ },
+ "report_pages": [
+  {
+   "id": "1432b296f20f750e9740",
+   "name": "Executive",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Executive"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Patterns Tested",
+      "_Measures.Patterns with Large Gain",
+      "_Measures.Patterns with No Gain",
+      "_Measures.Patterns with Correctness Finding",
+      "_Measures.Hypotheses Supported",
+      "_Measures.Hypotheses Rejected"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "Speed-up of the recommended form by pattern (log scale; below 1 = slower)",
+     "fields": [
+      "Pattern.Pattern",
+      "_Measures.Headline Speed-up"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "tableEx",
+     "title": "Hypothesis register (rules fixed before measurement)",
+     "fields": [
+      "Hypothesis Results.Hypothesis",
+      "Hypothesis Results.Verdict",
+      "Hypothesis Results.Statement"
+     ],
+     "y": 240,
+     "x": 660
+    },
+    {
+     "type": "tableEx",
+     "title": "Correctness findings: a faster form that changes the answer",
+     "fields": [
+      "Pattern.Pattern",
+      "Pattern Summary.Correctness Finding"
+     ],
+     "y": 464,
+     "x": 660
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "6ed8cae44c0fb535796b",
+   "name": "Scaling",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Scaling"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Variants Timed",
+      "_Measures.Median Runtime (ms)",
+      "_Measures.Median Headline Speed-up",
+      "_Measures.Variants with Different Result"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "lineChart",
+     "title": "Median runtime by access path as the table grows (ms, log-log)",
+     "fields": [
+      "Scaling Curves.Rows in Table",
+      "Scaling Curves.Access Path",
+      "_Measures.Scaling Runtime (ms)"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "tableEx",
+     "title": "Scaling exponent (1 = linear, 0 = constant)",
+     "fields": [
+      "Scaling Curves.Access Path",
+      "_Measures.Scaling Exponent"
+     ],
+     "y": 240,
+     "x": 800
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "Same SQL on two engines (median ms, log scale)",
+     "fields": [
+      "Analytics Results.Item",
+      "Analytics Results.Series",
+      "_Measures.Result Value"
+     ],
+     "y": 464,
+     "x": 800
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "86b9609acd1962b6bdcc",
+   "name": "Index lab",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Index Lab"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Lines at Price Threshold",
+      "_Measures.Price Selectivity %",
+      "_Measures.Free Lines",
+      "_Measures.Distinct Line Prices"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "slicer",
+     "title": "",
+     "fields": [
+      "Price Threshold.Price Threshold"
+     ],
+     "y": 156,
+     "x": 1000
+    },
+    {
+     "type": "lineChart",
+     "title": "Seek vs scan as more rows match (median ms, log scale; x = share of rows matched)",
+     "fields": [
+      "Analytics Results.Item",
+      "Analytics Results.Series",
+      "_Measures.Result Value"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "lineChart",
+     "title": "Top-N by price: index walk vs scan and sort (median ms, log)",
+     "fields": [
+      "Analytics Results.Item",
+      "Analytics Results.Series",
+      "_Measures.Result Value"
+     ],
+     "y": 240,
+     "x": 660
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "Speed-up from leaving the column bare in the predicate (x)",
+     "fields": [
+      "Analytics Results.Item",
+      "_Measures.Result Value"
+     ],
+     "y": 464,
+     "x": 660
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "c0ab5748afb6e37cfb66",
+   "name": "Composite",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Pattern"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Subscriber Starts",
+      "_Measures.Cohort Stops",
+      "_Measures.Stop Rate",
+      "_Measures.Stop Rate CI Lower",
+      "_Measures.Stop Rate CI Upper"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "pivotTable",
+     "title": "Median ms: seven queries under four index designs",
+     "fields": [
+      "Analytics Results.Series",
+      "Analytics Results.Item",
+      "_Measures.Result Value"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "Stop rate by market, subscribers who started on 26 Dec 2005",
+     "fields": [
+      "Subscribers.Market",
+      "_Measures.Stop Rate"
+     ],
+     "y": 240,
+     "x": 660
+    },
+    {
+     "type": "lineChart",
+     "title": "Average unit price by month, products under $100 (USD), 2015-2016",
+     "fields": [
+      "Calendar.Year Month",
+      "_Measures.Avg Calendar Unit Price under 100",
+      "_Measures.Avg Book Unit Price under 100"
+     ],
+     "y": 464,
+     "x": 660
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "0c27ab7833a48b5852f9",
+   "name": "Rewrites",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Rewrites"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Join Inflation Factor",
+      "_Measures.Unrecognised States",
+      "_Measures.States without Top Product",
+      "_Measures.Holiday Ship-or-Bill Lines",
+      "_Measures.Variants with Different Result"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "Patterns 9 to 12: naive, recommended and alternative forms (median ms, log)",
+     "fields": [
+      "Benchmark Results.Test",
+      "Benchmark Results.Variant Role",
+      "_Measures.Median Runtime (ms)"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "True orders vs rows after joining to ZIP codes (four largest states, log)",
+     "fields": [
+      "Analytics Results.Item",
+      "Analytics Results.Series",
+      "_Measures.Result Value"
+     ],
+     "y": 240,
+     "x": 660
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "States with no order for each top-10 product (product id)",
+     "fields": [
+      "Analytics Results.Item",
+      "_Measures.Result Value"
+     ],
+     "y": 464,
+     "x": 660
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "715137324a371e350acd",
+   "name": "Subscribers",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Subscriber Base"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Active Subscribers",
+      "_Measures.Subscriber Starts",
+      "_Measures.Subscriber Stops",
+      "_Measures.Net Subscriber Change"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "slicer",
+     "title": "",
+     "fields": [
+      "Subscribers.Market"
+     ],
+     "y": 156,
+     "x": 1000
+    },
+    {
+     "type": "lineChart",
+     "title": "Active subscribers on the first day of each month (event method)",
+     "fields": [
+      "Calendar.Date",
+      "_Measures.Active Subscribers"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "Starts and stops by year",
+     "fields": [
+      "Calendar.Year",
+      "_Measures.Subscriber Starts",
+      "_Measures.Subscriber Stops"
+     ],
+     "y": 240,
+     "x": 860
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "Active subscribers by market (end of data)",
+     "fields": [
+      "Subscribers.Market",
+      "_Measures.Active Subscribers"
+     ],
+     "y": 464,
+     "x": 860
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "9d9300466a6a69b57390",
+   "name": "Households",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Households"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Active Households",
+      "_Measures.Ordering Households",
+      "_Measures.Household Entries",
+      "_Measures.Household Exits"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "slicer",
+     "title": "",
+     "fields": [
+      "Active Window Days.Active Window Days"
+     ],
+     "y": 156,
+     "x": 1000
+    },
+    {
+     "type": "lineChart",
+     "title": "Households with an order in the window ending on the first day of each month",
+     "fields": [
+      "Calendar.Date",
+      "_Measures.Active Households"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "Households entering and leaving the active base (365-day window)",
+     "fields": [
+      "Calendar.Year",
+      "_Measures.Household Entries",
+      "_Measures.Household Exits"
+     ],
+     "y": 240,
+     "x": 860
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "Orders by year",
+     "fields": [
+      "Calendar.Year",
+      "_Measures.Orders"
+     ],
+     "y": 464,
+     "x": 860
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "10d62695152f6a84cacd",
+   "name": "Prices",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Prices and Holidays"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Record Price Days",
+      "_Measures.Price Increase Days",
+      "_Measures.Products with Price History",
+      "_Measures.Average Days Since Holiday",
+      "_Measures.Orders per Day"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "Orders vs same-year weekday average, by days since a national holiday (1 = average)",
+     "fields": [
+      "Analytics Results.Item",
+      "_Measures.Result Value"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "clusteredColumnChart",
+     "title": "Products by number of record-price days (first ship date counts)",
+     "fields": [
+      "Products.Record Price Days",
+      "_Measures.Products"
+     ],
+     "y": 240,
+     "x": 740
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "2015 orders by most recent national holiday (top five)",
+     "fields": [
+      "Calendar.Most Recent National Holiday",
+      "_Measures.Orders"
+     ],
+     "y": 464,
+     "x": 740
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "802085e0569fde0f627f",
+   "name": "Data quality",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Data Quality"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Unrecognised State Orders",
+      "_Measures.Orders ZIP Not in Census",
+      "_Measures.Orders without Customer",
+      "_Measures.Top ZIP Share of State",
+      "_Measures.Population"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "clusteredBarChart",
+     "title": "Largest single ZIP code''s share of state population (top 12 states)",
+     "fields": [
+      "ZipCensus.Stab",
+      "_Measures.Top ZIP Share of State"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "tableEx",
+     "title": "Order state codes not in the census list",
+     "fields": [
+      "Orders.State",
+      "_Measures.Unrecognised State Orders"
+     ],
+     "y": 240,
+     "x": 660
+    },
+    {
+     "type": "lineChart",
+     "title": "Cumulative population share (y) by share of ZIP codes, smallest first (x)",
+     "fields": [
+      "Analytics Results.Item",
+      "_Measures.Result Value"
+     ],
+     "y": 464,
+     "x": 660
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "b7f8d344e9a529a3e0d8",
+   "name": "Glossary",
+   "hidden": false,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 100,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 100,
+     "x": 640
+    },
+    {
+     "type": "tableEx",
+     "title": "Decision rules and verdicts",
+     "fields": [
+      "Hypothesis Results.Hypothesis",
+      "Hypothesis Results.Verdict",
+      "Hypothesis Results.Decision Rule"
+     ],
+     "y": 410,
+     "x": 640
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  },
+  {
+   "id": "ed388b4469fd58dad2d9",
+   "name": "Pattern detail",
+   "hidden": true,
+   "visuals": [
+    {
+     "type": "shape",
+     "title": "",
+     "fields": [],
+     "y": 0,
+     "x": 0
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 2,
+     "x": 20
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 34,
+     "x": 20
+    },
+    {
+     "type": "pageNavigator",
+     "title": "",
+     "fields": [],
+     "y": 62,
+     "x": 0
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Pattern"
+     ],
+     "y": 98,
+     "x": 20
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Headline Speed-up",
+      "_Measures.Headline Speed-up CI Low",
+      "_Measures.Headline Speed-up CI High",
+      "_Measures.Variants Timed",
+      "_Measures.Variants with Different Result"
+     ],
+     "y": 156,
+     "x": 20
+    },
+    {
+     "type": "actionButton",
+     "title": "",
+     "fields": [],
+     "y": 156,
+     "x": 1140
+    },
+    {
+     "type": "tableEx",
+     "title": "Every variant timed for this pattern",
+     "fields": [
+      "Benchmark Results.Test",
+      "Benchmark Results.Engine",
+      "Benchmark Results.Variant",
+      "Benchmark Results.Variant Role",
+      "Benchmark Results.Rows in Table",
+      "_Measures.Median Runtime (ms)",
+      "Benchmark Results.Result Match",
+      "Benchmark Results.Plan Type"
+     ],
+     "y": 240,
+     "x": 20
+    },
+    {
+     "type": "tableEx",
+     "title": "Headline comparison, verdicts and recommendation",
+     "fields": [
+      "Pattern Summary.Headline Comparison",
+      "Pattern Summary.Hypothesis Verdicts",
+      "Pattern Summary.Recommendation"
+     ],
+     "y": 240,
+     "x": 860
+    },
+    {
+     "type": "cardVisual",
+     "title": "",
+     "fields": [
+      "_Measures.Data As-Of"
+     ],
+     "y": 686,
+     "x": 910
+    },
+    {
+     "type": "textbox",
+     "title": "",
+     "fields": [],
+     "y": 688,
+     "x": 20
+    }
+   ]
+  }
+ ]
+}

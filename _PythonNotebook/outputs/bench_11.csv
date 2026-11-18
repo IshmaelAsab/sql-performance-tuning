@@ -1,0 +1,9 @@
+notebook,pattern_no,test,variant,variant_type,engine,n_rows,runs,median_ms,iqr_ms,min_ms,result_rows,checksum,result_match,plan_type,note
+11,13,ZIP share of state population,Join to derived totals,naive,SQLite,,7,60.10250002145767,1.8814999784808606,57.718000025488436,32989,0440d643c79f,True,table scan + sort + automatic index,
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),tuned,SQLite,,7,72.6942999754101,2.957800024887547,69.25510003929958,32989,0440d643c79f,True,table scan + sort,
+11,13,ZIP share of state population,Join to derived totals,naive,DuckDB,,7,27.00090000871569,0.7118000066839159,26.18729998357594,32989,0440d643c79f,True,columnar scan + hash join,
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),tuned,DuckDB,,7,25.691700051538646,1.3630999892484397,25.234400003682822,32989,0440d643c79f,True,columnar scan + hash join,
+11,13,Order line share of order total,Join to derived totals,naive,SQLite,,7,704.2542000417598,16.396449966123328,696.2537000072189,286017,a33e2376e088,True,table scan + sort + automatic index,
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),tuned,SQLite,,7,716.5532999788411,75.72899997467175,679.810399946291,286017,a33e2376e088,True,table scan + sort,
+11,13,Order line share of order total,Join to derived totals,naive,DuckDB,,7,210.79549996647984,8.235000015702099,202.15949998237193,286017,a33e2376e088,True,columnar scan + hash join,
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),tuned,DuckDB,,7,215.44080000603572,14.962249988457188,191.2280999822542,286017,a33e2376e088,True,columnar scan + hash join,

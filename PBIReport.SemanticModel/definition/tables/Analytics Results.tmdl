@@ -1,0 +1,80 @@
+/// Long table of every plotted point from the Python notebooks: result set, item (category or x value), series, value and unit. Filter a visual to one Result Set. Item and Series carry invisible suffixes so each label sorts correctly. Source: analytics_results.csv.
+table 'Analytics Results'
+
+	/// Name of the analysis the point belongs to; filter every visual to one result set.
+	column 'Result Set'
+		dataType: string
+		sourceColumn: Result Set
+		sortByColumn: 'Result Set Sort'
+
+	column 'Result Set Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Result Set Sort
+
+	/// Category or x value of the point. Carries invisible zero-width characters so that it sorts correctly within its result set.
+	column Item
+		dataType: string
+		sourceColumn: Item
+		sortByColumn: 'Item Sort'
+
+	column 'Item Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Item Sort
+
+	/// Series (legend) of the point. Carries invisible zero-width characters so that it sorts correctly within its result set.
+	column Series
+		dataType: string
+		sourceColumn: Series
+		sortByColumn: 'Series Sort'
+
+	column 'Series Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Series Sort
+
+	column Value
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Value
+
+	/// Unit of the value (ms, x, rows, share, rate, USD, and so on).
+	column Unit
+		dataType: string
+		sourceColumn: Unit
+
+	/// Python notebook that produced the point.
+	column Notebook
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Notebook
+
+	partition 'Analytics Results' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Python Outputs Folder" & "analytics_results.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"result_set", "item", "series", "value", "item_sort", "series_sort", "unit", "notebook"}),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"value", type number}, {"item_sort", Int64.Type}, {"series_sort", Int64.Type}, {"notebook", Int64.Type}, {"result_set", type text}, {"item", type text}, {"series", type text}, {"unit", type text}}, "en-US"),
+				    // Item and series texts repeat across result sets with different orders. Each result set gets a number, the
+				    // label gets that many zero-width spaces (invisible), and the sort key is set number x 100,000 + position, so
+				    // every label has exactly one sort value (required for sort-by-column).
+				    Sets = Table.Sort(Table.Distinct(Table.SelectColumns(Typed, {"notebook", "result_set"})), {{"notebook", Order.Ascending}, {"result_set", Order.Ascending}}),
+				    SetIndex = Table.AddIndexColumn(Sets, "Result Set Sort", 1, 1, Int64.Type),
+				    Joined = Table.Join(Typed, {"notebook", "result_set"}, SetIndex, {"notebook", "result_set"}),
+				    Labels = Table.AddColumn(Joined, "Item", each [item] & Text.Repeat(Character.FromNumber(8203), [Result Set Sort]), type text),
+				    Labels2 = Table.AddColumn(Labels, "Series", each [series] & Text.Repeat(Character.FromNumber(8203), [Result Set Sort]), type text),
+				    Keys = Table.AddColumn(Labels2, "Item Sort", each [Result Set Sort] * 100000 + [item_sort], Int64.Type),
+				    Keys2 = Table.AddColumn(Keys, "Series Sort", each [Result Set Sort] * 100000 + [series_sort], Int64.Type),
+				    Final = Table.SelectColumns(Keys2, {"result_set", "Result Set Sort", "Item", "Item Sort", "Series", "Series Sort", "value", "unit", "notebook"}),
+				    Renamed = Table.RenameColumns(Final, {{"result_set", "Result Set"}, {"value", "Value"}, {"unit", "Unit"}, {"notebook", "Notebook"}})
+				in
+				    Renamed
+

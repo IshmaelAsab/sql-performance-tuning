@@ -1,0 +1,212 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+index_design_matrix,Q1 equality + equality,No index,35.153400036506355,1,1,ms,8
+index_design_matrix,Q1 equality + equality,(TotalPrice),14.066600007936358,1,2,ms,8
+index_design_matrix,Q1 equality + equality,"(TotalPrice, NumUnits)",1.9675999647006392,1,3,ms,8
+index_design_matrix,Q1 equality + equality,"(NumUnits, TotalPrice)",2.2127999691292644,1,4,ms,8
+index_design_matrix,Q2 equality + range,No index,35.25150002678856,2,1,ms,8
+index_design_matrix,Q2 equality + range,(TotalPrice),20.935399981681257,2,2,ms,8
+index_design_matrix,Q2 equality + range,"(TotalPrice, NumUnits)",8.862499962560833,2,3,ms,8
+index_design_matrix,Q2 equality + range,"(NumUnits, TotalPrice)",12.194300012197345,2,4,ms,8
+index_design_matrix,Q3 group by price,No index,333.7578999926336,3,1,ms,8
+index_design_matrix,Q3 group by price,(TotalPrice),30.865299981087446,3,2,ms,8
+index_design_matrix,Q3 group by price,"(TotalPrice, NumUnits)",35.314799984917045,3,3,ms,8
+index_design_matrix,Q3 group by price,"(NumUnits, TotalPrice)",148.32310000201687,3,4,ms,8
+index_design_matrix,"Q4 equality, group by units",No index,68.0158999748528,4,1,ms,8
+index_design_matrix,"Q4 equality, group by units",(TotalPrice),27.23760000662878,4,2,ms,8
+index_design_matrix,"Q4 equality, group by units","(TotalPrice, NumUnits)",4.319600004237145,4,3,ms,8
+index_design_matrix,"Q4 equality, group by units","(NumUnits, TotalPrice)",4.992999951355159,4,4,ms,8
+index_design_matrix,"Q5 range, group by units",No index,149.82160000363365,5,1,ms,8
+index_design_matrix,"Q5 range, group by units",(TotalPrice),210.08390001952648,5,2,ms,8
+index_design_matrix,"Q5 range, group by units","(TotalPrice, NumUnits)",99.88300001714379,5,3,ms,8
+index_design_matrix,"Q5 range, group by units","(NumUnits, TotalPrice)",22.77799998410046,5,4,ms,8
+index_design_matrix,"Q6 equality, sort by units",No index,38.16139994887635,6,1,ms,8
+index_design_matrix,"Q6 equality, sort by units",(TotalPrice),27.252100000623614,6,2,ms,8
+index_design_matrix,"Q6 equality, sort by units","(TotalPrice, NumUnits)",2.9254999826662242,6,3,ms,8
+index_design_matrix,"Q6 equality, sort by units","(NumUnits, TotalPrice)",2.995199989527464,6,4,ms,8
+index_design_matrix,"Q7 range, sort by units",No index,55.27819995768368,7,1,ms,8
+index_design_matrix,"Q7 range, sort by units",(TotalPrice),136.73890003701672,7,2,ms,8
+index_design_matrix,"Q7 range, sort by units","(TotalPrice, NumUnits)",36.686700012069196,7,3,ms,8
+index_design_matrix,"Q7 range, sort by units","(NumUnits, TotalPrice)",6.043099972885102,7,4,ms,8
+stop_rate_by_market,Gotham,Stop rate,0.3519503546099291,1,1,rate,8
+stop_rate_by_market,Gotham,CI lower,0.33224286229340605,1,2,rate,8
+stop_rate_by_market,Gotham,CI upper,0.3716578469264521,1,3,rate,8
+stop_rate_by_market,Metropolis,Stop rate,0.3395061728395062,2,1,rate,8
+stop_rate_by_market,Metropolis,CI lower,0.31194436102551415,2,2,rate,8
+stop_rate_by_market,Metropolis,CI upper,0.3670679846534982,2,3,rate,8
+stop_rate_by_market,Smallville,Stop rate,0.2087087087087087,3,1,rate,8
+stop_rate_by_market,Smallville,CI lower,0.17784433737901711,3,2,rate,8
+stop_rate_by_market,Smallville,CI upper,0.23957308003840028,3,3,rate,8
+avg_price_by_month,2009-10,Calendars under $100,,1,1,USD,8
+avg_price_by_month,2009-10,Books under $100,14.956839945280437,1,2,USD,8
+avg_price_by_month,2009-11,Calendars under $100,,2,1,USD,8
+avg_price_by_month,2009-11,Books under $100,14.876506587335317,2,2,USD,8
+avg_price_by_month,2009-12,Calendars under $100,17.713555555555555,3,1,USD,8
+avg_price_by_month,2009-12,Books under $100,14.798796592119276,3,2,USD,8
+avg_price_by_month,2010-01,Calendars under $100,17.056896551724137,4,1,USD,8
+avg_price_by_month,2010-01,Books under $100,19.38556982343499,4,2,USD,8
+avg_price_by_month,2010-02,Calendars under $100,11.685714285714285,5,1,USD,8
+avg_price_by_month,2010-02,Books under $100,19.721512605042015,5,2,USD,8
+avg_price_by_month,2010-03,Calendars under $100,16.389130434782608,6,1,USD,8
+avg_price_by_month,2010-03,Books under $100,29.134982935153584,6,2,USD,8
+avg_price_by_month,2010-04,Calendars under $100,16.318181818181817,7,1,USD,8
+avg_price_by_month,2010-04,Books under $100,18.85,7,2,USD,8
+avg_price_by_month,2010-05,Calendars under $100,17.95,8,1,USD,8
+avg_price_by_month,2010-05,Books under $100,18.498714285714286,8,2,USD,8
+avg_price_by_month,2010-06,Calendars under $100,17.45138888888889,9,1,USD,8
+avg_price_by_month,2010-06,Books under $100,13.145405405405405,9,2,USD,8
+avg_price_by_month,2010-07,Calendars under $100,8.975,10,1,USD,8
+avg_price_by_month,2010-07,Books under $100,11.833198198198199,10,2,USD,8
+avg_price_by_month,2010-08,Calendars under $100,17.95,11,1,USD,8
+avg_price_by_month,2010-08,Books under $100,14.48951754385965,11,2,USD,8
+avg_price_by_month,2010-09,Calendars under $100,,12,1,USD,8
+avg_price_by_month,2010-09,Books under $100,21.360641471904525,12,2,USD,8
+avg_price_by_month,2010-10,Calendars under $100,27.283333333333335,13,1,USD,8
+avg_price_by_month,2010-10,Books under $100,20.57333653846154,13,2,USD,8
+avg_price_by_month,2010-11,Calendars under $100,30.227888888888888,14,1,USD,8
+avg_price_by_month,2010-11,Books under $100,15.343571217056558,14,2,USD,8
+avg_price_by_month,2010-12,Calendars under $100,25.002573726541556,15,1,USD,8
+avg_price_by_month,2010-12,Books under $100,14.566107257203843,15,2,USD,8
+avg_price_by_month,2011-01,Calendars under $100,23.83640776699029,16,1,USD,8
+avg_price_by_month,2011-01,Books under $100,17.26329036038676,16,2,USD,8
+avg_price_by_month,2011-02,Calendars under $100,18.5625,17,1,USD,8
+avg_price_by_month,2011-02,Books under $100,15.830529197080292,17,2,USD,8
+avg_price_by_month,2011-03,Calendars under $100,24.276923076923076,18,1,USD,8
+avg_price_by_month,2011-03,Books under $100,16.77095760233918,18,2,USD,8
+avg_price_by_month,2011-04,Calendars under $100,21.13888888888889,19,1,USD,8
+avg_price_by_month,2011-04,Books under $100,16.465905441570026,19,2,USD,8
+avg_price_by_month,2011-05,Calendars under $100,23.0125,20,1,USD,8
+avg_price_by_month,2011-05,Books under $100,16.327860169491526,20,2,USD,8
+avg_price_by_month,2011-06,Calendars under $100,10.891333333333334,21,1,USD,8
+avg_price_by_month,2011-06,Books under $100,17.663976109215017,21,2,USD,8
+avg_price_by_month,2011-07,Calendars under $100,14.315,22,1,USD,8
+avg_price_by_month,2011-07,Books under $100,18.791923688394277,22,2,USD,8
+avg_price_by_month,2011-08,Calendars under $100,9.178888888888888,23,1,USD,8
+avg_price_by_month,2011-08,Books under $100,15.997251908396947,23,2,USD,8
+avg_price_by_month,2011-09,Calendars under $100,20.73,24,1,USD,8
+avg_price_by_month,2011-09,Books under $100,16.495591397849463,24,2,USD,8
+avg_price_by_month,2011-10,Calendars under $100,28.64392156862745,25,1,USD,8
+avg_price_by_month,2011-10,Books under $100,18.682978723404254,25,2,USD,8
+avg_price_by_month,2011-11,Calendars under $100,25.242311435523114,26,1,USD,8
+avg_price_by_month,2011-11,Books under $100,17.955571370475802,26,2,USD,8
+avg_price_by_month,2011-12,Calendars under $100,21.508037974683543,27,1,USD,8
+avg_price_by_month,2011-12,Books under $100,15.824472265023113,27,2,USD,8
+avg_price_by_month,2012-01,Calendars under $100,20.641439393939393,28,1,USD,8
+avg_price_by_month,2012-01,Books under $100,13.415244723843736,28,2,USD,8
+avg_price_by_month,2012-02,Calendars under $100,20.124,29,1,USD,8
+avg_price_by_month,2012-02,Books under $100,14.940598591549296,29,2,USD,8
+avg_price_by_month,2012-03,Calendars under $100,14.098958333333334,30,1,USD,8
+avg_price_by_month,2012-03,Books under $100,16.186918016194333,30,2,USD,8
+avg_price_by_month,2012-04,Calendars under $100,16.84655172413793,31,1,USD,8
+avg_price_by_month,2012-04,Books under $100,16.781013953488372,31,2,USD,8
+avg_price_by_month,2012-05,Calendars under $100,11.597307692307693,32,1,USD,8
+avg_price_by_month,2012-05,Books under $100,17.3602806122449,32,2,USD,8
+avg_price_by_month,2012-06,Calendars under $100,14.938666666666666,33,1,USD,8
+avg_price_by_month,2012-06,Books under $100,17.952692307692306,33,2,USD,8
+avg_price_by_month,2012-07,Calendars under $100,17.756086956521738,34,1,USD,8
+avg_price_by_month,2012-07,Books under $100,17.614951690821258,34,2,USD,8
+avg_price_by_month,2012-08,Calendars under $100,25.055,35,1,USD,8
+avg_price_by_month,2012-08,Books under $100,17.54640287769784,35,2,USD,8
+avg_price_by_month,2012-09,Calendars under $100,21.343375,36,1,USD,8
+avg_price_by_month,2012-09,Books under $100,17.89217391304348,36,2,USD,8
+avg_price_by_month,2012-10,Calendars under $100,20.878053097345134,37,1,USD,8
+avg_price_by_month,2012-10,Books under $100,18.287033374536463,37,2,USD,8
+avg_price_by_month,2012-11,Calendars under $100,19.762574750830566,38,1,USD,8
+avg_price_by_month,2012-11,Books under $100,20.10164508758568,38,2,USD,8
+avg_price_by_month,2012-12,Calendars under $100,20.240152838427946,39,1,USD,8
+avg_price_by_month,2012-12,Books under $100,20.761188986232792,39,2,USD,8
+avg_price_by_month,2013-01,Calendars under $100,21.44855072463768,40,1,USD,8
+avg_price_by_month,2013-01,Books under $100,15.401669865642994,40,2,USD,8
+avg_price_by_month,2013-02,Calendars under $100,19.638461538461538,41,1,USD,8
+avg_price_by_month,2013-02,Books under $100,17.73708848715509,41,2,USD,8
+avg_price_by_month,2013-03,Calendars under $100,20.15105263157895,42,1,USD,8
+avg_price_by_month,2013-03,Books under $100,18.839538702111025,42,2,USD,8
+avg_price_by_month,2013-04,Calendars under $100,14.333684210526316,43,1,USD,8
+avg_price_by_month,2013-04,Books under $100,21.021464457509353,43,2,USD,8
+avg_price_by_month,2013-05,Calendars under $100,18.100555555555555,44,1,USD,8
+avg_price_by_month,2013-05,Books under $100,21.991981651376147,44,2,USD,8
+avg_price_by_month,2013-06,Calendars under $100,11.345416666666667,45,1,USD,8
+avg_price_by_month,2013-06,Books under $100,21.873734015345267,45,2,USD,8
+avg_price_by_month,2013-07,Calendars under $100,17.37625,46,1,USD,8
+avg_price_by_month,2013-07,Books under $100,21.062002074688795,46,2,USD,8
+avg_price_by_month,2013-08,Calendars under $100,25.04917525773196,47,1,USD,8
+avg_price_by_month,2013-08,Books under $100,22.287165668662674,47,2,USD,8
+avg_price_by_month,2013-09,Calendars under $100,24.14647619047619,48,1,USD,8
+avg_price_by_month,2013-09,Books under $100,25.295592137592138,48,2,USD,8
+avg_price_by_month,2013-10,Calendars under $100,22.593211678832116,49,1,USD,8
+avg_price_by_month,2013-10,Books under $100,22.566172069825438,49,2,USD,8
+avg_price_by_month,2013-11,Calendars under $100,19.42373015873016,50,1,USD,8
+avg_price_by_month,2013-11,Books under $100,20.078775778850375,50,2,USD,8
+avg_price_by_month,2013-12,Calendars under $100,20.0856592039801,51,1,USD,8
+avg_price_by_month,2013-12,Books under $100,19.21787165082109,51,2,USD,8
+avg_price_by_month,2014-01,Calendars under $100,20.293064516129032,52,1,USD,8
+avg_price_by_month,2014-01,Books under $100,17.096509747979077,52,2,USD,8
+avg_price_by_month,2014-02,Calendars under $100,19.52625,53,1,USD,8
+avg_price_by_month,2014-02,Books under $100,17.978462507876497,53,2,USD,8
+avg_price_by_month,2014-03,Calendars under $100,17.315135135135137,54,1,USD,8
+avg_price_by_month,2014-03,Books under $100,17.591968,54,2,USD,8
+avg_price_by_month,2014-04,Calendars under $100,15.01235294117647,55,1,USD,8
+avg_price_by_month,2014-04,Books under $100,19.73299059139785,55,2,USD,8
+avg_price_by_month,2014-05,Calendars under $100,14.916153846153847,56,1,USD,8
+avg_price_by_month,2014-05,Books under $100,19.29219799646435,56,2,USD,8
+avg_price_by_month,2014-06,Calendars under $100,15.69357142857143,57,1,USD,8
+avg_price_by_month,2014-06,Books under $100,19.2363130525221,57,2,USD,8
+avg_price_by_month,2014-07,Calendars under $100,20.323684210526316,58,1,USD,8
+avg_price_by_month,2014-07,Books under $100,18.961681706316654,58,2,USD,8
+avg_price_by_month,2014-08,Calendars under $100,25.803695652173914,59,1,USD,8
+avg_price_by_month,2014-08,Books under $100,19.404022589052996,59,2,USD,8
+avg_price_by_month,2014-09,Calendars under $100,25.888110236220474,60,1,USD,8
+avg_price_by_month,2014-09,Books under $100,19.51116368286445,60,2,USD,8
+avg_price_by_month,2014-10,Calendars under $100,21.33657894736842,61,1,USD,8
+avg_price_by_month,2014-10,Books under $100,18.11552003601981,61,2,USD,8
+avg_price_by_month,2014-11,Calendars under $100,20.509082840236687,62,1,USD,8
+avg_price_by_month,2014-11,Books under $100,17.56742844561867,62,2,USD,8
+avg_price_by_month,2014-12,Calendars under $100,20.878523985239852,63,1,USD,8
+avg_price_by_month,2014-12,Books under $100,18.172527472527474,63,2,USD,8
+avg_price_by_month,2015-01,Calendars under $100,20.2063184079602,64,1,USD,8
+avg_price_by_month,2015-01,Books under $100,15.573465250965251,64,2,USD,8
+avg_price_by_month,2015-02,Calendars under $100,15.072539682539682,65,1,USD,8
+avg_price_by_month,2015-02,Books under $100,16.130751445086705,65,2,USD,8
+avg_price_by_month,2015-03,Calendars under $100,13.239038461538462,66,1,USD,8
+avg_price_by_month,2015-03,Books under $100,16.210959276018098,66,2,USD,8
+avg_price_by_month,2015-04,Calendars under $100,12.262647058823529,67,1,USD,8
+avg_price_by_month,2015-04,Books under $100,18.352285714285713,67,2,USD,8
+avg_price_by_month,2015-05,Calendars under $100,14.08,68,1,USD,8
+avg_price_by_month,2015-05,Books under $100,20.192466567607728,68,2,USD,8
+avg_price_by_month,2015-06,Calendars under $100,19.69304347826087,69,1,USD,8
+avg_price_by_month,2015-06,Books under $100,19.91890070921986,69,2,USD,8
+avg_price_by_month,2015-07,Calendars under $100,17.838,70,1,USD,8
+avg_price_by_month,2015-07,Books under $100,19.019494047619048,70,2,USD,8
+avg_price_by_month,2015-08,Calendars under $100,21.574857142857145,71,1,USD,8
+avg_price_by_month,2015-08,Books under $100,13.519467110741049,71,2,USD,8
+avg_price_by_month,2015-09,Calendars under $100,21.20862745098039,72,1,USD,8
+avg_price_by_month,2015-09,Books under $100,15.300473186119874,72,2,USD,8
+avg_price_by_month,2015-10,Calendars under $100,18.221466666666668,73,1,USD,8
+avg_price_by_month,2015-10,Books under $100,19.03205317577548,73,2,USD,8
+avg_price_by_month,2015-11,Calendars under $100,18.14767619047619,74,1,USD,8
+avg_price_by_month,2015-11,Books under $100,21.332270940429392,74,2,USD,8
+avg_price_by_month,2015-12,Calendars under $100,18.181421052631578,75,1,USD,8
+avg_price_by_month,2015-12,Books under $100,18.87957484725051,75,2,USD,8
+avg_price_by_month,2016-01,Calendars under $100,20.63602870813397,76,1,USD,8
+avg_price_by_month,2016-01,Books under $100,16.650178571428572,76,2,USD,8
+avg_price_by_month,2016-02,Calendars under $100,17.9265625,77,1,USD,8
+avg_price_by_month,2016-02,Books under $100,17.582791946308724,77,2,USD,8
+avg_price_by_month,2016-03,Calendars under $100,21.881851851851852,78,1,USD,8
+avg_price_by_month,2016-03,Books under $100,17.747966527196652,78,2,USD,8
+avg_price_by_month,2016-04,Calendars under $100,15.502727272727272,79,1,USD,8
+avg_price_by_month,2016-04,Books under $100,18.84938025210084,79,2,USD,8
+avg_price_by_month,2016-05,Calendars under $100,18.462,80,1,USD,8
+avg_price_by_month,2016-05,Books under $100,21.331633416458853,80,2,USD,8
+avg_price_by_month,2016-06,Calendars under $100,17.9425,81,1,USD,8
+avg_price_by_month,2016-06,Books under $100,23.190279805352798,81,2,USD,8
+avg_price_by_month,2016-07,Calendars under $100,7.0994117647058825,82,1,USD,8
+avg_price_by_month,2016-07,Books under $100,13.151913946587538,82,2,USD,8
+avg_price_by_month,2016-08,Calendars under $100,16.522727272727273,83,1,USD,8
+avg_price_by_month,2016-08,Books under $100,21.244570446735395,83,2,USD,8
+avg_price_by_month,2016-09,Calendars under $100,24.123333333333335,84,1,USD,8
+avg_price_by_month,2016-09,Books under $100,10.274863387978142,84,2,USD,8
+pattern_headline,7,speedup,348.4779756194102,7,1,Stop rate for one start date in 5 million subscribers: no index vs covering index (SQLite),8
+pattern_headline,7,ci_low,276.1799042541673,7,2,Stop rate for one start date in 5 million subscribers: no index vs covering index (SQLite),8
+pattern_headline,7,ci_high,708.6854245726795,7,3,Stop rate for one start date in 5 million subscribers: no index vs covering index (SQLite),8
+pattern_headline,8,speedup,1.3845059742831325,8,1,Three-table monthly average price: no index vs covering index portfolio (SQLite),8
+pattern_headline,8,ci_low,1.352161287716459,8,2,Three-table monthly average price: no index vs covering index portfolio (SQLite),8
+pattern_headline,8,ci_high,1.5690451861496597,8,3,Three-table monthly average price: no index vs covering index portfolio (SQLite),8

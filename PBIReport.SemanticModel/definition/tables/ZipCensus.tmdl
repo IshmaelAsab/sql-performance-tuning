@@ -1,0 +1,134 @@
+table ZipCensus
+	lineageTag: 180e3790-7d7e-4bd0-8da0-d071c42e5d48
+
+	column state
+		dataType: string
+		lineageTag: 17a3969f-dc16-4b9d-bc59-906a5bfe8c95
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column zcta5
+		dataType: string
+		lineageTag: 9e573f0f-6666-4797-b282-45f0882d2a5e
+		summarizeBy: none
+		sourceColumn: zcta5
+
+		annotation SummarizationSetBy = Automatic
+
+	column ZIPName
+		dataType: string
+		lineageTag: 419f8cf4-a159-41a4-b468-e9e5f8231862
+		summarizeBy: none
+		sourceColumn: ZIPName
+
+		annotation SummarizationSetBy = Automatic
+
+	column County
+		dataType: string
+		lineageTag: 3a4c16c8-5862-4ea2-961d-c332b2d1186f
+		summarizeBy: none
+		sourceColumn: County
+
+		annotation SummarizationSetBy = Automatic
+
+	column Stab
+		dataType: string
+		lineageTag: 1047f1c7-c265-4251-ba5e-d2ff554eefee
+		summarizeBy: none
+		sourceColumn: Stab
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		lineageTag: 93bbe2e2-a7ee-4b79-afb3-1b2a390fe58b
+		summarizeBy: sum
+		sourceColumn: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitude
+		dataType: double
+		lineageTag: a1d9bedb-6988-4836-b492-6bc24ea7e2b7
+		summarizeBy: sum
+		sourceColumn: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column LandSQMI
+		dataType: double
+		lineageTag: b4dae80b-fea8-47cd-be0c-fe8a11891f2b
+		summarizeBy: sum
+		sourceColumn: LandSQMI
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotPop
+		dataType: int64
+		formatString: 0
+		lineageTag: 58c16ec7-f6da-4d49-aa4d-c94648201744
+		summarizeBy: sum
+		sourceColumn: TotPop
+
+		annotation SummarizationSetBy = Automatic
+
+	column MedianAge
+		dataType: double
+		lineageTag: 3755d161-abf0-4335-9df4-26b5e577dbb7
+		summarizeBy: sum
+		sourceColumn: MedianAge
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotHHs
+		dataType: int64
+		formatString: 0
+		lineageTag: 4cb368ee-c54c-47b7-b7df-71e949eaa283
+		summarizeBy: sum
+		sourceColumn: TotHHs
+
+		annotation SummarizationSetBy = Automatic
+
+	column MedianHHInc
+		dataType: decimal
+		formatString: "£"#,0.###############;-"£"#,0.###############;"£"#,0.###############
+		lineageTag: b9515ca9-32e3-4d3b-ace0-67a85e29ed15
+		summarizeBy: sum
+		sourceColumn: MedianHHInc
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-GB"}
+
+	column MedianFamInc
+		dataType: decimal
+		formatString: "£"#,0.###############;-"£"#,0.###############;"£"#,0.###############
+		lineageTag: 40804604-bd18-4683-945a-b3c4a7555c28
+		summarizeBy: sum
+		sourceColumn: MedianFamInc
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-GB"}
+
+	partition ZipCensus = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("localhost", "SQLBook"),
+				    dbo_ZipCensus = Source{[Schema="dbo",Item="ZipCensus"]}[Data]
+				in
+				    dbo_ZipCensus
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,16 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+engine_ratio,Revenue by state,row store / columnar,7.195805445771632,1,,x,4
+engine_runtime,Revenue by state,SQLite (row store),150.14119999250397,1,1.0,ms,4
+engine_runtime,Revenue by state,DuckDB (columnar),20.865099970251322,1,2.0,ms,4
+engine_ratio,Distinct payment types by date,row store / columnar,7.715807462201325,2,,x,4
+engine_runtime,Distinct payment types by date,SQLite (row store),140.8104000147432,2,1.0,ms,4
+engine_runtime,Distinct payment types by date,DuckDB (columnar),18.249600019771606,2,2.0,ms,4
+engine_ratio,Subscribers by market and channel,row store / columnar,81.84794593658457,3,,x,4
+engine_runtime,Subscribers by market and channel,SQLite (row store),7346.524300053716,3,1.0,ms,4
+engine_runtime,Subscribers by market and channel,DuckDB (columnar),89.75819998886436,3,2.0,ms,4
+engine_ratio,Units by product group (two joins),row store / columnar,19.38652669379791,4,,x,4
+engine_runtime,Units by product group (two joins),SQLite (row store),1672.5881000165828,4,1.0,ms,4
+engine_runtime,Units by product group (two joins),DuckDB (columnar),86.27580001484603,4,2.0,ms,4
+pattern_headline,2,speedup,1.1041046599947115,2,1.0,Recency filter: CTE vs inline expression (SQLite),4
+pattern_headline,2,ci_low,0.9344602529262237,2,2.0,Recency filter: CTE vs inline expression (SQLite),4
+pattern_headline,2,ci_high,1.8968615591283517,2,3.0,Recency filter: CTE vs inline expression (SQLite),4

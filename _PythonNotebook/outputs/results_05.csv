@@ -1,0 +1,22 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+rowcount_audit,Rows read,HAVING (filter late),32989.0,1,1,rows,5
+rowcount_audit,Rows read,WHERE (filter early),32989.0,1,2,rows,5
+rowcount_audit,Rows aggregated,HAVING (filter late),32989.0,2,1,rows,5
+rowcount_audit,Rows aggregated,WHERE (filter early),1876.0,2,2,rows,5
+rowcount_audit,Groups built,HAVING (filter late),51.0,3,1,rows,5
+rowcount_audit,Groups built,WHERE (filter early),4.0,3,2,rows,5
+rowcount_audit,Groups returned,HAVING (filter late),4.0,4,1,rows,5
+rowcount_audit,Groups returned,WHERE (filter early),4.0,4,2,rows,5
+perf101_speedup,A. Unnecessary join,SQLite,529.1845571417905,1,1,x,5
+perf101_speedup,A. Unnecessary join,DuckDB,31.751776402587343,1,2,x,5
+perf101_speedup,B. Filter after grouping,SQLite,3.0299156104922425,2,1,x,5
+perf101_speedup,B. Filter after grouping,DuckDB,1.166120149051169,2,2,x,5
+perf101_speedup,C. DISTINCT on unique rows,SQLite,1.3375937731029028,3,1,x,5
+perf101_speedup,C. DISTINCT on unique rows,DuckDB,1.0374908779333472,3,2,x,5
+perf101_speedup,D. UNION of disjoint sets,SQLite,1.1984942895466861,4,1,x,5
+perf101_speedup,D. UNION of disjoint sets,DuckDB,1.3226878806651365,4,2,x,5
+perf101_speedup,E. More columns than needed,SQLite,2.9125461560843884,5,1,x,5
+perf101_speedup,E. More columns than needed,DuckDB,1.803866983091029,5,2,x,5
+pattern_headline,3,speedup,529.1845571417905,3,1,Count orders with and without a join to Customers (SQLite); results differ,5
+pattern_headline,3,ci_low,454.6976458069277,3,2,Count orders with and without a join to Customers (SQLite); results differ,5
+pattern_headline,3,ci_high,569.1819511845536,3,3,Count orders with and without a join to Customers (SQLite); results differ,5

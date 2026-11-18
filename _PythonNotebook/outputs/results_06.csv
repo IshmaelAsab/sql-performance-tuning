@@ -1,0 +1,60 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+price_band_share,Free (0),share of lines,0.1568158536031075,1,,share,6
+price_band_share,0.01-9.99,share of lines,0.060555841086368994,2,,share,6
+price_band_share,10-24.99,share of lines,0.4370859074810238,3,,share,6
+price_band_share,25-49.99,share of lines,0.18979990699853505,4,,share,6
+price_band_share,50-99.99,share of lines,0.04065492610579091,5,,share,6
+price_band_share,100-199.99,share of lines,0.07176496501956177,6,,share,6
+price_band_share,200-499.99,share of lines,0.035134275235388104,7,,share,6
+price_band_share,500 and over,share of lines,0.008188324470223798,8,,share,6
+selectivity_ladder,0.0003%,Table scan,25.281400012318045,1,1.0,ms,6
+selectivity_ladder,0.0003%,Index seek + row lookup,0.1453000004403293,1,2.0,ms,6
+selectivity_speedup,0.0003%,index speed-up,173.99449370752353,1,,x,6
+selectivity_ladder,0.0035%,Table scan,25.19480005139485,2,1.0,ms,6
+selectivity_ladder,0.0035%,Index seek + row lookup,0.16420002793893218,2,2.0,ms,6
+selectivity_speedup,0.0035%,index speed-up,153.4396818785261,2,,x,6
+selectivity_ladder,0.0350%,Table scan,27.192600013222545,3,1.0,ms,6
+selectivity_ladder,0.0350%,Index seek + row lookup,0.40530000114813447,3,2.0,ms,6
+selectivity_speedup,0.0350%,index speed-up,67.09252389881891,3,,x,6
+selectivity_ladder,0.3367%,Table scan,27.933000004850328,4,1.0,ms,6
+selectivity_ladder,0.3367%,Index seek + row lookup,2.845300012268126,4,2.0,ms,6
+selectivity_speedup,0.3367%,index speed-up,9.817242429413827,4,,x,6
+selectivity_ladder,1.7177%,Table scan,37.650000012945384,5,1.0,ms,6
+selectivity_ladder,1.7177%,Index seek + row lookup,14.03830002527684,5,2.0,ms,6
+selectivity_speedup,1.7177%,index speed-up,2.6819486650915136,5,,x,6
+selectivity_ladder,3.1110%,Table scan,48.40889998013154,6,1.0,ms,6
+selectivity_ladder,3.1110%,Index seek + row lookup,26.30289999069646,6,2.0,ms,6
+selectivity_speedup,3.1110%,index speed-up,1.840439647234873,6,,x,6
+selectivity_ladder,15.6816%,Table scan,131.20840000919998,7,1.0,ms,6
+selectivity_ladder,15.6816%,Index seek + row lookup,122.99599999096245,7,2.0,ms,6
+selectivity_speedup,15.6816%,index speed-up,1.0667696511987461,7,,x,6
+selectivity_ladder,31.1681%,Table scan,248.6957000219263,8,1.0,ms,6
+selectivity_ladder,31.1681%,Index seek + row lookup,338.45159999327734,8,2.0,ms,6
+selectivity_speedup,31.1681%,index speed-up,0.7348043266064221,8,,x,6
+selectivity_ladder,50.0862%,Table scan,387.1868000132963,9,1.0,ms,6
+selectivity_ladder,50.0862%,Index seek + row lookup,447.4383000051603,9,2.0,ms,6
+selectivity_speedup,50.0862%,index speed-up,0.8653412101932957,9,,x,6
+selectivity_ladder,75.1483%,Table scan,564.3382000271231,10,1.0,ms,6
+selectivity_ladder,75.1483%,Index seek + row lookup,691.1975999828428,10,2.0,ms,6
+selectivity_speedup,75.1483%,index speed-up,0.8164643512088747,10,,x,6
+selectivity_ladder,100.0000%,Table scan,765.1810000534169,11,1.0,ms,6
+selectivity_ladder,100.0000%,Index seek + row lookup,1261.647300038021,11,2.0,ms,6
+selectivity_speedup,100.0000%,index speed-up,0.6064935897935638,11,,x,6
+topn_runtime,1,Scan and sort,46.23540001921356,1,1.0,ms,6
+topn_runtime,1,Walk the index,0.19419996533542871,1,2.0,ms,6
+topn_runtime,10,Scan and sort,44.40940002677962,2,1.0,ms,6
+topn_runtime,10,Walk the index,0.17549999756738544,2,2.0,ms,6
+topn_runtime,100,Scan and sort,40.984899969771504,3,1.0,ms,6
+topn_runtime,100,Walk the index,0.4287000047042966,3,2.0,ms,6
+topn_runtime,1000,Scan and sort,53.756200009956956,4,1.0,ms,6
+topn_runtime,1000,Walk the index,4.190300009213388,4,2.0,ms,6
+topn_runtime,10000,Scan and sort,145.14590002363548,5,1.0,ms,6
+topn_runtime,10000,Walk the index,36.22680000262335,5,2.0,ms,6
+topn_runtime,100000,Scan and sort,722.2970000002533,6,1.0,ms,6
+topn_runtime,100000,Walk the index,320.8606999833137,6,2.0,ms,6
+pattern_headline,4,speedup,173.99449370752353,4,1.0,Equality lookup matching 1 row(s): table scan vs index seek (SQLite),6
+pattern_headline,4,ci_low,138.54583642798704,4,2.0,Equality lookup matching 1 row(s): table scan vs index seek (SQLite),6
+pattern_headline,4,ci_high,184.98601874629324,4,3.0,Equality lookup matching 1 row(s): table scan vs index seek (SQLite),6
+pattern_headline,5,speedup,253.04501790507476,5,1.0,Top 10 order lines by price: scan and sort vs index walk (SQLite),6
+pattern_headline,5,ci_low,229.47538132830823,5,2.0,Top 10 order lines by price: scan and sort vs index walk (SQLite),6
+pattern_headline,5,ci_high,291.3722970688095,5,3.0,Top 10 order lines by price: scan and sort vs index walk (SQLite),6

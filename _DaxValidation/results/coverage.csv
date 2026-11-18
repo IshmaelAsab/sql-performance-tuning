@@ -1,0 +1,114 @@
+measure,folder,implemented_in_python,cells,non_blank_cells,status
+Orders,00 Base,True,749,576,PASS
+Order Revenue,00 Base,True,749,576,PASS
+Average Order Value,00 Base,True,749,576,PASS
+Order Lines,00 Base,True,749,576,PASS
+Line Revenue,00 Base,True,749,576,PASS
+Units,00 Base,True,749,576,PASS
+Customers,00 Base,True,749,748,PASS
+Households,00 Base,True,749,748,PASS
+Products,00 Base,True,749,749,PASS
+Subscribers,00 Base,True,749,749,PASS
+ZIP Codes,00 Base,True,749,748,PASS
+Population,00 Base,True,749,748,PASS
+Last Order Date,00 Base,True,749,749,PASS
+First Order Date,00 Base,True,749,749,PASS
+Last Subscriber Date,00 Base,True,749,749,PASS
+Max Line Price,02 Scaling and Hygiene,True,749,576,PASS
+Min Non-Free Line Price,02 Scaling and Hygiene,True,749,569,PASS
+Free Lines,02 Scaling and Hygiene,True,749,521,PASS
+Free Line %,02 Scaling and Hygiene,True,749,521,PASS
+Distinct Payment Types,02 Scaling and Hygiene,True,749,576,PASS
+Recent Orders (100 Days),02 Scaling and Hygiene,True,749,302,PASS
+Orders with Customer Match,02 Scaling and Hygiene,True,749,549,PASS
+Orders without Customer,02 Scaling and Hygiene,True,749,576,PASS
+ZIP Codes in A States,02 Scaling and Hygiene,True,749,701,PASS
+Lines at Price Threshold,03 Index and Selectivity,True,749,521,PASS
+Price Selectivity %,03 Index and Selectivity,True,749,521,PASS
+Lines above Price Threshold,03 Index and Selectivity,True,749,569,PASS
+Lines Price 100 to 200,03 Index and Selectivity,True,749,525,PASS
+Lines Price in List,03 Index and Selectivity,True,749,538,PASS
+Free Lines with 2+ Units,03 Index and Selectivity,True,749,418,PASS
+Top-2 Price Lines with Ties,03 Index and Selectivity,True,749,576,PASS
+Distinct Line Prices,03 Index and Selectivity,True,749,576,PASS
+Subscriber Starts,03 Index and Selectivity,True,749,411,PASS
+Cohort Stops,03 Index and Selectivity,True,749,407,PASS
+Stop Rate,03 Index and Selectivity,True,749,407,PASS
+Stop Rate Std Error,03 Index and Selectivity,True,749,407,PASS
+Stop Rate CI Lower,03 Index and Selectivity,True,749,407,PASS
+Stop Rate CI Upper,03 Index and Selectivity,True,749,407,PASS
+Avg Calendar Unit Price under 100,03 Index and Selectivity,True,749,486,PASS
+Avg Book Unit Price under 100,03 Index and Selectivity,True,749,526,PASS
+Orders MA or NY,04 Rewrites and Data Quality,True,749,425,PASS
+Paid Lines Boston or Miami,04 Rewrites and Data Quality,True,749,370,PASS
+Holiday Ship-or-Bill Lines,04 Rewrites and Data Quality,True,749,375,PASS
+High-Income ZIP Orders,04 Rewrites and Data Quality,True,749,382,PASS
+Unrecognised State Orders,04 Rewrites and Data Quality,True,749,453,PASS
+Unrecognised States,04 Rewrites and Data Quality,True,749,453,PASS
+Order States,04 Rewrites and Data Quality,True,749,576,PASS
+ZIP Codes in Order States,04 Rewrites and Data Quality,True,749,525,PASS
+Join Inflation Rows,04 Rewrites and Data Quality,True,749,576,PASS
+Join Inflation Factor,04 Rewrites and Data Quality,True,749,576,PASS
+Orders ZIP Not in Census,04 Rewrites and Data Quality,True,749,497,PASS
+Top Product Orders,04 Rewrites and Data Quality,True,749,393,PASS
+States without Top Product,04 Rewrites and Data Quality,True,749,489,PASS
+Selected Price Threshold,09 Helpers,True,749,749,PASS
+Selected Window Days,09 Helpers,True,749,749,PASS
+Order Reference Date,09 Helpers,True,749,749,PASS
+Top Product Id,09 Helpers,True,749,749,PASS
+Colour Naive,09 Helpers,True,749,749,PASS
+Colour Tuned,09 Helpers,True,749,749,PASS
+Colour Alert,09 Helpers,True,749,749,PASS
+ZIP Share of State Population,05 Windows and Events,True,749,748,PASS
+Top ZIP Share of State,05 Windows and Events,True,749,748,PASS
+Subscriber Stops,05 Windows and Events,True,749,391,PASS
+Net Subscriber Change,05 Windows and Events,True,749,411,PASS
+Active Subscribers,05 Windows and Events,True,749,439,PASS
+Active Subscribers (Scan Method),05 Windows and Events,True,749,436,PASS
+Ordering Households,05 Windows and Events,True,749,549,PASS
+Active Households,05 Windows and Events,True,749,527,PASS
+Household Entries,05 Windows and Events,True,749,581,PASS
+Household Exits,05 Windows and Events,True,749,569,PASS
+Active Households 365 (Event Method),05 Windows and Events,True,749,581,PASS
+Record Price Days,05 Windows and Events,True,749,564,PASS
+Price Increase Days,05 Windows and Events,True,749,563,PASS
+Products with Price History,05 Windows and Events,True,749,564,PASS
+Most Recent Holiday,05 Windows and Events,True,749,576,PASS
+Average Days Since Holiday,05 Windows and Events,True,749,576,PASS
+Order Days,05 Windows and Events,True,749,581,PASS
+Orders per Day,05 Windows and Events,True,749,576,PASS
+Data As-Of,01 Narrative,True,749,749,PASS
+Headline Index Lab,01 Narrative,True,749,749,PASS
+Headline Rewrites,01 Narrative,True,749,749,PASS
+Headline Subscriber Base,01 Narrative,True,749,749,PASS
+Headline Households,01 Narrative,True,749,749,PASS
+Headline Prices and Holidays,01 Narrative,True,749,749,PASS
+Headline Data Quality,01 Narrative,True,749,749,PASS
+Variants Timed,06 Benchmarks,True,749,748,PASS
+Median Runtime (ms),06 Benchmarks,True,749,748,PASS
+Naive Runtime (ms),06 Benchmarks,True,749,744,PASS
+Recommended Runtime (ms),06 Benchmarks,True,749,744,PASS
+Variant Speed-up,06 Benchmarks,True,749,742,PASS
+Variants with Different Result,06 Benchmarks,True,749,733,PASS
+Patterns Tested,06 Benchmarks,True,749,748,PASS
+Headline Speed-up,06 Benchmarks,True,749,20,PASS
+Headline Speed-up CI Low,06 Benchmarks,True,749,20,PASS
+Headline Speed-up CI High,06 Benchmarks,True,749,20,PASS
+Median Headline Speed-up,06 Benchmarks,True,749,748,PASS
+Patterns with Large Gain,06 Benchmarks,True,749,734,PASS
+Patterns with No Gain,06 Benchmarks,True,749,731,PASS
+Patterns with Correctness Finding,06 Benchmarks,True,749,733,PASS
+Hypotheses Tested,06 Benchmarks,True,749,749,PASS
+Hypotheses Supported,06 Benchmarks,True,749,749,PASS
+Hypotheses Partly Supported,06 Benchmarks,True,749,749,PASS
+Hypotheses Rejected,06 Benchmarks,True,749,749,PASS
+Hypothesis Verdict,06 Benchmarks,True,749,13,PASS
+Scaling Exponent,06 Benchmarks,True,749,5,PASS
+Scaling Runtime (ms),06 Benchmarks,True,749,749,PASS
+Result Value,06 Benchmarks,True,749,749,PASS
+Headline Executive,01 Narrative,True,749,749,PASS
+Headline Scaling,01 Narrative,True,749,749,PASS
+Headline Pattern,01 Narrative,True,749,20,PASS
+Colour Verdict,09 Helpers,True,749,13,PASS
+Colour Variant Role,09 Helpers,True,749,749,PASS
+Colour Gain Class,09 Helpers,True,749,24,PASS

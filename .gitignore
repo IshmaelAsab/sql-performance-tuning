@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Document build tooling
+_doc/build/node_modules/
+
+# Large offline extracts and backups (kept local)
+_Data/raw/*.tsv
+_backup/
+
+# Document generators live in _doc/build (overrides the generic build/ rule above)
+!_doc/build/
+
+# Power BI Desktop local cache and settings
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Notebook data layers and embedded databases (rebuilt by 01_data_preparation from _Data/raw)
+_PythonNotebook/_Data/*.parquet
+_PythonNotebook/_Data/*.duckdb
+_PythonNotebook/_Data/*.sqlite

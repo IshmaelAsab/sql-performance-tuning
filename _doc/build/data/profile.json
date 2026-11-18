@@ -1,0 +1,237 @@
+{
+ "Orders": {
+  "rows": 192983,
+  "first": "2009-10-04",
+  "last": "2016-09-20",
+  "revenue": 13708896.3,
+  "customers": 189560,
+  "states": 92,
+  "zips": 15596,
+  "payment": [
+   [
+    "VI",
+    77017
+   ],
+   [
+    "AE",
+    47382
+   ],
+   [
+    "MC",
+    47318
+   ],
+   [
+    "DB",
+    12739
+   ],
+   [
+    "OC",
+    8214
+   ],
+   [
+    "??",
+    313
+   ]
+  ],
+  "aov": 71.03680790535954
+ },
+ "OrderLines": {
+  "rows": 286017,
+  "first": "2009-10-22",
+  "last": "2016-09-20",
+  "products": 4040,
+  "free": 44852,
+  "revenue": 13708896.3,
+  "units": 435384
+ },
+ "Customers": {
+  "rows": 189559,
+  "households": 156258,
+  "multi_households": 21965,
+  "gender": [
+   [
+    "M",
+    96481
+   ],
+   [
+    "F",
+    76874
+   ],
+   [
+    "(empty)",
+    16204
+   ]
+  ]
+ },
+ "Products": {
+  "rows": 4040,
+  "groups": 9,
+  "in_stock": 3620,
+  "median_price": 340.0,
+  "by_group": [
+   [
+    "ARTWORK",
+    3300
+   ],
+   [
+    "BOOK",
+    240
+   ],
+   [
+    "GAME",
+    231
+   ],
+   [
+    "APPAREL",
+    86
+   ],
+   [
+    "OCCASION",
+    71
+   ],
+   [
+    "OTHER",
+    55
+   ],
+   [
+    "CALENDAR",
+    31
+   ],
+   [
+    "FREEBIE",
+    25
+   ],
+   [
+    "#N/A",
+    1
+   ]
+  ]
+ },
+ "Campaigns": {
+  "rows": 239,
+  "channels": 13,
+  "by_channel": [
+   [
+    "AD",
+    80
+   ],
+   [
+    "MAIL",
+    46
+   ],
+   [
+    "PARTNER",
+    39
+   ],
+   [
+    "WEB",
+    22
+   ],
+   [
+    "INSERT",
+    18
+   ],
+   [
+    "EMAIL",
+    14
+   ],
+   [
+    "EMPLOYEE",
+    9
+   ],
+   [
+    "CATALOG",
+    4
+   ],
+   [
+    "BULK",
+    3
+   ],
+   [
+    "REFERRAL",
+    1
+   ],
+   [
+    "SURVEY",
+    1
+   ],
+   [
+    "CONFERENCE",
+    1
+   ],
+   [
+    "INTERNAL",
+    1
+   ]
+  ]
+ },
+ "Subscribers": {
+  "rows": 5068035,
+  "first": "1958-01-02",
+  "last": "2006-12-28",
+  "stopped": 2677076,
+  "markets": 3,
+  "rate_plans": 3,
+  "no_start": 181,
+  "by_market": [
+   [
+    "Gotham",
+    2548994,
+    0.605465136442063
+   ],
+   [
+    "Metropolis",
+    1584183,
+    0.5112256601667863
+   ],
+   [
+    "Smallville",
+    934858,
+    0.3464419195214674
+   ]
+  ]
+ },
+ "Calendar": {
+  "rows": 36890,
+  "first": "1950-01-01",
+  "last": "2050-12-31",
+  "holiday_days": 3683,
+  "by_type": [
+   [
+    "minor",
+    909
+   ],
+   [
+    "national",
+    909
+   ],
+   [
+    "jewish",
+    775
+   ],
+   [
+    "other",
+    522
+   ],
+   [
+    "christian",
+    293
+   ],
+   [
+    "muslim",
+    187
+   ],
+   [
+    "chinese",
+    88
+   ]
+  ]
+ },
+ "ZipCensus": {
+  "rows": 32989,
+  "states": 51,
+  "population": 309122569,
+  "households": 115225080,
+  "median_zip_income": 47067.0
+ }
+}

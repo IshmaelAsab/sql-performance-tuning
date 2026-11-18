@@ -1,0 +1,13 @@
+{
+ "measures_in_model": 113,
+ "measures_implemented": 113,
+ "measures_passing": 113,
+ "cases": 32,
+ "cells": 84637,
+ "cells_passed": 84637,
+ "cells_failed": 0,
+ "tolerance": 1e-09,
+ "max_abs_diff": 2.980232238769531e-07,
+ "python_only_measures": [],
+ "run_utc": "2026-11-17T22:16:44"
+}

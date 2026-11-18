@@ -1,0 +1,288 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+8,7,Q1 equality + equality,No index,SQLite,,1,29.73710000514984
+8,7,Q1 equality + equality,No index,SQLite,,2,35.153400036506355
+8,7,Q1 equality + equality,No index,SQLite,,3,35.5517000425607
+8,7,Q1 equality + equality,No index,SQLite,,4,40.7013000221923
+8,7,Q1 equality + equality,No index,SQLite,,5,35.70950002176687
+8,7,Q1 equality + equality,No index,SQLite,,6,29.79939995566383
+8,7,Q1 equality + equality,No index,SQLite,,7,34.48840003693476
+8,7,Q2 equality + range,No index,SQLite,,1,35.25150002678856
+8,7,Q2 equality + range,No index,SQLite,,2,34.41290004411712
+8,7,Q2 equality + range,No index,SQLite,,3,35.56430002208799
+8,7,Q2 equality + range,No index,SQLite,,4,34.79939996032044
+8,7,Q2 equality + range,No index,SQLite,,5,38.49070001160726
+8,7,Q2 equality + range,No index,SQLite,,6,33.239099953789264
+8,7,Q2 equality + range,No index,SQLite,,7,35.84440000122413
+8,7,Q3 group by price,No index,SQLite,,1,488.6747000273317
+8,7,Q3 group by price,No index,SQLite,,2,289.61630002595484
+8,7,Q3 group by price,No index,SQLite,,3,298.0763000086881
+8,7,Q3 group by price,No index,SQLite,,4,281.7981999833137
+8,7,Q3 group by price,No index,SQLite,,5,333.7578999926336
+8,7,Q3 group by price,No index,SQLite,,6,385.6941999983974
+8,7,Q3 group by price,No index,SQLite,,7,406.9489000248723
+8,7,"Q4 equality, group by units",No index,SQLite,,1,52.27719998219982
+8,7,"Q4 equality, group by units",No index,SQLite,,2,68.0158999748528
+8,7,"Q4 equality, group by units",No index,SQLite,,3,95.06319998763502
+8,7,"Q4 equality, group by units",No index,SQLite,,4,55.580200045369565
+8,7,"Q4 equality, group by units",No index,SQLite,,5,72.09800003329292
+8,7,"Q4 equality, group by units",No index,SQLite,,6,77.92259997222573
+8,7,"Q4 equality, group by units",No index,SQLite,,7,57.126900006551296
+8,7,"Q5 range, group by units",No index,SQLite,,1,171.3607999845408
+8,7,"Q5 range, group by units",No index,SQLite,,2,149.82160000363365
+8,7,"Q5 range, group by units",No index,SQLite,,3,134.1351000010036
+8,7,"Q5 range, group by units",No index,SQLite,,4,167.81700000865385
+8,7,"Q5 range, group by units",No index,SQLite,,5,118.92109998734668
+8,7,"Q5 range, group by units",No index,SQLite,,6,202.6657000533305
+8,7,"Q5 range, group by units",No index,SQLite,,7,128.3648000098765
+8,7,"Q6 equality, sort by units",No index,SQLite,,1,39.051400031894445
+8,7,"Q6 equality, sort by units",No index,SQLite,,2,39.279800024814904
+8,7,"Q6 equality, sort by units",No index,SQLite,,3,38.16139994887635
+8,7,"Q6 equality, sort by units",No index,SQLite,,4,37.33820002526045
+8,7,"Q6 equality, sort by units",No index,SQLite,,5,36.561100045219064
+8,7,"Q6 equality, sort by units",No index,SQLite,,6,34.1990000451915
+8,7,"Q6 equality, sort by units",No index,SQLite,,7,38.497300003655255
+8,7,"Q7 range, sort by units",No index,SQLite,,1,53.50969999562949
+8,7,"Q7 range, sort by units",No index,SQLite,,2,47.07100003724918
+8,7,"Q7 range, sort by units",No index,SQLite,,3,49.80690003139898
+8,7,"Q7 range, sort by units",No index,SQLite,,4,55.27819995768368
+8,7,"Q7 range, sort by units",No index,SQLite,,5,102.73370001232252
+8,7,"Q7 range, sort by units",No index,SQLite,,6,69.9888999806717
+8,7,"Q7 range, sort by units",No index,SQLite,,7,61.22590001905337
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,1,14.066600007936358
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,2,13.802899979054928
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,3,13.57750000897795
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,4,13.659699994605035
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,5,14.979700034018606
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,6,22.611599997617304
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,7,23.532699968200177
+8,7,Q2 equality + range,(TotalPrice),SQLite,,1,21.296899998560548
+8,7,Q2 equality + range,(TotalPrice),SQLite,,2,18.891700019594282
+8,7,Q2 equality + range,(TotalPrice),SQLite,,3,22.52309996401891
+8,7,Q2 equality + range,(TotalPrice),SQLite,,4,20.790499984286726
+8,7,Q2 equality + range,(TotalPrice),SQLite,,5,20.164099987596273
+8,7,Q2 equality + range,(TotalPrice),SQLite,,6,23.663699976168573
+8,7,Q2 equality + range,(TotalPrice),SQLite,,7,20.935399981681257
+8,7,Q3 group by price,(TotalPrice),SQLite,,1,59.53179998323321
+8,7,Q3 group by price,(TotalPrice),SQLite,,2,60.783600027207285
+8,7,Q3 group by price,(TotalPrice),SQLite,,3,45.570199959911406
+8,7,Q3 group by price,(TotalPrice),SQLite,,4,30.865299981087446
+8,7,Q3 group by price,(TotalPrice),SQLite,,5,25.833800027612597
+8,7,Q3 group by price,(TotalPrice),SQLite,,6,24.11619998747483
+8,7,Q3 group by price,(TotalPrice),SQLite,,7,25.990699999965727
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,1,27.487699990160763
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,2,27.892100042663515
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,3,27.23760000662878
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,4,28.83500000461936
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,5,26.757100014947355
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,6,27.061800006777048
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,7,26.14910004194826
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,1,228.09109999798238
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,2,202.7232000255026
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,3,205.35669999662787
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,4,197.8015000349842
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,5,246.13029998727143
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,6,210.08390001952648
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,7,249.83300000894815
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,1,24.542199971619993
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,2,27.252100000623614
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,3,22.242099978029728
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,4,30.813599994871765
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,5,28.908299980685115
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,6,30.914300004951656
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,7,26.093399967066944
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,1,162.2425999958068
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,2,168.9077999908477
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,3,150.61260003130883
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,4,133.8495000381954
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,5,136.73890003701672
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,6,134.26230003824458
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,7,135.73709997581318
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,1,2.829600009135902
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,2,2.1436000242829323
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,3,1.9675999647006392
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,4,1.7905000131577253
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,5,1.8498999997973442
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,6,2.3175999522209167
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,7,1.768200017977506
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,1,8.372400014195591
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,2,8.193999994546175
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,3,8.056499995291233
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,4,11.409300030209124
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,5,10.567000019364059
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,6,8.862499962560833
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,7,11.644500016700476
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,1,34.517600026447326
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,2,36.61379998084158
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,3,35.314799984917045
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,4,29.791400011163205
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,5,30.742499977350235
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,6,36.57959995325655
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,7,36.623199994210154
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,1,4.7225000453181565
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,2,5.903900018893182
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,3,3.8175000227056444
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,4,3.8592999917455018
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,5,3.669500001706183
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,6,4.319600004237145
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,7,5.551199952606112
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,1,99.88300001714379
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,2,87.72020001197234
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,3,153.28149998094887
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,4,102.19289996894076
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,5,92.66710001975298
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,6,103.91120001440868
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,7,92.18029998010024
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,1,2.9101999825797975
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,2,2.812499995343387
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,3,2.7019999688491225
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,4,4.487500002142042
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,5,3.3577000140212476
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,6,2.9254999826662242
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,7,3.028100007213652
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,1,47.14189999504015
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,2,36.30410000914708
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,3,34.671700035687536
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,4,37.35120000783354
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,5,36.686700012069196
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,6,36.667299980763346
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,7,40.171400003600866
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,1,2.7774000191129744
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,2,2.7974999975413084
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,3,2.710099972318858
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,4,2.0599000272341073
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,5,2.0102999988012016
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,6,1.9388000364415348
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,7,2.2127999691292644
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,1,17.3687000060454
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,2,14.180800004396588
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,3,11.433299980126321
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,4,11.89419999718666
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,5,12.194300012197345
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,6,15.457200002856553
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,7,11.276200006250292
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,1,148.05270003853366
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,2,148.32310000201687
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,3,168.65329997381195
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,4,178.5782999941148
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,5,165.96820001723245
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,6,141.43620000686496
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,7,139.29819996701553
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,1,5.321300006471574
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,2,4.070299968589097
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,3,5.511700001079589
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,4,6.136499985586852
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,5,3.945700009353459
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,6,4.992999951355159
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,7,4.931000003125519
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,1,20.967299991752952
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,2,22.103599971160293
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,3,24.628399987705052
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,4,22.77799998410046
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,5,29.333499958738685
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,6,20.935699983965605
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,7,26.40239999163896
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,1,2.995199989527464
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,2,4.09359997138381
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,3,3.13660001847893
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,4,2.9169999761506915
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,5,2.9679000144824386
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,6,2.79590004356578
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,7,4.3876999989151955
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,1,6.075899989809841
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,2,6.159799988381565
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,3,5.641499999910593
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,4,10.228700004518032
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,5,6.043099972885102
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,6,6.0050999745726585
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,7,5.7554999948479235
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,1,668.3094999752939
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,2,644.7619999526069
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,3,477.9724000254646
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,4,973.242600040976
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,5,469.2273000255227
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,6,469.3124999757856
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,7,450.69569995393977
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,1,1.145399990491569
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,2,1.119400025345385
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,3,1.135599974077195
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,4,1.2067999923601747
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,5,1.5253000310622156
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,6,1.568300009239465
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,7,1.7160999705083668
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,1,1.1054000351577997
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,2,1.0667000315152109
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,3,1.0840999893844128
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,4,1.0639000101946294
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,5,1.075000036507845
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,6,1.0591999744065106
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,7,1.0543999960646033
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,1,0.9080999880097806
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,2,0.9098000009544194
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,3,1.6992999590002
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,4,1.3716000248678029
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,5,1.2040999718010426
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,6,1.4512999914586544
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,7,1.8788999877870083
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,1,3.6844999995082617
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,2,3.407199983485043
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,3,3.491999988909811
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,4,3.746400005184114
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,5,3.8880000356584787
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,6,3.921199997421354
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,7,3.202199994120747
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,1,125.06950000533834
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,2,123.17689997144043
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,3,126.85260002035648
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,4,131.17649999912828
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,5,127.83120002131909
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,6,124.40129998140037
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,7,131.29920000210404
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,1,473.5008000279777
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,2,490.9973000176251
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,3,476.0775999748148
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,4,476.189200009685
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,5,478.8533000391908
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,6,478.3399000298232
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,7,462.8461000393145
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,1,39.32159999385476
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,2,37.14809997472912
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,3,36.344299966003746
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,4,35.98990000318736
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,5,37.070299964398146
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,6,39.458699990063906
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,7,38.42499997699633
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,1,395.158100000117
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,2,413.4553000330925
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,3,399.0430000121705
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,4,406.34739998495206
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,5,390.9294999903068
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,6,394.6565999649465
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,7,409.87209999002516
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,1,14.836999995168298
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,2,14.459500031080097
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,3,13.377199997194111
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,4,13.635000039357692
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,5,14.346000039950013
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,6,12.179000012110919
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,7,24.315299990121275
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,1,378.9659999893047
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,2,345.4139999812469
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,3,291.2550999899395
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,4,352.0863999729045
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,5,341.1570999887772
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,6,343.9416000037454
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,7,304.8605000367388
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,1,52.59380000643432
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,2,52.31659999117255
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,3,76.18770003318787
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,4,73.1417000060901
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,5,52.64710000483319
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,6,51.42749997321516
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,7,51.40400002710521
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,1,41.26730002462864
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,2,42.96749999048188
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,3,48.50619996432215
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,4,47.1051000058651
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,5,44.85979996388778
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,6,45.22590001579374
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,7,38.698699965607375

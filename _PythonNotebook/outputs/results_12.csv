@@ -1,0 +1,529 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+active_method_scaling,3,SQLite: calendar method,2344.252199982293,3,1.0,ms,12
+active_method_scaling,3,SQLite: event method,11127.090800029691,3,2.0,ms,12
+active_method_scaling,3,DuckDB: calendar method,677.6161000016145,3,3.0,ms,12
+active_method_scaling,3,DuckDB: event method,315.46030001481995,3,4.0,ms,12
+active_method_scaling,7,SQLite: calendar method,5724.9068999662995,7,1.0,ms,12
+active_method_scaling,7,SQLite: event method,11414.82880001422,7,2.0,ms,12
+active_method_scaling,7,DuckDB: calendar method,1044.640700041782,7,3.0,ms,12
+active_method_scaling,7,DuckDB: event method,320.840300002601,7,4.0,ms,12
+active_method_scaling,14,SQLite: calendar method,10561.837500019465,14,1.0,ms,12
+active_method_scaling,14,SQLite: event method,12993.616499996278,14,2.0,ms,12
+active_method_scaling,14,DuckDB: calendar method,2549.6377000235952,14,3.0,ms,12
+active_method_scaling,14,DuckDB: event method,466.89590002642944,14,4.0,ms,12
+subscriber_base_monthly,2000-01,Active,271471.0,1,1.0,subscribers,12
+subscriber_base_monthly,2000-01,Starts,10293.0,1,2.0,subscribers,12
+subscriber_base_monthly,2000-01,Stops,0.0,1,3.0,subscribers,12
+subscriber_base_monthly,2000-01,Net,10293.0,1,4.0,subscribers,12
+subscriber_base_monthly,2000-02,Active,280813.0,2,1.0,subscribers,12
+subscriber_base_monthly,2000-02,Starts,9342.0,2,2.0,subscribers,12
+subscriber_base_monthly,2000-02,Stops,0.0,2,3.0,subscribers,12
+subscriber_base_monthly,2000-02,Net,9342.0,2,4.0,subscribers,12
+subscriber_base_monthly,2000-03,Active,290124.0,3,1.0,subscribers,12
+subscriber_base_monthly,2000-03,Starts,9311.0,3,2.0,subscribers,12
+subscriber_base_monthly,2000-03,Stops,0.0,3,3.0,subscribers,12
+subscriber_base_monthly,2000-03,Net,9311.0,3,4.0,subscribers,12
+subscriber_base_monthly,2000-04,Active,299476.0,4,1.0,subscribers,12
+subscriber_base_monthly,2000-04,Starts,9352.0,4,2.0,subscribers,12
+subscriber_base_monthly,2000-04,Stops,0.0,4,3.0,subscribers,12
+subscriber_base_monthly,2000-04,Net,9352.0,4,4.0,subscribers,12
+subscriber_base_monthly,2000-05,Active,310009.0,5,1.0,subscribers,12
+subscriber_base_monthly,2000-05,Starts,10533.0,5,2.0,subscribers,12
+subscriber_base_monthly,2000-05,Stops,0.0,5,3.0,subscribers,12
+subscriber_base_monthly,2000-05,Net,10533.0,5,4.0,subscribers,12
+subscriber_base_monthly,2000-06,Active,320763.0,6,1.0,subscribers,12
+subscriber_base_monthly,2000-06,Starts,10754.0,6,2.0,subscribers,12
+subscriber_base_monthly,2000-06,Stops,0.0,6,3.0,subscribers,12
+subscriber_base_monthly,2000-06,Net,10754.0,6,4.0,subscribers,12
+subscriber_base_monthly,2000-07,Active,331181.0,7,1.0,subscribers,12
+subscriber_base_monthly,2000-07,Starts,10418.0,7,2.0,subscribers,12
+subscriber_base_monthly,2000-07,Stops,0.0,7,3.0,subscribers,12
+subscriber_base_monthly,2000-07,Net,10418.0,7,4.0,subscribers,12
+subscriber_base_monthly,2000-08,Active,341202.0,8,1.0,subscribers,12
+subscriber_base_monthly,2000-08,Starts,10021.0,8,2.0,subscribers,12
+subscriber_base_monthly,2000-08,Stops,0.0,8,3.0,subscribers,12
+subscriber_base_monthly,2000-08,Net,10021.0,8,4.0,subscribers,12
+subscriber_base_monthly,2000-09,Active,354262.0,9,1.0,subscribers,12
+subscriber_base_monthly,2000-09,Starts,13060.0,9,2.0,subscribers,12
+subscriber_base_monthly,2000-09,Stops,0.0,9,3.0,subscribers,12
+subscriber_base_monthly,2000-09,Net,13060.0,9,4.0,subscribers,12
+subscriber_base_monthly,2000-10,Active,369102.0,10,1.0,subscribers,12
+subscriber_base_monthly,2000-10,Starts,14840.0,10,2.0,subscribers,12
+subscriber_base_monthly,2000-10,Stops,0.0,10,3.0,subscribers,12
+subscriber_base_monthly,2000-10,Net,14840.0,10,4.0,subscribers,12
+subscriber_base_monthly,2000-11,Active,383831.0,11,1.0,subscribers,12
+subscriber_base_monthly,2000-11,Starts,14729.0,11,2.0,subscribers,12
+subscriber_base_monthly,2000-11,Stops,0.0,11,3.0,subscribers,12
+subscriber_base_monthly,2000-11,Net,14729.0,11,4.0,subscribers,12
+subscriber_base_monthly,2000-12,Active,408153.0,12,1.0,subscribers,12
+subscriber_base_monthly,2000-12,Starts,24322.0,12,2.0,subscribers,12
+subscriber_base_monthly,2000-12,Stops,0.0,12,3.0,subscribers,12
+subscriber_base_monthly,2000-12,Net,24322.0,12,4.0,subscribers,12
+subscriber_base_monthly,2001-01,Active,424373.0,13,1.0,subscribers,12
+subscriber_base_monthly,2001-01,Starts,16220.0,13,2.0,subscribers,12
+subscriber_base_monthly,2001-01,Stops,0.0,13,3.0,subscribers,12
+subscriber_base_monthly,2001-01,Net,16220.0,13,4.0,subscribers,12
+subscriber_base_monthly,2001-02,Active,437696.0,14,1.0,subscribers,12
+subscriber_base_monthly,2001-02,Starts,13323.0,14,2.0,subscribers,12
+subscriber_base_monthly,2001-02,Stops,0.0,14,3.0,subscribers,12
+subscriber_base_monthly,2001-02,Net,13323.0,14,4.0,subscribers,12
+subscriber_base_monthly,2001-03,Active,453243.0,15,1.0,subscribers,12
+subscriber_base_monthly,2001-03,Starts,15547.0,15,2.0,subscribers,12
+subscriber_base_monthly,2001-03,Stops,0.0,15,3.0,subscribers,12
+subscriber_base_monthly,2001-03,Net,15547.0,15,4.0,subscribers,12
+subscriber_base_monthly,2001-04,Active,468595.0,16,1.0,subscribers,12
+subscriber_base_monthly,2001-04,Starts,15352.0,16,2.0,subscribers,12
+subscriber_base_monthly,2001-04,Stops,0.0,16,3.0,subscribers,12
+subscriber_base_monthly,2001-04,Net,15352.0,16,4.0,subscribers,12
+subscriber_base_monthly,2001-05,Active,485464.0,17,1.0,subscribers,12
+subscriber_base_monthly,2001-05,Starts,16869.0,17,2.0,subscribers,12
+subscriber_base_monthly,2001-05,Stops,0.0,17,3.0,subscribers,12
+subscriber_base_monthly,2001-05,Net,16869.0,17,4.0,subscribers,12
+subscriber_base_monthly,2001-06,Active,504112.0,18,1.0,subscribers,12
+subscriber_base_monthly,2001-06,Starts,18648.0,18,2.0,subscribers,12
+subscriber_base_monthly,2001-06,Stops,0.0,18,3.0,subscribers,12
+subscriber_base_monthly,2001-06,Net,18648.0,18,4.0,subscribers,12
+subscriber_base_monthly,2001-07,Active,522789.0,19,1.0,subscribers,12
+subscriber_base_monthly,2001-07,Starts,18677.0,19,2.0,subscribers,12
+subscriber_base_monthly,2001-07,Stops,0.0,19,3.0,subscribers,12
+subscriber_base_monthly,2001-07,Net,18677.0,19,4.0,subscribers,12
+subscriber_base_monthly,2001-08,Active,543097.0,20,1.0,subscribers,12
+subscriber_base_monthly,2001-08,Starts,20308.0,20,2.0,subscribers,12
+subscriber_base_monthly,2001-08,Stops,0.0,20,3.0,subscribers,12
+subscriber_base_monthly,2001-08,Net,20308.0,20,4.0,subscribers,12
+subscriber_base_monthly,2001-09,Active,562975.0,21,1.0,subscribers,12
+subscriber_base_monthly,2001-09,Starts,19878.0,21,2.0,subscribers,12
+subscriber_base_monthly,2001-09,Stops,0.0,21,3.0,subscribers,12
+subscriber_base_monthly,2001-09,Net,19878.0,21,4.0,subscribers,12
+subscriber_base_monthly,2001-10,Active,584313.0,22,1.0,subscribers,12
+subscriber_base_monthly,2001-10,Starts,21338.0,22,2.0,subscribers,12
+subscriber_base_monthly,2001-10,Stops,0.0,22,3.0,subscribers,12
+subscriber_base_monthly,2001-10,Net,21338.0,22,4.0,subscribers,12
+subscriber_base_monthly,2001-11,Active,610411.0,23,1.0,subscribers,12
+subscriber_base_monthly,2001-11,Starts,26098.0,23,2.0,subscribers,12
+subscriber_base_monthly,2001-11,Stops,0.0,23,3.0,subscribers,12
+subscriber_base_monthly,2001-11,Net,26098.0,23,4.0,subscribers,12
+subscriber_base_monthly,2001-12,Active,658624.0,24,1.0,subscribers,12
+subscriber_base_monthly,2001-12,Starts,48213.0,24,2.0,subscribers,12
+subscriber_base_monthly,2001-12,Stops,0.0,24,3.0,subscribers,12
+subscriber_base_monthly,2001-12,Net,48213.0,24,4.0,subscribers,12
+subscriber_base_monthly,2002-01,Active,691418.0,25,1.0,subscribers,12
+subscriber_base_monthly,2002-01,Starts,32794.0,25,2.0,subscribers,12
+subscriber_base_monthly,2002-01,Stops,0.0,25,3.0,subscribers,12
+subscriber_base_monthly,2002-01,Net,32794.0,25,4.0,subscribers,12
+subscriber_base_monthly,2002-02,Active,723406.0,26,1.0,subscribers,12
+subscriber_base_monthly,2002-02,Starts,31988.0,26,2.0,subscribers,12
+subscriber_base_monthly,2002-02,Stops,0.0,26,3.0,subscribers,12
+subscriber_base_monthly,2002-02,Net,31988.0,26,4.0,subscribers,12
+subscriber_base_monthly,2002-03,Active,767268.0,27,1.0,subscribers,12
+subscriber_base_monthly,2002-03,Starts,43862.0,27,2.0,subscribers,12
+subscriber_base_monthly,2002-03,Stops,0.0,27,3.0,subscribers,12
+subscriber_base_monthly,2002-03,Net,43862.0,27,4.0,subscribers,12
+subscriber_base_monthly,2002-04,Active,809546.0,28,1.0,subscribers,12
+subscriber_base_monthly,2002-04,Starts,42278.0,28,2.0,subscribers,12
+subscriber_base_monthly,2002-04,Stops,0.0,28,3.0,subscribers,12
+subscriber_base_monthly,2002-04,Net,42278.0,28,4.0,subscribers,12
+subscriber_base_monthly,2002-05,Active,852178.0,29,1.0,subscribers,12
+subscriber_base_monthly,2002-05,Starts,42632.0,29,2.0,subscribers,12
+subscriber_base_monthly,2002-05,Stops,0.0,29,3.0,subscribers,12
+subscriber_base_monthly,2002-05,Net,42632.0,29,4.0,subscribers,12
+subscriber_base_monthly,2002-06,Active,891683.0,30,1.0,subscribers,12
+subscriber_base_monthly,2002-06,Starts,39505.0,30,2.0,subscribers,12
+subscriber_base_monthly,2002-06,Stops,0.0,30,3.0,subscribers,12
+subscriber_base_monthly,2002-06,Net,39505.0,30,4.0,subscribers,12
+subscriber_base_monthly,2002-07,Active,931626.0,31,1.0,subscribers,12
+subscriber_base_monthly,2002-07,Starts,39943.0,31,2.0,subscribers,12
+subscriber_base_monthly,2002-07,Stops,0.0,31,3.0,subscribers,12
+subscriber_base_monthly,2002-07,Net,39943.0,31,4.0,subscribers,12
+subscriber_base_monthly,2002-08,Active,970909.0,32,1.0,subscribers,12
+subscriber_base_monthly,2002-08,Starts,39283.0,32,2.0,subscribers,12
+subscriber_base_monthly,2002-08,Stops,0.0,32,3.0,subscribers,12
+subscriber_base_monthly,2002-08,Net,39283.0,32,4.0,subscribers,12
+subscriber_base_monthly,2002-09,Active,1006346.0,33,1.0,subscribers,12
+subscriber_base_monthly,2002-09,Starts,35437.0,33,2.0,subscribers,12
+subscriber_base_monthly,2002-09,Stops,0.0,33,3.0,subscribers,12
+subscriber_base_monthly,2002-09,Net,35437.0,33,4.0,subscribers,12
+subscriber_base_monthly,2002-10,Active,1038510.0,34,1.0,subscribers,12
+subscriber_base_monthly,2002-10,Starts,32164.0,34,2.0,subscribers,12
+subscriber_base_monthly,2002-10,Stops,0.0,34,3.0,subscribers,12
+subscriber_base_monthly,2002-10,Net,32164.0,34,4.0,subscribers,12
+subscriber_base_monthly,2002-11,Active,1077202.0,35,1.0,subscribers,12
+subscriber_base_monthly,2002-11,Starts,38692.0,35,2.0,subscribers,12
+subscriber_base_monthly,2002-11,Stops,0.0,35,3.0,subscribers,12
+subscriber_base_monthly,2002-11,Net,38692.0,35,4.0,subscribers,12
+subscriber_base_monthly,2002-12,Active,1140915.0,36,1.0,subscribers,12
+subscriber_base_monthly,2002-12,Starts,63713.0,36,2.0,subscribers,12
+subscriber_base_monthly,2002-12,Stops,0.0,36,3.0,subscribers,12
+subscriber_base_monthly,2002-12,Net,63713.0,36,4.0,subscribers,12
+subscriber_base_monthly,2003-01,Active,1190974.0,37,1.0,subscribers,12
+subscriber_base_monthly,2003-01,Starts,50059.0,37,2.0,subscribers,12
+subscriber_base_monthly,2003-01,Stops,0.0,37,3.0,subscribers,12
+subscriber_base_monthly,2003-01,Net,50059.0,37,4.0,subscribers,12
+subscriber_base_monthly,2003-02,Active,1242637.0,38,1.0,subscribers,12
+subscriber_base_monthly,2003-02,Starts,51663.0,38,2.0,subscribers,12
+subscriber_base_monthly,2003-02,Stops,0.0,38,3.0,subscribers,12
+subscriber_base_monthly,2003-02,Net,51663.0,38,4.0,subscribers,12
+subscriber_base_monthly,2003-03,Active,1301571.0,39,1.0,subscribers,12
+subscriber_base_monthly,2003-03,Starts,58934.0,39,2.0,subscribers,12
+subscriber_base_monthly,2003-03,Stops,0.0,39,3.0,subscribers,12
+subscriber_base_monthly,2003-03,Net,58934.0,39,4.0,subscribers,12
+subscriber_base_monthly,2003-04,Active,1357011.0,40,1.0,subscribers,12
+subscriber_base_monthly,2003-04,Starts,55440.0,40,2.0,subscribers,12
+subscriber_base_monthly,2003-04,Stops,0.0,40,3.0,subscribers,12
+subscriber_base_monthly,2003-04,Net,55440.0,40,4.0,subscribers,12
+subscriber_base_monthly,2003-05,Active,1412551.0,41,1.0,subscribers,12
+subscriber_base_monthly,2003-05,Starts,55540.0,41,2.0,subscribers,12
+subscriber_base_monthly,2003-05,Stops,0.0,41,3.0,subscribers,12
+subscriber_base_monthly,2003-05,Net,55540.0,41,4.0,subscribers,12
+subscriber_base_monthly,2003-06,Active,1479655.0,42,1.0,subscribers,12
+subscriber_base_monthly,2003-06,Starts,67104.0,42,2.0,subscribers,12
+subscriber_base_monthly,2003-06,Stops,0.0,42,3.0,subscribers,12
+subscriber_base_monthly,2003-06,Net,67104.0,42,4.0,subscribers,12
+subscriber_base_monthly,2003-07,Active,1550920.0,43,1.0,subscribers,12
+subscriber_base_monthly,2003-07,Starts,71265.0,43,2.0,subscribers,12
+subscriber_base_monthly,2003-07,Stops,0.0,43,3.0,subscribers,12
+subscriber_base_monthly,2003-07,Net,71265.0,43,4.0,subscribers,12
+subscriber_base_monthly,2003-08,Active,1635563.0,44,1.0,subscribers,12
+subscriber_base_monthly,2003-08,Starts,84643.0,44,2.0,subscribers,12
+subscriber_base_monthly,2003-08,Stops,0.0,44,3.0,subscribers,12
+subscriber_base_monthly,2003-08,Net,84643.0,44,4.0,subscribers,12
+subscriber_base_monthly,2003-09,Active,1728109.0,45,1.0,subscribers,12
+subscriber_base_monthly,2003-09,Starts,92546.0,45,2.0,subscribers,12
+subscriber_base_monthly,2003-09,Stops,0.0,45,3.0,subscribers,12
+subscriber_base_monthly,2003-09,Net,92546.0,45,4.0,subscribers,12
+subscriber_base_monthly,2003-10,Active,1814802.0,46,1.0,subscribers,12
+subscriber_base_monthly,2003-10,Starts,86693.0,46,2.0,subscribers,12
+subscriber_base_monthly,2003-10,Stops,0.0,46,3.0,subscribers,12
+subscriber_base_monthly,2003-10,Net,86693.0,46,4.0,subscribers,12
+subscriber_base_monthly,2003-11,Active,1895127.0,47,1.0,subscribers,12
+subscriber_base_monthly,2003-11,Starts,80325.0,47,2.0,subscribers,12
+subscriber_base_monthly,2003-11,Stops,0.0,47,3.0,subscribers,12
+subscriber_base_monthly,2003-11,Net,80325.0,47,4.0,subscribers,12
+subscriber_base_monthly,2003-12,Active,2006134.0,48,1.0,subscribers,12
+subscriber_base_monthly,2003-12,Starts,111007.0,48,2.0,subscribers,12
+subscriber_base_monthly,2003-12,Stops,0.0,48,3.0,subscribers,12
+subscriber_base_monthly,2003-12,Net,111007.0,48,4.0,subscribers,12
+subscriber_base_monthly,2004-01,Active,2013812.0,49,1.0,subscribers,12
+subscriber_base_monthly,2004-01,Starts,77945.0,49,2.0,subscribers,12
+subscriber_base_monthly,2004-01,Stops,70267.0,49,3.0,subscribers,12
+subscriber_base_monthly,2004-01,Net,7678.0,49,4.0,subscribers,12
+subscriber_base_monthly,2004-02,Active,2019157.0,50,1.0,subscribers,12
+subscriber_base_monthly,2004-02,Starts,69643.0,50,2.0,subscribers,12
+subscriber_base_monthly,2004-02,Stops,64298.0,50,3.0,subscribers,12
+subscriber_base_monthly,2004-02,Net,5345.0,50,4.0,subscribers,12
+subscriber_base_monthly,2004-03,Active,2025322.0,51,1.0,subscribers,12
+subscriber_base_monthly,2004-03,Starts,62625.0,51,2.0,subscribers,12
+subscriber_base_monthly,2004-03,Stops,56460.0,51,3.0,subscribers,12
+subscriber_base_monthly,2004-03,Net,6165.0,51,4.0,subscribers,12
+subscriber_base_monthly,2004-04,Active,2043093.0,52,1.0,subscribers,12
+subscriber_base_monthly,2004-04,Starts,75282.0,52,2.0,subscribers,12
+subscriber_base_monthly,2004-04,Stops,57511.0,52,3.0,subscribers,12
+subscriber_base_monthly,2004-04,Net,17771.0,52,4.0,subscribers,12
+subscriber_base_monthly,2004-05,Active,2063646.0,53,1.0,subscribers,12
+subscriber_base_monthly,2004-05,Starts,81130.0,53,2.0,subscribers,12
+subscriber_base_monthly,2004-05,Stops,60577.0,53,3.0,subscribers,12
+subscriber_base_monthly,2004-05,Net,20553.0,53,4.0,subscribers,12
+subscriber_base_monthly,2004-06,Active,2098103.0,54,1.0,subscribers,12
+subscriber_base_monthly,2004-06,Starts,92143.0,54,2.0,subscribers,12
+subscriber_base_monthly,2004-06,Stops,57686.0,54,3.0,subscribers,12
+subscriber_base_monthly,2004-06,Net,34457.0,54,4.0,subscribers,12
+subscriber_base_monthly,2004-07,Active,2131098.0,55,1.0,subscribers,12
+subscriber_base_monthly,2004-07,Starts,102182.0,55,2.0,subscribers,12
+subscriber_base_monthly,2004-07,Stops,69187.0,55,3.0,subscribers,12
+subscriber_base_monthly,2004-07,Net,32995.0,55,4.0,subscribers,12
+subscriber_base_monthly,2004-08,Active,2178014.0,56,1.0,subscribers,12
+subscriber_base_monthly,2004-08,Starts,112788.0,56,2.0,subscribers,12
+subscriber_base_monthly,2004-08,Stops,65872.0,56,3.0,subscribers,12
+subscriber_base_monthly,2004-08,Net,46916.0,56,4.0,subscribers,12
+subscriber_base_monthly,2004-09,Active,2209647.0,57,1.0,subscribers,12
+subscriber_base_monthly,2004-09,Starts,95158.0,57,2.0,subscribers,12
+subscriber_base_monthly,2004-09,Stops,63525.0,57,3.0,subscribers,12
+subscriber_base_monthly,2004-09,Net,31633.0,57,4.0,subscribers,12
+subscriber_base_monthly,2004-10,Active,2235801.0,58,1.0,subscribers,12
+subscriber_base_monthly,2004-10,Starts,88515.0,58,2.0,subscribers,12
+subscriber_base_monthly,2004-10,Stops,62361.0,58,3.0,subscribers,12
+subscriber_base_monthly,2004-10,Net,26154.0,58,4.0,subscribers,12
+subscriber_base_monthly,2004-11,Active,2265156.0,59,1.0,subscribers,12
+subscriber_base_monthly,2004-11,Starts,112254.0,59,2.0,subscribers,12
+subscriber_base_monthly,2004-11,Stops,82899.0,59,3.0,subscribers,12
+subscriber_base_monthly,2004-11,Net,29355.0,59,4.0,subscribers,12
+subscriber_base_monthly,2004-12,Active,2325710.0,60,1.0,subscribers,12
+subscriber_base_monthly,2004-12,Starts,143042.0,60,2.0,subscribers,12
+subscriber_base_monthly,2004-12,Stops,82488.0,60,3.0,subscribers,12
+subscriber_base_monthly,2004-12,Net,60554.0,60,4.0,subscribers,12
+subscriber_base_monthly,2005-01,Active,2373739.0,61,1.0,subscribers,12
+subscriber_base_monthly,2005-01,Starts,124993.0,61,2.0,subscribers,12
+subscriber_base_monthly,2005-01,Stops,76964.0,61,3.0,subscribers,12
+subscriber_base_monthly,2005-01,Net,48029.0,61,4.0,subscribers,12
+subscriber_base_monthly,2005-02,Active,2406873.0,62,1.0,subscribers,12
+subscriber_base_monthly,2005-02,Starts,96294.0,62,2.0,subscribers,12
+subscriber_base_monthly,2005-02,Stops,63160.0,62,3.0,subscribers,12
+subscriber_base_monthly,2005-02,Net,33134.0,62,4.0,subscribers,12
+subscriber_base_monthly,2005-03,Active,2453133.0,63,1.0,subscribers,12
+subscriber_base_monthly,2005-03,Starts,107252.0,63,2.0,subscribers,12
+subscriber_base_monthly,2005-03,Stops,60992.0,63,3.0,subscribers,12
+subscriber_base_monthly,2005-03,Net,46260.0,63,4.0,subscribers,12
+subscriber_base_monthly,2005-04,Active,2491811.0,64,1.0,subscribers,12
+subscriber_base_monthly,2005-04,Starts,96778.0,64,2.0,subscribers,12
+subscriber_base_monthly,2005-04,Stops,58100.0,64,3.0,subscribers,12
+subscriber_base_monthly,2005-04,Net,38678.0,64,4.0,subscribers,12
+subscriber_base_monthly,2005-05,Active,2528283.0,65,1.0,subscribers,12
+subscriber_base_monthly,2005-05,Starts,95399.0,65,2.0,subscribers,12
+subscriber_base_monthly,2005-05,Stops,58927.0,65,3.0,subscribers,12
+subscriber_base_monthly,2005-05,Net,36472.0,65,4.0,subscribers,12
+subscriber_base_monthly,2005-06,Active,2568781.0,66,1.0,subscribers,12
+subscriber_base_monthly,2005-06,Starts,106915.0,66,2.0,subscribers,12
+subscriber_base_monthly,2005-06,Stops,66417.0,66,3.0,subscribers,12
+subscriber_base_monthly,2005-06,Net,40498.0,66,4.0,subscribers,12
+subscriber_base_monthly,2005-07,Active,2589213.0,67,1.0,subscribers,12
+subscriber_base_monthly,2005-07,Starts,97689.0,67,2.0,subscribers,12
+subscriber_base_monthly,2005-07,Stops,77257.0,67,3.0,subscribers,12
+subscriber_base_monthly,2005-07,Net,20432.0,67,4.0,subscribers,12
+subscriber_base_monthly,2005-08,Active,2635073.0,68,1.0,subscribers,12
+subscriber_base_monthly,2005-08,Starts,122953.0,68,2.0,subscribers,12
+subscriber_base_monthly,2005-08,Stops,77093.0,68,3.0,subscribers,12
+subscriber_base_monthly,2005-08,Net,45860.0,68,4.0,subscribers,12
+subscriber_base_monthly,2005-09,Active,2677048.0,69,1.0,subscribers,12
+subscriber_base_monthly,2005-09,Starts,124348.0,69,2.0,subscribers,12
+subscriber_base_monthly,2005-09,Stops,82373.0,69,3.0,subscribers,12
+subscriber_base_monthly,2005-09,Net,41975.0,69,4.0,subscribers,12
+subscriber_base_monthly,2005-10,Active,2706109.0,70,1.0,subscribers,12
+subscriber_base_monthly,2005-10,Starts,109030.0,70,2.0,subscribers,12
+subscriber_base_monthly,2005-10,Stops,79969.0,70,3.0,subscribers,12
+subscriber_base_monthly,2005-10,Net,29061.0,70,4.0,subscribers,12
+subscriber_base_monthly,2005-11,Active,2719258.0,71,1.0,subscribers,12
+subscriber_base_monthly,2005-11,Starts,94389.0,71,2.0,subscribers,12
+subscriber_base_monthly,2005-11,Stops,81240.0,71,3.0,subscribers,12
+subscriber_base_monthly,2005-11,Net,13149.0,71,4.0,subscribers,12
+subscriber_base_monthly,2005-12,Active,2743686.0,72,1.0,subscribers,12
+subscriber_base_monthly,2005-12,Starts,116779.0,72,2.0,subscribers,12
+subscriber_base_monthly,2005-12,Stops,92351.0,72,3.0,subscribers,12
+subscriber_base_monthly,2005-12,Net,24428.0,72,4.0,subscribers,12
+subscriber_base_monthly,2006-01,Active,2729095.0,73,1.0,subscribers,12
+subscriber_base_monthly,2006-01,Starts,78093.0,73,2.0,subscribers,12
+subscriber_base_monthly,2006-01,Stops,92684.0,73,3.0,subscribers,12
+subscriber_base_monthly,2006-01,Net,-14591.0,73,4.0,subscribers,12
+subscriber_base_monthly,2006-02,Active,2715261.0,74,1.0,subscribers,12
+subscriber_base_monthly,2006-02,Starts,61749.0,74,2.0,subscribers,12
+subscriber_base_monthly,2006-02,Stops,75583.0,74,3.0,subscribers,12
+subscriber_base_monthly,2006-02,Net,-13834.0,74,4.0,subscribers,12
+subscriber_base_monthly,2006-03,Active,2703845.0,75,1.0,subscribers,12
+subscriber_base_monthly,2006-03,Starts,68681.0,75,2.0,subscribers,12
+subscriber_base_monthly,2006-03,Stops,80097.0,75,3.0,subscribers,12
+subscriber_base_monthly,2006-03,Net,-11416.0,75,4.0,subscribers,12
+subscriber_base_monthly,2006-04,Active,2691342.0,76,1.0,subscribers,12
+subscriber_base_monthly,2006-04,Starts,58355.0,76,2.0,subscribers,12
+subscriber_base_monthly,2006-04,Stops,70858.0,76,3.0,subscribers,12
+subscriber_base_monthly,2006-04,Net,-12503.0,76,4.0,subscribers,12
+subscriber_base_monthly,2006-05,Active,2667717.0,77,1.0,subscribers,12
+subscriber_base_monthly,2006-05,Starts,48393.0,77,2.0,subscribers,12
+subscriber_base_monthly,2006-05,Stops,72018.0,77,3.0,subscribers,12
+subscriber_base_monthly,2006-05,Net,-23625.0,77,4.0,subscribers,12
+subscriber_base_monthly,2006-06,Active,2634387.0,78,1.0,subscribers,12
+subscriber_base_monthly,2006-06,Starts,47370.0,78,2.0,subscribers,12
+subscriber_base_monthly,2006-06,Stops,80700.0,78,3.0,subscribers,12
+subscriber_base_monthly,2006-06,Net,-33330.0,78,4.0,subscribers,12
+subscriber_base_monthly,2006-07,Active,2602569.0,79,1.0,subscribers,12
+subscriber_base_monthly,2006-07,Starts,48971.0,79,2.0,subscribers,12
+subscriber_base_monthly,2006-07,Stops,80789.0,79,3.0,subscribers,12
+subscriber_base_monthly,2006-07,Net,-31818.0,79,4.0,subscribers,12
+subscriber_base_monthly,2006-08,Active,2567367.0,80,1.0,subscribers,12
+subscriber_base_monthly,2006-08,Starts,50522.0,80,2.0,subscribers,12
+subscriber_base_monthly,2006-08,Stops,85724.0,80,3.0,subscribers,12
+subscriber_base_monthly,2006-08,Net,-35202.0,80,4.0,subscribers,12
+subscriber_base_monthly,2006-09,Active,2522465.0,81,1.0,subscribers,12
+subscriber_base_monthly,2006-09,Starts,45169.0,81,2.0,subscribers,12
+subscriber_base_monthly,2006-09,Stops,90071.0,81,3.0,subscribers,12
+subscriber_base_monthly,2006-09,Net,-44902.0,81,4.0,subscribers,12
+subscriber_base_monthly,2006-10,Active,2477008.0,82,1.0,subscribers,12
+subscriber_base_monthly,2006-10,Starts,44710.0,82,2.0,subscribers,12
+subscriber_base_monthly,2006-10,Stops,90167.0,82,3.0,subscribers,12
+subscriber_base_monthly,2006-10,Net,-45457.0,82,4.0,subscribers,12
+subscriber_base_monthly,2006-11,Active,2433581.0,83,1.0,subscribers,12
+subscriber_base_monthly,2006-11,Starts,46237.0,83,2.0,subscribers,12
+subscriber_base_monthly,2006-11,Stops,89664.0,83,3.0,subscribers,12
+subscriber_base_monthly,2006-11,Net,-43427.0,83,4.0,subscribers,12
+subscriber_base_monthly,2006-12,Active,2390793.0,84,1.0,subscribers,12
+subscriber_base_monthly,2006-12,Starts,57943.0,84,2.0,subscribers,12
+subscriber_base_monthly,2006-12,Stops,100731.0,84,3.0,subscribers,12
+subscriber_base_monthly,2006-12,Net,-42788.0,84,4.0,subscribers,12
+subscriber_anomalies,2006-10-19,net change,-8654.0,1,,subscribers,12
+subscriber_anomalies,2004-06-18,net change,4469.0,2,,subscribers,12
+active_households_monthly,2009-10,Active households (365 days),2056.0,1,1.0,households,12
+active_households_monthly,2009-10,Orders in month,2107.0,1,2.0,orders,12
+active_households_monthly,2009-11,Active households (365 days),5581.0,2,1.0,households,12
+active_households_monthly,2009-11,Orders in month,3681.0,2,2.0,orders,12
+active_households_monthly,2009-12,Active households (365 days),7077.0,3,1.0,households,12
+active_households_monthly,2009-12,Orders in month,1905.0,3,2.0,orders,12
+active_households_monthly,2010-01,Active households (365 days),7958.0,4,1.0,households,12
+active_households_monthly,2010-01,Orders in month,1019.0,4,2.0,orders,12
+active_households_monthly,2010-02,Active households (365 days),8157.0,5,1.0,households,12
+active_households_monthly,2010-02,Orders in month,253.0,5,2.0,orders,12
+active_households_monthly,2010-03,Active households (365 days),8561.0,6,1.0,households,12
+active_households_monthly,2010-03,Orders in month,443.0,6,2.0,orders,12
+active_households_monthly,2010-04,Active households (365 days),9169.0,7,1.0,households,12
+active_households_monthly,2010-04,Orders in month,683.0,7,2.0,orders,12
+active_households_monthly,2010-05,Active households (365 days),9551.0,8,1.0,households,12
+active_households_monthly,2010-05,Orders in month,445.0,8,2.0,orders,12
+active_households_monthly,2010-06,Active households (365 days),10221.0,9,1.0,households,12
+active_households_monthly,2010-06,Orders in month,744.0,9,2.0,orders,12
+active_households_monthly,2010-07,Active households (365 days),10839.0,10,1.0,households,12
+active_households_monthly,2010-07,Orders in month,700.0,10,2.0,orders,12
+active_households_monthly,2010-08,Active households (365 days),11713.0,11,1.0,households,12
+active_households_monthly,2010-08,Orders in month,985.0,11,2.0,orders,12
+active_households_monthly,2010-09,Active households (365 days),13897.0,12,1.0,households,12
+active_households_monthly,2010-09,Orders in month,2296.0,12,2.0,orders,12
+active_households_monthly,2010-10,Active households (365 days),13534.0,13,1.0,households,12
+active_households_monthly,2010-10,Orders in month,1343.0,13,2.0,orders,12
+active_households_monthly,2010-11,Active households (365 days),14026.0,14,1.0,households,12
+active_households_monthly,2010-11,Orders in month,4262.0,14,2.0,orders,12
+active_households_monthly,2010-12,Active households (365 days),17101.0,15,1.0,households,12
+active_households_monthly,2010-12,Orders in month,5346.0,15,2.0,orders,12
+active_households_monthly,2011-01,Active households (365 days),21712.0,16,1.0,households,12
+active_households_monthly,2011-01,Orders in month,6050.0,16,2.0,orders,12
+active_households_monthly,2011-02,Active households (365 days),22988.0,17,1.0,households,12
+active_households_monthly,2011-02,Orders in month,1806.0,17,2.0,orders,12
+active_households_monthly,2011-03,Active households (365 days),24260.0,18,1.0,households,12
+active_households_monthly,2011-03,Orders in month,1917.0,18,2.0,orders,12
+active_households_monthly,2011-04,Active households (365 days),24665.0,19,1.0,households,12
+active_households_monthly,2011-04,Orders in month,1165.0,19,2.0,orders,12
+active_households_monthly,2011-05,Active households (365 days),26046.0,20,1.0,households,12
+active_households_monthly,2011-05,Orders in month,2027.0,20,2.0,orders,12
+active_households_monthly,2011-06,Active households (365 days),26734.0,21,1.0,households,12
+active_households_monthly,2011-06,Orders in month,1509.0,21,2.0,orders,12
+active_households_monthly,2011-07,Active households (365 days),27219.0,22,1.0,households,12
+active_households_monthly,2011-07,Orders in month,1234.0,22,2.0,orders,12
+active_households_monthly,2011-08,Active households (365 days),27936.0,23,1.0,households,12
+active_households_monthly,2011-08,Orders in month,1769.0,23,2.0,orders,12
+active_households_monthly,2011-09,Active households (365 days),26755.0,24,1.0,households,12
+active_households_monthly,2011-09,Orders in month,1026.0,24,2.0,orders,12
+active_households_monthly,2011-10,Active households (365 days),26865.0,25,1.0,households,12
+active_households_monthly,2011-10,Orders in month,1512.0,25,2.0,orders,12
+active_households_monthly,2011-11,Active households (365 days),26203.0,26,1.0,households,12
+active_households_monthly,2011-11,Orders in month,3382.0,26,2.0,orders,12
+active_households_monthly,2011-12,Active households (365 days),24542.0,27,1.0,households,12
+active_households_monthly,2011-12,Orders in month,3488.0,27,2.0,orders,12
+active_households_monthly,2012-01,Active households (365 days),21421.0,28,1.0,households,12
+active_households_monthly,2012-01,Orders in month,2676.0,28,2.0,orders,12
+active_households_monthly,2012-02,Active households (365 days),21736.0,29,1.0,households,12
+active_households_monthly,2012-02,Orders in month,2227.0,29,2.0,orders,12
+active_households_monthly,2012-03,Active households (365 days),21659.0,30,1.0,households,12
+active_households_monthly,2012-03,Orders in month,1822.0,30,2.0,orders,12
+active_households_monthly,2012-04,Active households (365 days),21602.0,31,1.0,households,12
+active_households_monthly,2012-04,Orders in month,1125.0,31,2.0,orders,12
+active_households_monthly,2012-05,Active households (365 days),20843.0,32,1.0,households,12
+active_households_monthly,2012-05,Orders in month,1150.0,32,2.0,orders,12
+active_households_monthly,2012-06,Active households (365 days),20398.0,33,1.0,households,12
+active_households_monthly,2012-06,Orders in month,1033.0,33,2.0,orders,12
+active_households_monthly,2012-07,Active households (365 days),20244.0,34,1.0,households,12
+active_households_monthly,2012-07,Orders in month,1080.0,34,2.0,orders,12
+active_households_monthly,2012-08,Active households (365 days),19731.0,35,1.0,households,12
+active_households_monthly,2012-08,Orders in month,1221.0,35,2.0,orders,12
+active_households_monthly,2012-09,Active households (365 days),19743.0,36,1.0,households,12
+active_households_monthly,2012-09,Orders in month,1082.0,36,2.0,orders,12
+active_households_monthly,2012-10,Active households (365 days),19458.0,37,1.0,households,12
+active_households_monthly,2012-10,Orders in month,1138.0,37,2.0,orders,12
+active_households_monthly,2012-11,Active households (365 days),18926.0,38,1.0,households,12
+active_households_monthly,2012-11,Orders in month,2803.0,38,2.0,orders,12
+active_households_monthly,2012-12,Active households (365 days),18693.0,39,1.0,households,12
+active_households_monthly,2012-12,Orders in month,3171.0,39,2.0,orders,12
+active_households_monthly,2013-01,Active households (365 days),18068.0,40,1.0,households,12
+active_households_monthly,2013-01,Orders in month,1962.0,40,2.0,orders,12
+active_households_monthly,2013-02,Active households (365 days),17460.0,41,1.0,households,12
+active_households_monthly,2013-02,Orders in month,1575.0,41,2.0,orders,12
+active_households_monthly,2013-03,Active households (365 days),17438.0,42,1.0,households,12
+active_households_monthly,2013-03,Orders in month,1721.0,42,2.0,orders,12
+active_households_monthly,2013-04,Active households (365 days),18446.0,43,1.0,households,12
+active_households_monthly,2013-04,Orders in month,2194.0,43,2.0,orders,12
+active_households_monthly,2013-05,Active households (365 days),19227.0,44,1.0,households,12
+active_households_monthly,2013-05,Orders in month,1975.0,44,2.0,orders,12
+active_households_monthly,2013-06,Active households (365 days),19556.0,45,1.0,households,12
+active_households_monthly,2013-06,Orders in month,1407.0,45,2.0,orders,12
+active_households_monthly,2013-07,Active households (365 days),19932.0,46,1.0,households,12
+active_households_monthly,2013-07,Orders in month,1593.0,46,2.0,orders,12
+active_households_monthly,2013-08,Active households (365 days),20114.0,47,1.0,households,12
+active_households_monthly,2013-08,Orders in month,1467.0,47,2.0,orders,12
+active_households_monthly,2013-09,Active households (365 days),21395.0,48,1.0,households,12
+active_households_monthly,2013-09,Orders in month,2524.0,48,2.0,orders,12
+active_households_monthly,2013-10,Active households (365 days),21590.0,49,1.0,households,12
+active_households_monthly,2013-10,Orders in month,1340.0,49,2.0,orders,12
+active_households_monthly,2013-11,Active households (365 days),22414.0,50,1.0,households,12
+active_households_monthly,2013-11,Orders in month,3617.0,50,2.0,orders,12
+active_households_monthly,2013-12,Active households (365 days),26165.0,51,1.0,households,12
+active_households_monthly,2013-12,Orders in month,7190.0,51,2.0,orders,12
+active_households_monthly,2014-01,Active households (365 days),26892.0,52,1.0,households,12
+active_households_monthly,2014-01,Orders in month,2790.0,52,2.0,orders,12
+active_households_monthly,2014-02,Active households (365 days),27273.0,53,1.0,households,12
+active_households_monthly,2014-02,Orders in month,1979.0,53,2.0,orders,12
+active_households_monthly,2014-03,Active households (365 days),27122.0,54,1.0,households,12
+active_households_monthly,2014-03,Orders in month,1636.0,54,2.0,orders,12
+active_households_monthly,2014-04,Active households (365 days),27169.0,55,1.0,households,12
+active_households_monthly,2014-04,Orders in month,2254.0,55,2.0,orders,12
+active_households_monthly,2014-05,Active households (365 days),28268.0,56,1.0,households,12
+active_households_monthly,2014-05,Orders in month,3168.0,56,2.0,orders,12
+active_households_monthly,2014-06,Active households (365 days),31318.0,57,1.0,households,12
+active_households_monthly,2014-06,Orders in month,4793.0,57,2.0,orders,12
+active_households_monthly,2014-07,Active households (365 days),32554.0,58,1.0,households,12
+active_households_monthly,2014-07,Orders in month,2935.0,58,2.0,orders,12
+active_households_monthly,2014-08,Active households (365 days),35406.0,59,1.0,households,12
+active_households_monthly,2014-08,Orders in month,4502.0,59,2.0,orders,12
+active_households_monthly,2014-09,Active households (365 days),35984.0,60,1.0,households,12
+active_households_monthly,2014-09,Orders in month,3124.0,60,2.0,orders,12
+active_households_monthly,2014-10,Active households (365 days),38469.0,61,1.0,households,12
+active_households_monthly,2014-10,Orders in month,4361.0,61,2.0,orders,12
+active_households_monthly,2014-11,Active households (365 days),39604.0,62,1.0,households,12
+active_households_monthly,2014-11,Orders in month,4945.0,62,2.0,orders,12
+active_households_monthly,2014-12,Active households (365 days),40002.0,63,1.0,households,12
+active_households_monthly,2014-12,Orders in month,7694.0,63,2.0,orders,12
+active_households_monthly,2015-01,Active households (365 days),39701.0,64,1.0,households,12
+active_households_monthly,2015-01,Orders in month,2717.0,64,2.0,orders,12
+active_households_monthly,2015-02,Active households (365 days),39348.0,65,1.0,households,12
+active_households_monthly,2015-02,Orders in month,1837.0,65,2.0,orders,12
+active_households_monthly,2015-03,Active households (365 days),40200.0,66,1.0,households,12
+active_households_monthly,2015-03,Orders in month,2638.0,66,2.0,orders,12
+active_households_monthly,2015-04,Active households (365 days),39813.0,67,1.0,households,12
+active_households_monthly,2015-04,Orders in month,1726.0,67,2.0,orders,12
+active_households_monthly,2015-05,Active households (365 days),38544.0,68,1.0,households,12
+active_households_monthly,2015-05,Orders in month,1837.0,68,2.0,orders,12
+active_households_monthly,2015-06,Active households (365 days),36223.0,69,1.0,households,12
+active_households_monthly,2015-06,Orders in month,2629.0,69,2.0,orders,12
+active_households_monthly,2015-07,Active households (365 days),35216.0,70,1.0,households,12
+active_households_monthly,2015-07,Orders in month,1770.0,70,2.0,orders,12
+active_households_monthly,2015-08,Active households (365 days),32483.0,71,1.0,households,12
+active_households_monthly,2015-08,Orders in month,1765.0,71,2.0,orders,12
+active_households_monthly,2015-09,Active households (365 days),31334.0,72,1.0,households,12
+active_households_monthly,2015-09,Orders in month,1817.0,72,2.0,orders,12
+active_households_monthly,2015-10,Active households (365 days),29588.0,73,1.0,households,12
+active_households_monthly,2015-10,Orders in month,2365.0,73,2.0,orders,12
+active_households_monthly,2015-11,Active households (365 days),29516.0,74,1.0,households,12
+active_households_monthly,2015-11,Orders in month,4622.0,74,2.0,orders,12
+active_households_monthly,2015-12,Active households (365 days),27402.0,75,1.0,households,12
+active_households_monthly,2015-12,Orders in month,5392.0,75,2.0,orders,12
+active_households_monthly,2016-01,Active households (365 days),26752.0,76,1.0,households,12
+active_households_monthly,2016-01,Orders in month,1966.0,76,2.0,orders,12
+active_households_monthly,2016-02,Active households (365 days),26335.0,77,1.0,households,12
+active_households_monthly,2016-02,Orders in month,1247.0,77,2.0,orders,12
+active_households_monthly,2016-03,Active households (365 days),25758.0,78,1.0,households,12
+active_households_monthly,2016-03,Orders in month,1993.0,78,2.0,orders,12
+active_households_monthly,2016-04,Active households (365 days),25775.0,79,1.0,households,12
+active_households_monthly,2016-04,Orders in month,1732.0,79,2.0,orders,12
+active_households_monthly,2016-05,Active households (365 days),25660.0,80,1.0,households,12
+active_households_monthly,2016-05,Orders in month,1829.0,80,2.0,orders,12
+active_households_monthly,2016-06,Active households (365 days),26222.0,81,1.0,households,12
+active_households_monthly,2016-06,Orders in month,2960.0,81,2.0,orders,12
+active_households_monthly,2016-07,Active households (365 days),26194.0,82,1.0,households,12
+active_households_monthly,2016-07,Orders in month,1698.0,82,2.0,orders,12
+active_households_monthly,2016-08,Active households (365 days),26067.0,83,1.0,households,12
+active_households_monthly,2016-08,Orders in month,1612.0,83,2.0,orders,12
+active_households_monthly,2016-09,Active households (365 days),25461.0,84,1.0,households,12
+active_households_monthly,2016-09,Orders in month,460.0,84,2.0,orders,12
+active_base_speedup,subscribers,SQLite,0.5015324364706344,1,1.0,x,12
+active_base_speedup,households,SQLite,0.7419375971371456,2,1.0,x,12
+active_base_speedup,subscribers,DuckDB,3.255952260465139,1,2.0,x,12
+active_base_speedup,households,DuckDB,1.6029016329915364,2,2.0,x,12
+pattern_headline,14,speedup,12758.874804747473,14,1.0,"Active subscribers for 7 days: calendar method vs pre-aggregated event table (SQLite, 5.07M rows); the event query itself was not faster",12
+pattern_headline,14,ci_low,11459.507502112208,14,2.0,"Active subscribers for 7 days: calendar method vs pre-aggregated event table (SQLite, 5.07M rows); the event query itself was not faster",12
+pattern_headline,14,ci_high,15716.294807339005,14,3.0,"Active subscribers for 7 days: calendar method vs pre-aggregated event table (SQLite, 5.07M rows); the event query itself was not faster",12
+pattern_headline,15,speedup,2.3805090068656893,15,1.0,Active households for 7 days: calendar method vs pre-aggregated event table (SQLite); the event query itself was not faster,12
+pattern_headline,15,ci_low,1.9121312902561722,15,2.0,Active households for 7 days: calendar method vs pre-aggregated event table (SQLite); the event query itself was not faster,12
+pattern_headline,15,ci_high,3.3725543157056537,15,3.0,Active households for 7 days: calendar method vs pre-aggregated event table (SQLite); the event query itself was not faster,12

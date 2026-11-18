@@ -1,0 +1,140 @@
+table OrderLines
+	lineageTag: 0ed4284c-8659-400f-b3df-4ab529f2517e
+
+	column OrderLineId
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 81f1d05e-6c62-435c-9680-6c636d05ff12
+		summarizeBy: none
+		sourceColumn: OrderLineId
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderId
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a62c274a-6dc5-4b5e-8ccb-471f2ed4e632
+		summarizeBy: none
+		sourceColumn: OrderId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductId
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2c6a5659-afe3-410c-814c-f7c8171266e2
+		summarizeBy: none
+		sourceColumn: ProductId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShipDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9aa03206-0a9c-44cc-b101-7f527650b21c
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column BillDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a16c36d1-9595-4b91-8148-7ab7ea7e983c
+		summarizeBy: none
+		sourceColumn: BillDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UnitPrice
+		dataType: decimal
+		formatString: "£"#,0.###############;-"£"#,0.###############;"£"#,0.###############
+		lineageTag: 179f695d-8e54-4a8a-932e-7f2e1373015a
+		summarizeBy: none
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-GB"}
+
+	column NumUnits
+		dataType: int64
+		formatString: 0
+		lineageTag: aa30d692-02b9-4d79-816a-8b47506cf225
+		summarizeBy: none
+		sourceColumn: NumUnits
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalPrice
+		dataType: decimal
+		formatString: "£"#,0.###############;-"£"#,0.###############;"£"#,0.###############
+		lineageTag: 48d41a38-92bd-43cb-9966-c6ca8d8eb853
+		summarizeBy: none
+		sourceColumn: TotalPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-GB"}
+
+	/// Yes when the order line total price is zero (the equality predicate used in the index patterns).
+	column 'Is Free Line' = IF ( 'OrderLines'[TotalPrice] = 0, "Yes", "No" )
+		dataType: string
+		lineageTag: 66f4ab9d-303a-441c-a643-bea689315e74
+
+	/// Sort order for Price Band.
+	column 'Price Band Sort' =
+			VAR _p = 'OrderLines'[TotalPrice]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        _p = 0, 1,
+			        _p < 10, 2,
+			        _p < 25, 3,
+			        _p < 50, 4,
+			        _p < 100, 5,
+			        _p < 200, 6,
+			        _p < 500, 7,
+			        8
+			    )
+		dataType: int64
+		isHidden
+		lineageTag: b0beb1a1-3ae5-4419-9e4e-042ca819a107
+		summarizeBy: none
+
+	/// Order line total price grouped into bands for selectivity analysis.
+	column 'Price Band' =
+			VAR _p = 'OrderLines'[TotalPrice]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        _p = 0, "Free (0)",
+			        _p < 10, "0.01 - 9.99",
+			        _p < 25, "10 - 24.99",
+			        _p < 50, "25 - 49.99",
+			        _p < 100, "50 - 99.99",
+			        _p < 200, "100 - 199.99",
+			        _p < 500, "200 - 499.99",
+			        "500 and over"
+			    )
+		dataType: string
+		lineageTag: 5637b40e-fefc-4bcf-9d77-68b019271749
+
+	partition OrderLines = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("localhost", "SQLBook"),
+				    dbo_OrderLines = Source{[Schema="dbo",Item="OrderLines"]}[Data]
+				in
+				    dbo_OrderLines
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,68 @@
+/// The 17 SQL code patterns covered by the solution, with pillar and business question. One row per pattern.
+table Pattern
+	lineageTag: 354bed1f-bf4f-40ec-9d83-a0166d89b323
+
+	/// Code pattern number (1 to 17) from the reference chapter.
+	column 'Pattern No'
+		lineageTag: 1473a43e-6b54-4d50-94dc-5e927aca418f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Pattern No]
+
+	/// Code pattern name, prefixed with its number.
+	column Pattern
+		lineageTag: 2e7daa04-f051-41a0-8f33-2dee58e0ecc0
+		isNameInferred
+		sourceColumn: [Pattern]
+		sortByColumn: 'Pattern No'
+
+	/// Solution pillar the pattern belongs to.
+	column Pillar
+		lineageTag: c76670ce-a2e9-4d24-9126-8f514fc2c9cd
+		isNameInferred
+		sourceColumn: [Pillar]
+		sortByColumn: 'Pillar Sort'
+
+	column 'Pillar Sort'
+		isHidden
+		lineageTag: 7434674c-a041-426a-b190-8980d0b482bc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Pillar Sort]
+
+	/// The business or research question the pattern answers.
+	column 'Business Question'
+		lineageTag: a0da1363-4930-41f5-ba02-2eb856f7461d
+		isNameInferred
+		sourceColumn: [Business Question]
+
+	partition Pattern = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "Pattern No", INTEGER,
+				    "Pattern", STRING,
+				    "Pillar", STRING,
+				    "Pillar Sort", INTEGER,
+				    "Business Question", STRING,
+				    {
+				        { 1, "01 Order growth and access paths", "P1 Scaling and access paths", 1, "How does runtime grow with data volume?" },
+				        { 2, "02 Engine differences and CTEs", "P1 Scaling and access paths", 1, "Do CTEs or distinct counts cost more, and do engines agree?" },
+				        { 3, "03 Performance improvement 101", "P1 Scaling and access paths", 1, "How much work do unnecessary joins and late filters add?" },
+				        { 4, "04 Index creation and equality access", "P2 Indexing and sargability", 2, "When does a single-column index help?" },
+				        { 5, "05 Indexes for ordering and aggregation", "P2 Indexing and sargability", 2, "Can indexes serve top-N, ties, grouping and min/max?" },
+				        { 6, "06 Sargability and thrashing", "P2 Indexing and sargability", 2, "Which predicate forms defeat an index?" },
+				        { 7, "07 Composite indexes on one table", "P2 Indexing and sargability", 2, "How should index column order follow filters, groups and sorts?" },
+				        { 8, "08 Composite indexes across joins", "P2 Indexing and sargability", 2, "Which table should drive a join?" },
+				        { 9, "09 Rewriting OR conditions", "P3 Query rewrites and correctness", 3, "When is OR harmful and what replaces it?" },
+				        { 10, "10 Anti-joins for unrecognised states", "P3 Query rewrites and correctness", 3, "Which order states are not valid?" },
+				        { 11, "11 Group-by inflation", "P3 Query rewrites and correctness", 3, "How do joins inflate counts?" },
+				        { 12, "12 Zero-count anti-existence", "P3 Query rewrites and correctness", 3, "Which states never ordered the most popular product?" },
+				        { 13, "13 Window shares by state", "P4 Window functions and event logic", 4, "What share of state population is each ZIP code?" },
+				        { 14, "14 Active subscribers by day", "P4 Window functions and event logic", 4, "How many subscribers are active each day?" },
+				        { 15, "15 Active households over a rolling window", "P4 Window functions and event logic", 4, "How many households ordered in the last 365 days?" },
+				        { 16, "16 Record-setting product prices", "P4 Window functions and event logic", 4, "How often does each product reach a new maximum price?" },
+				        { 17, "17 Most recent holiday", "P4 Window functions and event logic", 4, "Which holiday most recently preceded each order?" }
+				    }
+				)
+

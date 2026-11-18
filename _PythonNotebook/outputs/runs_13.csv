@@ -1,0 +1,66 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,1,1809.8667999729514
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,2,1483.9022000087425
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,3,1513.4872000198811
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,4,1984.8959000082687
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,5,1772.891000029631
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,6,1774.0842000348493
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017,7,1831.5443000174128
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,1,106.62089998368174
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,2,107.77729999972507
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,3,105.73740000836551
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,4,105.0942000001669
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,5,116.97899998398498
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,6,123.23849997483194
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017,7,127.44939996628091
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,1,129.96300001395866
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,2,105.62430002028123
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,3,133.65939998766407
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,4,109.97749998932704
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,5,140.45340003212914
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,6,117.14010004652664
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017,7,114.8675000295043
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),SQLite,81760,1,3303.2884999993257
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),SQLite,81760,2,4533.928999968339
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),SQLite,81760,3,3296.757099975366
+13,16,"record price days, 40% of products",Window: running MAX + LAG,SQLite,81760,1,125.77410001540557
+13,16,"record price days, 40% of products",Window: running MAX + LAG,SQLite,81760,2,127.81269999686629
+13,16,"record price days, 40% of products",Window: running MAX + LAG,SQLite,81760,3,125.42479997500777
+13,16,"record price days, 40% of products",Window as printed (first day counts),SQLite,81760,1,127.7727999840863
+13,16,"record price days, 40% of products",Window as printed (first day counts),SQLite,81760,2,122.52749997423962
+13,16,"record price days, 40% of products",Window as printed (first day counts),SQLite,81760,3,136.91050000488758
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,1,77.11159996688366
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,2,79.91649996256456
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,3,75.42830001330003
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,4,88.40070001315325
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,5,80.85829997435212
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,6,76.65050000650808
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115,7,77.0885000238195
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,1,224.1974999778904
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,2,220.59109999099746
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,3,224.7196000535041
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,4,226.1790999909863
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,5,234.42180000711232
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,6,223.9127000211738
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115,7,215.69380001164973
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,1,49.145600001793355
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,2,50.398999999742955
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,3,47.96679998980835
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,4,47.1982000162825
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,5,47.40810004295781
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,6,56.34800001280382
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115,7,54.28739998023957
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,1,63.58039996121079
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,2,63.46019997727126
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,3,78.06559995515272
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,4,60.866399959195405
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,5,63.28250002115965
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,6,83.75570003408939
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115,7,94.7934000287205
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,1,30.302499944809824
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,2,31.212200003210455
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,3,31.06040001148358
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,4,30.216899991501123
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,5,30.091899971012026
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,6,30.201399989891797
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115,7,34.61510001216084

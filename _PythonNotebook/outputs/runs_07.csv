@@ -1,0 +1,127 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,1,38.25899999355897
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,2,37.06130001228303
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,3,35.98250000504777
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,4,34.59960001055151
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,5,36.05629998492077
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,6,37.220300000626594
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,7,34.472000028472394
+7,6,A. Date wrapped in a function,Bare column,SQLite,,1,0.16649998724460602
+7,6,A. Date wrapped in a function,Bare column,SQLite,,2,0.1474000164307654
+7,6,A. Date wrapped in a function,Bare column,SQLite,,3,0.1626999583095312
+7,6,A. Date wrapped in a function,Bare column,SQLite,,4,0.16589998267591
+7,6,A. Date wrapped in a function,Bare column,SQLite,,5,0.14400004874914885
+7,6,A. Date wrapped in a function,Bare column,SQLite,,6,0.1436000457033515
+7,6,A. Date wrapped in a function,Bare column,SQLite,,7,0.1430999836884439
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,1,46.653700002934784
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,2,47.10579995298758
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,3,48.29180001979694
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,4,48.17110003205016
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,5,49.049100023694336
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,6,50.13029999099672
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,7,56.9281000061892
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,1,14.485399995464832
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,2,59.54309995286167
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,3,18.163600005209446
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,4,14.856399968266487
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,5,16.890499973669648
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,6,15.711200016085058
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,7,14.919500041287392
+7,6,C. Prefix by function,Wrapped column,SQLite,,1,6.194300018250942
+7,6,C. Prefix by function,Wrapped column,SQLite,,2,4.9902000464499
+7,6,C. Prefix by function,Wrapped column,SQLite,,3,5.0549000152386725
+7,6,C. Prefix by function,Wrapped column,SQLite,,4,5.063300020992756
+7,6,C. Prefix by function,Wrapped column,SQLite,,5,4.551900026854128
+7,6,C. Prefix by function,Wrapped column,SQLite,,6,4.364199994597584
+7,6,C. Prefix by function,Wrapped column,SQLite,,7,6.057999969925731
+7,6,C. Prefix by function,Bare column,SQLite,,1,0.44929998693987727
+7,6,C. Prefix by function,Bare column,SQLite,,2,0.6679000216536224
+7,6,C. Prefix by function,Bare column,SQLite,,3,0.450999999884516
+7,6,C. Prefix by function,Bare column,SQLite,,4,0.47969998558983207
+7,6,C. Prefix by function,Bare column,SQLite,,5,0.46579999616369605
+7,6,C. Prefix by function,Bare column,SQLite,,6,0.4613999626599252
+7,6,C. Prefix by function,Bare column,SQLite,,7,0.43830001959577203
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,1,20.23709996137768
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,2,19.73040000302717
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,3,24.25810002023354
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,4,28.506400005426258
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,5,22.141800029203296
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,6,21.752000029664487
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,7,20.956899970769882
+7,6,D. Arithmetic on the column,Bare column,SQLite,,1,1.7057000077329576
+7,6,D. Arithmetic on the column,Bare column,SQLite,,2,1.8201000057160854
+7,6,D. Arithmetic on the column,Bare column,SQLite,,3,2.0073000341653824
+7,6,D. Arithmetic on the column,Bare column,SQLite,,4,3.520099970046431
+7,6,D. Arithmetic on the column,Bare column,SQLite,,5,1.9361000158824027
+7,6,D. Arithmetic on the column,Bare column,SQLite,,6,1.6838000155985355
+7,6,D. Arithmetic on the column,Bare column,SQLite,,7,1.7083999700844288
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,1,24.22560000559315
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,2,25.897599989548326
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,3,24.37810000265017
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,4,27.01249998062849
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,5,24.246899993158877
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,6,26.94770001107827
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,7,24.059200019109994
+7,6,E. Type conversion of the column,Bare column,SQLite,,1,3.482600033748895
+7,6,E. Type conversion of the column,Bare column,SQLite,,2,3.197500016540289
+7,6,E. Type conversion of the column,Bare column,SQLite,,3,3.0471999780274928
+7,6,E. Type conversion of the column,Bare column,SQLite,,4,3.514199983328581
+7,6,E. Type conversion of the column,Bare column,SQLite,,5,3.8386000087484717
+7,6,E. Type conversion of the column,Bare column,SQLite,,6,3.3363999682478607
+7,6,E. Type conversion of the column,Bare column,SQLite,,7,3.276699979323894
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,1,43.5429000062868
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,2,36.22229996835813
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,3,38.38639997411519
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,4,37.04179998021573
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,5,35.87900003185496
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,6,45.38790002698079
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,7,47.56069998256862
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,1,0.4828000091947615
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,2,0.4979000077582896
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,3,0.3218000056222081
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,4,0.28979999478906393
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,5,0.3456000122241676
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,6,0.28520001797005534
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,7,0.28609996661543846
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,1,84.49219999602064
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,2,96.42620000522584
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,3,80.8547999477014
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,4,81.22280001407489
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,5,79.22030001645908
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,6,86.14520000992343
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,7,81.98289998108521
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,1,17.162499949336052
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,2,15.874499978963286
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,3,15.618500008713454
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,4,16.476300021167845
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,5,15.9540000022389
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,6,17.339700018055737
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,7,15.936000039801002
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,1,369.6021999930963
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,2,360.77249998925254
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,3,372.4357999744825
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,4,366.248500009533
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,5,367.2774999868125
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,6,364.03159995097667
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,7,361.39199999161065
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,1,162.25609998218715
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,2,172.8063999908045
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,3,166.01610003272071
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,4,167.62699995888397
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,5,165.04519997397438
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,6,166.63859999971464
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,7,157.3538999655284
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,1,1285.1966000162065
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,2,1262.9717999952845
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,3,1266.8598999734968
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,4,1275.1798999961466
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,5,1220.9833999513648
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,6,1327.954199980013
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,7,1242.2355000162497
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,1,980.691000004299
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,2,997.7557999663986
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,3,995.4658999922685
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,4,982.8231999999844
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,5,972.6108000031672
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,6,980.4371999925934
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,7,975.6391999544576

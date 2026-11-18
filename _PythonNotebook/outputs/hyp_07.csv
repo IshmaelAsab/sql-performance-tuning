@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H5,P2 Indexing and sargability,"Wrapping an indexed column in a function, arithmetic or a type conversion forfeits the index.","Every pair: scan for wrapped, seek for bare, and bare >= 5x faster","bare-column form 3.1x to 245x faster; wrapped form scans without a seek in 5 of 5 pairs, bare form seeks in 5 of 5; pairs with identical results: 5 of 5",Partly supported,Thrashing: returning all rows in index order takes 0.77x the scan-and-sort time; 3 indexes make a bulk load 32.4x slower,7

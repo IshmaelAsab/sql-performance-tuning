@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H2,P1 Scaling and access paths,Engines differ materially on the same SQL; CTE versus inline form does not.,Engine ratio >= 5x on every aggregation query and CTE vs inline < 10% within each engine,engine ratio 7.2x to 81.8x over 4 aggregation queries; CTE vs inline differs by 10.4% on SQLite and 15.1% on DuckDB,Partly supported,Queries with ratio >= 5x: 4 of 4,4

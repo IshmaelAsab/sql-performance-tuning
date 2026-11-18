@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H10,P4 Window functions and event logic,Event-based window logic beats calendar-driven correlated counting for active bases.,Same daily counts and >= 10x faster for subscribers and households on both engines (7-day window),subscribers on SQLite: 0.5x; households on SQLite: 0.7x; subscribers on DuckDB: 3.3x; households on DuckDB: 1.6x,Rejected,"Event query as printed: subscribers differ from the calendar method by [-9]; households differ on 2,177 of 2,544 days",12

@@ -1,0 +1,134 @@
+/// One row per query variant timed in the Python notebooks: engine, data size, median runtime, result-equivalence flag and query plan type. Source: _PythonNotebook\outputs\benchmark_results.csv.
+table 'Benchmark Results'
+
+	column 'Row Id'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Row Id
+
+	/// Python notebook (02 to 13) that ran the test.
+	column Notebook
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Notebook
+
+	column 'Pattern No'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Pattern No
+
+	/// The question or query being timed; each test compares several variants.
+	column Test
+		dataType: string
+		sourceColumn: Test
+		sortByColumn: 'Test Sort'
+
+	/// The form of the query that was timed (e.g. naive, rewritten, with a given index design).
+	column Variant
+		dataType: string
+		sourceColumn: Variant
+
+	/// Naive form (the reference's starting point), Recommended form, or Alternative.
+	column 'Variant Role'
+		dataType: string
+		sourceColumn: Variant Role
+		sortByColumn: 'Variant Role Sort'
+
+	column 'Variant Role Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Variant Role Sort
+
+	/// SQLite (row store with B-tree indexes) or DuckDB (columnar).
+	column Engine
+		dataType: string
+		sourceColumn: Engine
+		sortByColumn: 'Engine Sort'
+
+	column 'Engine Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Engine Sort
+
+	/// Size of the table the variant ran on, where the test varied it; blank otherwise.
+	column 'Rows in Table'
+		dataType: double
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Rows in Table
+
+	/// Number of timed runs behind the median (7, or 3 for variants slower than 4 seconds).
+	column 'Timed Runs'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Timed Runs
+
+	column 'Median ms'
+		dataType: double
+		isHidden
+		formatString: #,##0.00
+		summarizeBy: none
+		sourceColumn: Median ms
+
+	/// Interquartile range of the timed runs, in milliseconds.
+	column 'IQR ms'
+		dataType: double
+		formatString: #,##0.00
+		summarizeBy: none
+		sourceColumn: IQR ms
+
+	/// Fastest single timed run, in milliseconds.
+	column 'Fastest ms'
+		dataType: double
+		formatString: #,##0.00
+		summarizeBy: none
+		sourceColumn: Fastest ms
+
+	/// Rows returned by the variant (blank where results were not compared).
+	column 'Result Rows'
+		dataType: double
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Result Rows
+
+	/// Same result / Different result compared with the first variant of the test (order-independent checksum), or Not compared.
+	column 'Result Match'
+		dataType: string
+		sourceColumn: Result Match
+
+	/// Access path from the query plan, e.g. table scan, index seek, covering index, sort, columnar scan + hash join.
+	column 'Plan Type'
+		dataType: string
+		sourceColumn: Plan Type
+
+	/// Remarks, e.g. extrapolated timings.
+	column Note
+		dataType: string
+		sourceColumn: Note
+
+	column 'Test Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Test Sort
+
+	partition 'Benchmark Results' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Python Outputs Folder" & "benchmark_results.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"row_id", "notebook", "pattern_no", "test", "variant", "variant_type", "variant_type_sort", "engine", "engine_sort", "n_rows", "runs", "median_ms", "iqr_ms", "min_ms", "result_rows", "result_match", "plan_type", "note"}),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"row_id", Int64.Type}, {"notebook", Int64.Type}, {"pattern_no", Int64.Type}, {"variant_type_sort", Int64.Type}, {"engine_sort", Int64.Type}, {"n_rows", type number}, {"runs", Int64.Type}, {"median_ms", type number}, {"iqr_ms", type number}, {"min_ms", type number}, {"result_rows", type number}, {"test", type text}, {"variant", type text}, {"variant_type", type text}, {"engine", type text}, {"result_match", type text}, {"plan_type", type text}, {"note", type text}}, "en-US"),
+				    Role = Table.TransformColumns(Typed, {{"variant_type", each if _ = "naive" then "Naive form" else if _ = "tuned" then "Recommended form" else "Alternative", type text}}),
+				    TestOrder = Table.Group(Role, {"test"}, {{"Test Sort", each List.Min([row_id]), Int64.Type}}),
+				    WithTestSort = Table.Join(Role, "test", TestOrder, "test"),
+				    Renamed = Table.RenameColumns(WithTestSort, {{"row_id", "Row Id"}, {"notebook", "Notebook"}, {"pattern_no", "Pattern No"}, {"test", "Test"}, {"variant", "Variant"}, {"variant_type", "Variant Role"}, {"variant_type_sort", "Variant Role Sort"}, {"engine", "Engine"}, {"engine_sort", "Engine Sort"}, {"n_rows", "Rows in Table"}, {"runs", "Timed Runs"}, {"median_ms", "Median ms"}, {"iqr_ms", "IQR ms"}, {"min_ms", "Fastest ms"}, {"result_rows", "Result Rows"}, {"result_match", "Result Match"}, {"plan_type", "Plan Type"}, {"note", "Note"}})
+				in
+				    Renamed
+

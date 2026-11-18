@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H4,P2 Indexing and sargability,"An index helps selective predicates, but the benefit disappears as selectivity falls.",>= 5x below 1% selectivity and a break-even below 100%,below 1% selectivity the index is 10x to 174x faster; break-even at 18% of rows; at 100% of rows the forced index takes 1.65x the scan time,Supported,TotalPrice = 0 (15.7% of rows): index speed-up 1.07x for full rows; index-only COUNT(*) is far cheaper,6

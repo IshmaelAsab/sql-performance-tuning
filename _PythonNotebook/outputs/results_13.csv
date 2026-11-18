@@ -1,0 +1,72 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+record_price_distribution,1,products,2359.0,1,,products,13
+record_price_distribution,2,products,1428.0,2,,products,13
+record_price_distribution,3,products,213.0,3,,products,13
+record_price_distribution,4,products,32.0,4,,products,13
+record_price_distribution,5,products,7.0,5,,products,13
+record_price_distribution,6,products,1.0,6,,products,13
+price_increases_by_year,2009,price increases to a new high,30.0,2009,,days,13
+price_increases_by_year,2010,price increases to a new high,56.0,2010,,days,13
+price_increases_by_year,2011,price increases to a new high,109.0,2011,,days,13
+price_increases_by_year,2012,price increases to a new high,121.0,2012,,days,13
+price_increases_by_year,2013,price increases to a new high,273.0,2013,,days,13
+price_increases_by_year,2014,price increases to a new high,342.0,2014,,days,13
+price_increases_by_year,2015,price increases to a new high,649.0,2015,,days,13
+price_increases_by_year,2016,price increases to a new high,403.0,2016,,days,13
+orders_by_recent_holiday_2015,New Year's Day,orders,1664.0,1,,orders,13
+orders_by_recent_holiday_2015,Martin Luther King Day,orders,1889.0,2,,orders,13
+orders_by_recent_holiday_2015,President's Day,orders,6422.0,3,,orders,13
+orders_by_recent_holiday_2015,Memorial Day,orders,3595.0,4,,orders,13
+orders_by_recent_holiday_2015,Independence Day,orders,3632.0,5,,orders,13
+orders_by_recent_holiday_2015,Labor Day,orders,2133.0,6,,orders,13
+orders_by_recent_holiday_2015,Columbus Day,orders,5288.0,7,,orders,13
+orders_by_recent_holiday_2015,Thanksgiving,orders,6049.0,8,,orders,13
+orders_by_recent_holiday_2015,Christmas,orders,443.0,9,,orders,13
+holiday_event_study,0,Order index (1 = same year and weekday average),0.8221639569012941,1,,,13
+holiday_event_study,1,Order index (1 = same year and weekday average),1.0290849076738575,2,,,13
+holiday_event_study,2,Order index (1 = same year and weekday average),1.231527355310577,3,,,13
+holiday_event_study,3,Order index (1 = same year and weekday average),1.2056112394900869,4,,,13
+holiday_event_study,4,Order index (1 = same year and weekday average),1.2903213631531838,5,,,13
+holiday_event_study,5,Order index (1 = same year and weekday average),1.2206430373484596,6,,,13
+holiday_event_study,6,Order index (1 = same year and weekday average),1.3190344073870288,7,,,13
+holiday_event_study,7,Order index (1 = same year and weekday average),1.2178802551922223,8,,,13
+holiday_event_study,8,Order index (1 = same year and weekday average),1.3534580199002277,9,,,13
+holiday_event_study,9,Order index (1 = same year and weekday average),1.3115339584088286,10,,,13
+holiday_event_study,10,Order index (1 = same year and weekday average),1.2632117142391335,11,,,13
+holiday_event_study,11,Order index (1 = same year and weekday average),1.3258623026548524,12,,,13
+holiday_event_study,12,Order index (1 = same year and weekday average),1.3198174913030964,13,,,13
+holiday_event_study,13,Order index (1 = same year and weekday average),1.1477155725066555,14,,,13
+holiday_event_study,14,Order index (1 = same year and weekday average),1.0703066963446777,15,,,13
+holiday_event_study,15,Order index (1 = same year and weekday average),1.1211720176105588,16,,,13
+holiday_event_study,16,Order index (1 = same year and weekday average),1.0430477668099898,17,,,13
+holiday_event_study,17,Order index (1 = same year and weekday average),1.0577706894748868,18,,,13
+holiday_event_study,18,Order index (1 = same year and weekday average),0.8713786321426157,19,,,13
+holiday_event_study,19,Order index (1 = same year and weekday average),1.205754200029759,20,,,13
+holiday_event_study,20,Order index (1 = same year and weekday average),1.1468675584062038,21,,,13
+holiday_event_study,21,Order index (1 = same year and weekday average),1.0053277280529094,22,,,13
+holiday_event_study,22,Order index (1 = same year and weekday average),0.9671486907088331,23,,,13
+holiday_event_study,23,Order index (1 = same year and weekday average),0.9744359421170221,24,,,13
+holiday_event_study,24,Order index (1 = same year and weekday average),0.8743441848796271,25,,,13
+holiday_event_study,25,Order index (1 = same year and weekday average),0.8000772695771998,26,,,13
+holiday_event_study,26,Order index (1 = same year and weekday average),0.9264141838689794,27,,,13
+holiday_event_study,27,Order index (1 = same year and weekday average),0.9865391484846829,28,,,13
+holiday_event_study,28,Order index (1 = same year and weekday average),1.0231380555905032,29,,,13
+holiday_effect_by_holiday,Thanksgiving,"Order index, days 1 to 7 after",2.988458832937208,1,,,13
+holiday_effect_by_holiday,New Year's Day,"Order index, days 1 to 7 after",1.5814964114295205,2,,,13
+holiday_effect_by_holiday,Christmas,"Order index, days 1 to 7 after",1.502333793810131,3,,,13
+holiday_effect_by_holiday,Martin Luther King Day,"Order index, days 1 to 7 after",1.063920705132966,4,,,13
+holiday_effect_by_holiday,Memorial Day,"Order index, days 1 to 7 after",0.8684118388095851,5,,,13
+holiday_effect_by_holiday,Labor Day,"Order index, days 1 to 7 after",0.8415187603574485,6,,,13
+holiday_effect_by_holiday,Columbus Day,"Order index, days 1 to 7 after",0.804394441718056,7,,,13
+holiday_effect_by_holiday,President's Day,"Order index, days 1 to 7 after",0.6611256486972946,8,,,13
+holiday_effect_by_holiday,Independence Day,"Order index, days 1 to 7 after",0.6454310574381991,9,,,13
+window_rewrite_speedup,"record price days, all products",DuckDB,16.460648021794707,1,,x,13
+window_rewrite_speedup,"record price days, 40% of products",SQLite,26.263662388319368,2,,x,13
+window_rewrite_speedup,"most recent holiday, 2015 orders",SQLite,0.3439449591297322,3,,x,13
+window_rewrite_speedup,"most recent holiday, 2015 orders",DuckDB,0.7729677704414594,4,,x,13
+pattern_headline,16,speedup,26.263662388319368,16,1.0,"Record price days on 40% of products: correlated subquery vs window function (SQLite, index present)",13
+pattern_headline,16,ci_low,25.793658220632192,16,2.0,"Record price days on 40% of products: correlated subquery vs window function (SQLite, index present)",13
+pattern_headline,16,ci_high,36.14858465687625,16,3.0,"Record price days on 40% of products: correlated subquery vs window function (SQLite, index present)",13
+pattern_headline,17,speedup,0.3439449591297322,17,1.0,"Most recent holiday for 2015 orders: correlated lookup vs window carry-forward (SQLite, index present)",13
+pattern_headline,17,ci_low,0.33889293931031983,17,2.0,"Most recent holiday for 2015 orders: correlated lookup vs window carry-forward (SQLite, index present)",13
+pattern_headline,17,ci_high,0.36228342832428884,17,3.0,"Most recent holiday for 2015 orders: correlated lookup vs window carry-forward (SQLite, index present)",13

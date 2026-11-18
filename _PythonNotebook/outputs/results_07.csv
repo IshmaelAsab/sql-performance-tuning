@@ -1,0 +1,20 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+sargability_speedup,A. Date wrapped in a function,bare-column speed-up,244.61530505905077,1,,x,7
+sargability_speedup,B. Date arithmetic on the column (recency),bare-column speed-up,3.073718110033352,2,,x,7
+sargability_speedup,C. Prefix by function,bare-column speed-up,10.95557092397163,3,,x,7
+sargability_speedup,D. Arithmetic on the column,bare-column speed-up,11.950991682518321,4,,x,7
+sargability_speedup,E. Type conversion of the column,bare-column speed-up,7.306707899128935,5,,x,7
+thrashing_read,50,Scan and sort,38.38639997411519,1,1.0,ms,7
+thrashing_read,50,Index order + row lookups,0.3218000056222081,1,2.0,ms,7
+thrashing_read,5000,Scan and sort,81.98289998108521,2,1.0,ms,7
+thrashing_read,5000,Index order + row lookups,15.9540000022389,2,2.0,ms,7
+thrashing_read,50000,Scan and sort,366.248500009533,3,1.0,ms,7
+thrashing_read,50000,Index order + row lookups,166.01610003272071,3,2.0,ms,7
+thrashing_read,286017,Scan and sort,1266.8598999734968,4,1.0,ms,7
+thrashing_read,286017,Index order + row lookups,980.691000004299,4,2.0,ms,7
+index_write_cost,No index,"load 286,017 rows",37.63590002199635,1,,ms,7
+index_write_cost,1 index (TotalPrice),"load 286,017 rows",141.4702000329271,2,,ms,7
+index_write_cost,"3 indexes (TotalPrice, OrderId, ProductId)","load 286,017 rows",1218.098799989093,3,,ms,7
+pattern_headline,6,speedup,10.95557092397163,6,1.0,"Prefix by function: wrapped vs bare column (SQLite, median of five pairs)",7
+pattern_headline,6,ci_low,9.676718394046762,6,2.0,"Prefix by function: wrapped vs bare column (SQLite, median of five pairs)",7
+pattern_headline,6,ci_high,13.432372442299236,6,3.0,"Prefix by function: wrapped vs bare column (SQLite, median of five pairs)",7

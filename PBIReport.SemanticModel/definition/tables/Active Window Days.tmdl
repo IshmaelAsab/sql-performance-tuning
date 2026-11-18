@@ -1,0 +1,16 @@
+/// What-if parameter: number of days after an order during which a household counts as active (default 365). Disconnected.
+table 'Active Window Days'
+	lineageTag: 32d208c2-4599-4ac1-8157-98b98bd68720
+
+	/// Length of the active window in days.
+	column 'Active Window Days'
+		formatString: #,##0
+		lineageTag: cd81ee52-06d8-418f-b512-d6013c656a8b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Active Window Days]
+
+	partition 'Active Window Days' = calculated
+		mode: import
+		source = SELECTCOLUMNS ( GENERATESERIES ( 30, 730, 5 ), "Active Window Days", [Value] )
+

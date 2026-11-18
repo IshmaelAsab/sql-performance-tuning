@@ -1,0 +1,14 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+or_rewrite_speedup,O1 same-column OR,SQLite,1.106103824528926,1,1,x,9
+or_rewrite_speedup,O1 same-column OR,DuckDB,0.876081079480919,1,2,x,9
+or_rewrite_speedup,O2 two-column OR,SQLite,0.9717699586136518,2,1,x,9
+or_rewrite_speedup,O2 two-column OR,DuckDB,0.6319316618497663,2,2,x,9
+or_rewrite_speedup,O3 two-column OR across a join,SQLite,0.9873286659504616,3,1,x,9
+or_rewrite_speedup,O3 two-column OR across a join,DuckDB,0.6306204744496468,3,2,x,9
+or_rewrite_speedup,O4 OR inside the join predicate,SQLite,1.1029235144513172,4,1,x,9
+or_rewrite_speedup,O4 OR inside the join predicate,DuckDB,11.955342973572272,4,2,x,9
+or_rewrite_speedup,O5 OR of two columns in a subquery,SQLite,1.02029189047072,5,1,x,9
+or_rewrite_speedup,O5 OR of two columns in a subquery,DuckDB,0.7947371497751233,5,2,x,9
+pattern_headline,9,speedup,0.9873286659504616,9,1,"Two-column OR across a join vs UNION ALL (SQLite, indexes in place)",9
+pattern_headline,9,ci_low,0.930672062654017,9,2,"Two-column OR across a join vs UNION ALL (SQLite, indexes in place)",9
+pattern_headline,9,ci_high,1.058005693598982,9,3,"Two-column OR across a join vs UNION ALL (SQLite, indexes in place)",9

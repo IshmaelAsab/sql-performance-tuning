@@ -1,0 +1,78 @@
+/// Event table for code pattern 16. One row per product and ship date with the day's maximum unit price, the running maximum before that day (cumulative MAX window) and a flag for days that set a new all-time maximum (the first ship day counts as a record).
+table 'Product Price History'
+	lineageTag: d1d828d3-048e-4988-90ec-0f05bbe49ca2
+
+	column 'Product Id'
+		isHidden
+		lineageTag: cb331911-9f03-4929-9c33-2bb77bcaf718
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Product Id]
+
+	/// Ship date of the order lines.
+	column 'Ship Date'
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 4ed9eb17-fab7-4eea-b48d-7f62e532a05b
+		isNameInferred
+		sourceColumn: [Ship Date]
+
+	/// Highest unit price of the product on that ship date.
+	column 'Max Unit Price'
+		formatString: $#,##0.00
+		lineageTag: 1d110f21-4938-4d2e-86f1-d841a64481f4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Max Unit Price]
+
+	/// Highest unit price of the product on any earlier ship date; blank on its first ship date.
+	column 'Previous Running Max Unit Price'
+		formatString: $#,##0.00
+		lineageTag: 488219b6-8d39-4fc6-befb-bb8b3cc6219f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Previous Running Max Unit Price]
+
+	/// Sequence number of the ship date within the product (1 = first).
+	column 'Ship Day No'
+		lineageTag: ca9c6cbb-e485-4171-944e-318dcc827d90
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ship Day No]
+
+	/// 1 when the day's maximum unit price exceeds every earlier day's (or it is the product's first ship date).
+	column 'Is Record Price'
+		lineageTag: 7f762409-fd5e-498a-a2ec-f964d649cd45
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Is Record Price]
+
+	partition 'Product Price History' = calculated
+		mode: import
+		source =
+				VAR _b =
+				    ADDCOLUMNS (
+				        SUMMARIZE ( 'OrderLines', 'OrderLines'[ProductId], 'OrderLines'[ShipDate] ),
+				        "@Max", CALCULATE ( MAX ( 'OrderLines'[UnitPrice] ) )
+				    )
+				VAR _w =
+				    ADDCOLUMNS (
+				        _b,
+				        "@PrevRunMax",
+				            MAXX (
+				                WINDOW ( 1, ABS, -1, REL, _b, ORDERBY ( 'OrderLines'[ShipDate], ASC ), PARTITIONBY ( 'OrderLines'[ProductId] ) ),
+				                [@Max]
+				            ),
+				        "@Rank", ROWNUMBER ( _b, ORDERBY ( 'OrderLines'[ShipDate], ASC ), PARTITIONBY ( 'OrderLines'[ProductId] ) )
+				    )
+				RETURN
+				    SELECTCOLUMNS (
+				        _w,
+				        "Product Id", 'OrderLines'[ProductId],
+				        "Ship Date", 'OrderLines'[ShipDate],
+				        "Max Unit Price", [@Max],
+				        "Previous Running Max Unit Price", [@PrevRunMax],
+				        "Ship Day No", [@Rank],
+				        "Is Record Price", IF ( [@Rank] = 1 || [@Max] > [@PrevRunMax], 1, 0 )
+				    )
+

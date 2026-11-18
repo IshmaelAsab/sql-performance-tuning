@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H3,P1 Scaling and access paths,Removing an unnecessary join and filtering before aggregation cuts work without changing the answer.,Both examples: identical results and >= 1.2x on both engines,"join example: 31.8x to 529.2x but results differ by 3,424 orders; HAVING vs WHERE: 1.17x to 3.03x with identical results",Partly supported,"The reference's claim that the join gives the same answer is false on this data: 3,424 orders have no customer record",5

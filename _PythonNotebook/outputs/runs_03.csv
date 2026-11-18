@@ -1,0 +1,211 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+3,1,access paths,First row (LIMIT 1),SQLite,10000,1,0.22039999021217227
+3,1,access paths,First row (LIMIT 1),SQLite,10000,2,0.1469000126235187
+3,1,access paths,First row (LIMIT 1),SQLite,10000,3,0.18440000712871552
+3,1,access paths,First row (LIMIT 1),SQLite,10000,4,0.19669998437166214
+3,1,access paths,First row (LIMIT 1),SQLite,10000,5,0.13800000306218863
+3,1,access paths,First row (LIMIT 1),SQLite,10000,6,0.1770000089891255
+3,1,access paths,First row (LIMIT 1),SQLite,10000,7,0.13559998478740454
+3,1,access paths,"MAX, full scan",SQLite,10000,1,0.7519999635405838
+3,1,access paths,"MAX, full scan",SQLite,10000,2,0.7855999865569174
+3,1,access paths,"MAX, full scan",SQLite,10000,3,0.8384999819099903
+3,1,access paths,"MAX, full scan",SQLite,10000,4,1.0037000174634159
+3,1,access paths,"MAX, full scan",SQLite,10000,5,1.3128999853506684
+3,1,access paths,"MAX, full scan",SQLite,10000,6,1.296199974603951
+3,1,access paths,"MAX, full scan",SQLite,10000,7,0.8493000059388578
+3,1,access paths,"MAX, index edge",SQLite,10000,1,0.13960001524537802
+3,1,access paths,"MAX, index edge",SQLite,10000,2,0.15359994722530246
+3,1,access paths,"MAX, index edge",SQLite,10000,3,0.16240001423284411
+3,1,access paths,"MAX, index edge",SQLite,10000,4,0.13429997488856316
+3,1,access paths,"MAX, index edge",SQLite,10000,5,0.13500003842636943
+3,1,access paths,"MAX, index edge",SQLite,10000,6,0.1335999695584178
+3,1,access paths,"MAX, index edge",SQLite,10000,7,0.2001000102609396
+3,1,access paths,Median row by full sort,SQLite,10000,1,6.776899972464889
+3,1,access paths,Median row by full sort,SQLite,10000,2,6.464299978688359
+3,1,access paths,Median row by full sort,SQLite,10000,3,6.439300021156669
+3,1,access paths,Median row by full sort,SQLite,10000,4,6.485200021415949
+3,1,access paths,Median row by full sort,SQLite,10000,5,6.452000001445413
+3,1,access paths,Median row by full sort,SQLite,10000,6,6.332099961582571
+3,1,access paths,Median row by full sort,SQLite,10000,7,7.193800003733486
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,1,0.7200000109151006
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,2,0.7265000022016466
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,3,0.7068000268191099
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,4,0.6936999852769077
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,5,0.6744999554939568
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,6,0.6644999957643449
+3,1,access paths,"MAX, columnar scan",DuckDB,10000,7,0.7036000024527311
+3,1,access paths,First row (LIMIT 1),SQLite,30000,1,0.19910000264644623
+3,1,access paths,First row (LIMIT 1),SQLite,30000,2,0.1917000045068562
+3,1,access paths,First row (LIMIT 1),SQLite,30000,3,0.13840000610798597
+3,1,access paths,First row (LIMIT 1),SQLite,30000,4,0.13480003690347075
+3,1,access paths,First row (LIMIT 1),SQLite,30000,5,0.1362999901175499
+3,1,access paths,First row (LIMIT 1),SQLite,30000,6,0.13509998098015785
+3,1,access paths,First row (LIMIT 1),SQLite,30000,7,0.13679999392479658
+3,1,access paths,"MAX, full scan",SQLite,30000,1,2.1522999741137028
+3,1,access paths,"MAX, full scan",SQLite,30000,2,2.057100005913526
+3,1,access paths,"MAX, full scan",SQLite,30000,3,2.123399986885488
+3,1,access paths,"MAX, full scan",SQLite,30000,4,2.0356999593786895
+3,1,access paths,"MAX, full scan",SQLite,30000,5,2.058400015812367
+3,1,access paths,"MAX, full scan",SQLite,30000,6,2.0253999973647296
+3,1,access paths,"MAX, full scan",SQLite,30000,7,2.6064999983645976
+3,1,access paths,"MAX, index edge",SQLite,30000,1,0.14240003656595945
+3,1,access paths,"MAX, index edge",SQLite,30000,2,0.1387999509461224
+3,1,access paths,"MAX, index edge",SQLite,30000,3,0.13540004147216678
+3,1,access paths,"MAX, index edge",SQLite,30000,4,0.17769995611160994
+3,1,access paths,"MAX, index edge",SQLite,30000,5,0.13599998783320189
+3,1,access paths,"MAX, index edge",SQLite,30000,6,0.13639999087899923
+3,1,access paths,"MAX, index edge",SQLite,30000,7,0.13470003614202142
+3,1,access paths,Median row by full sort,SQLite,30000,1,22.458499995991588
+3,1,access paths,Median row by full sort,SQLite,30000,2,23.09360000072047
+3,1,access paths,Median row by full sort,SQLite,30000,3,20.625900011509657
+3,1,access paths,Median row by full sort,SQLite,30000,4,22.556399984750897
+3,1,access paths,Median row by full sort,SQLite,30000,5,22.720700013451278
+3,1,access paths,Median row by full sort,SQLite,30000,6,21.892600052524358
+3,1,access paths,Median row by full sort,SQLite,30000,7,23.26099999481812
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,1,1.1674999841488898
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,2,1.0679999832063913
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,3,1.2356999795883894
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,4,0.9590000263415277
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,5,0.8443000260740519
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,6,1.0328000062145293
+3,1,access paths,"MAX, columnar scan",DuckDB,30000,7,0.9273000177927315
+3,1,access paths,First row (LIMIT 1),SQLite,100000,1,0.19910000264644623
+3,1,access paths,First row (LIMIT 1),SQLite,100000,2,0.15350000467151403
+3,1,access paths,First row (LIMIT 1),SQLite,100000,3,0.15249999705702066
+3,1,access paths,First row (LIMIT 1),SQLite,100000,4,0.16709999181330204
+3,1,access paths,First row (LIMIT 1),SQLite,100000,5,0.15360000543296337
+3,1,access paths,First row (LIMIT 1),SQLite,100000,6,0.17630000365898013
+3,1,access paths,First row (LIMIT 1),SQLite,100000,7,0.16420002793893218
+3,1,access paths,"MAX, full scan",SQLite,100000,1,7.6360999955795705
+3,1,access paths,"MAX, full scan",SQLite,100000,2,8.543199975974858
+3,1,access paths,"MAX, full scan",SQLite,100000,3,8.91169998794794
+3,1,access paths,"MAX, full scan",SQLite,100000,4,6.777099973987788
+3,1,access paths,"MAX, full scan",SQLite,100000,5,7.301600009668618
+3,1,access paths,"MAX, full scan",SQLite,100000,6,7.920200005173683
+3,1,access paths,"MAX, full scan",SQLite,100000,7,6.634099991060793
+3,1,access paths,"MAX, index edge",SQLite,100000,1,0.14479999663308263
+3,1,access paths,"MAX, index edge",SQLite,100000,2,0.13910001143813133
+3,1,access paths,"MAX, index edge",SQLite,100000,3,0.13699999544769526
+3,1,access paths,"MAX, index edge",SQLite,100000,4,0.24849997134879231
+3,1,access paths,"MAX, index edge",SQLite,100000,5,0.23860001238062978
+3,1,access paths,"MAX, index edge",SQLite,100000,6,0.152900000102818
+3,1,access paths,"MAX, index edge",SQLite,100000,7,0.13569998554885387
+3,1,access paths,Median row by full sort,SQLite,100000,1,76.7904999665916
+3,1,access paths,Median row by full sort,SQLite,100000,2,81.99809998041019
+3,1,access paths,Median row by full sort,SQLite,100000,3,83.85180000914261
+3,1,access paths,Median row by full sort,SQLite,100000,4,79.57479998003691
+3,1,access paths,Median row by full sort,SQLite,100000,5,81.37029997305945
+3,1,access paths,Median row by full sort,SQLite,100000,6,80.70369996130466
+3,1,access paths,Median row by full sort,SQLite,100000,7,81.69289998477325
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,1,1.9599000224843621
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,2,1.7974000074900687
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,3,1.3260000268928707
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,4,1.3796999701298773
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,5,1.375499996356666
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,6,1.4472000184468925
+3,1,access paths,"MAX, columnar scan",DuckDB,100000,7,1.3050000416114926
+3,1,access paths,First row (LIMIT 1),SQLite,300000,1,0.15759997768327594
+3,1,access paths,First row (LIMIT 1),SQLite,300000,2,0.14140002895146608
+3,1,access paths,First row (LIMIT 1),SQLite,300000,3,0.1395999570377171
+3,1,access paths,First row (LIMIT 1),SQLite,300000,4,0.13589998707175255
+3,1,access paths,First row (LIMIT 1),SQLite,300000,5,0.13719999697059393
+3,1,access paths,First row (LIMIT 1),SQLite,300000,6,0.13619998935610056
+3,1,access paths,First row (LIMIT 1),SQLite,300000,7,0.13810000382363796
+3,1,access paths,"MAX, full scan",SQLite,300000,1,27.60799997486174
+3,1,access paths,"MAX, full scan",SQLite,300000,2,22.58240000810474
+3,1,access paths,"MAX, full scan",SQLite,300000,3,25.19770001526922
+3,1,access paths,"MAX, full scan",SQLite,300000,4,23.45249999780208
+3,1,access paths,"MAX, full scan",SQLite,300000,5,24.45530000841245
+3,1,access paths,"MAX, full scan",SQLite,300000,6,23.934900003951043
+3,1,access paths,"MAX, full scan",SQLite,300000,7,24.631300009787083
+3,1,access paths,"MAX, index edge",SQLite,300000,1,0.1428000396117568
+3,1,access paths,"MAX, index edge",SQLite,300000,2,0.15129998791962862
+3,1,access paths,"MAX, index edge",SQLite,300000,3,0.14240003656595945
+3,1,access paths,"MAX, index edge",SQLite,300000,4,0.13729999773204327
+3,1,access paths,"MAX, index edge",SQLite,300000,5,0.13589998707175255
+3,1,access paths,"MAX, index edge",SQLite,300000,6,0.1351999817416072
+3,1,access paths,"MAX, index edge",SQLite,300000,7,0.13489997945725918
+3,1,access paths,Median row by full sort,SQLite,300000,1,253.822400001809
+3,1,access paths,Median row by full sort,SQLite,300000,2,259.5390999922529
+3,1,access paths,Median row by full sort,SQLite,300000,3,251.46220001624897
+3,1,access paths,Median row by full sort,SQLite,300000,4,254.3117999448441
+3,1,access paths,Median row by full sort,SQLite,300000,5,248.17840004106984
+3,1,access paths,Median row by full sort,SQLite,300000,6,259.997499990277
+3,1,access paths,Median row by full sort,SQLite,300000,7,250.92220003716648
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,1,1.8013000371865928
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,2,1.7642999882809818
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,3,1.8836000235751271
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,4,1.8233999726362526
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,5,2.075799973681569
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,6,1.9025999936275184
+3,1,access paths,"MAX, columnar scan",DuckDB,300000,7,1.9574000034481287
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,1,0.14780001947656274
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,2,0.13810000382363796
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,3,0.1357999863103032
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,4,0.17390004359185696
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,5,0.1355000422336161
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,6,0.13539998326450586
+3,1,access paths,First row (LIMIT 1),SQLite,1000000,7,0.1343999756500125
+3,1,access paths,"MAX, full scan",SQLite,1000000,1,75.29730000533164
+3,1,access paths,"MAX, full scan",SQLite,1000000,2,76.93949999520555
+3,1,access paths,"MAX, full scan",SQLite,1000000,3,76.79229998029768
+3,1,access paths,"MAX, full scan",SQLite,1000000,4,78.93560000229627
+3,1,access paths,"MAX, full scan",SQLite,1000000,5,79.13880003616214
+3,1,access paths,"MAX, full scan",SQLite,1000000,6,78.93990003503859
+3,1,access paths,"MAX, full scan",SQLite,1000000,7,80.15160000650212
+3,1,access paths,"MAX, index edge",SQLite,1000000,1,0.1449999981559813
+3,1,access paths,"MAX, index edge",SQLite,1000000,2,0.14079996617510915
+3,1,access paths,"MAX, index edge",SQLite,1000000,3,0.13970001600682735
+3,1,access paths,"MAX, index edge",SQLite,1000000,4,0.2174999681301415
+3,1,access paths,"MAX, index edge",SQLite,1000000,5,0.2501000417396426
+3,1,access paths,"MAX, index edge",SQLite,1000000,6,0.16240001423284411
+3,1,access paths,"MAX, index edge",SQLite,1000000,7,0.14000001829117537
+3,1,access paths,Median row by full sort,SQLite,1000000,1,912.4577000038698
+3,1,access paths,Median row by full sort,SQLite,1000000,2,913.605900015682
+3,1,access paths,Median row by full sort,SQLite,1000000,3,962.8246999927796
+3,1,access paths,Median row by full sort,SQLite,1000000,4,921.6735999798402
+3,1,access paths,Median row by full sort,SQLite,1000000,5,961.7782999994233
+3,1,access paths,Median row by full sort,SQLite,1000000,6,965.8859000192024
+3,1,access paths,Median row by full sort,SQLite,1000000,7,954.4703999999911
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,1,3.56330000795424
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,2,3.617700014729053
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,3,3.5433999728411436
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,4,3.538799996022135
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,5,4.626600013580173
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,6,3.590299980714917
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000,7,3.57220001751557
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,1,0.15899998834356666
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,2,0.17750001279637218
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,3,0.15269999857991934
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,4,0.1468999544158578
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,5,0.1537000061944127
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,6,0.14870002632960677
+3,1,access paths,First row (LIMIT 1),SQLite,3000000,7,0.14560000272467732
+3,1,access paths,"MAX, full scan",SQLite,3000000,1,244.11219998728484
+3,1,access paths,"MAX, full scan",SQLite,3000000,2,237.86590003874153
+3,1,access paths,"MAX, full scan",SQLite,3000000,3,240.156699961517
+3,1,access paths,"MAX, full scan",SQLite,3000000,4,303.8370999856852
+3,1,access paths,"MAX, full scan",SQLite,3000000,5,254.25369996810332
+3,1,access paths,"MAX, full scan",SQLite,3000000,6,238.92510001314804
+3,1,access paths,"MAX, full scan",SQLite,3000000,7,239.01769996155053
+3,1,access paths,"MAX, index edge",SQLite,3000000,1,0.14410004951059818
+3,1,access paths,"MAX, index edge",SQLite,3000000,2,0.1778000150807202
+3,1,access paths,"MAX, index edge",SQLite,3000000,3,0.13699999544769526
+3,1,access paths,"MAX, index edge",SQLite,3000000,4,0.13639999087899923
+3,1,access paths,"MAX, index edge",SQLite,3000000,5,0.13920001219958067
+3,1,access paths,"MAX, index edge",SQLite,3000000,6,0.1365999924018979
+3,1,access paths,"MAX, index edge",SQLite,3000000,7,0.15769997844472528
+3,1,access paths,Median row by full sort,SQLite,3000000,1,2942.7765000145882
+3,1,access paths,Median row by full sort,SQLite,3000000,2,2994.1250000265427
+3,1,access paths,Median row by full sort,SQLite,3000000,3,2930.4250000277534
+3,1,access paths,Median row by full sort,SQLite,3000000,4,3228.4476999775507
+3,1,access paths,Median row by full sort,SQLite,3000000,5,2945.909100002609
+3,1,access paths,Median row by full sort,SQLite,3000000,6,2945.053600007668
+3,1,access paths,Median row by full sort,SQLite,3000000,7,3303.5557999974117
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,1,10.157999990042299
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,2,9.29110002471134
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,3,9.333699999842793
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,4,9.332899993751198
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,5,9.297600015997887
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,6,9.072799992281944
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000,7,10.450399946421385

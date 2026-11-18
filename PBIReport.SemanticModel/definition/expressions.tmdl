@@ -1,0 +1,4 @@
+/// Folder holding the CSV files exported by the Python notebooks (notebook 14). Must end with a backslash.
+expression 'Python Outputs Folder' = "C:\Users\hp\Projects\sql-performance-tuning\_PythonNotebook\outputs\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: a961bb3c-5bec-4055-8f14-627fe8c43ac4
+

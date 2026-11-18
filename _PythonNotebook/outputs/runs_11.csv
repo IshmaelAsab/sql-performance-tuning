@@ -1,0 +1,57 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+11,13,ZIP share of state population,Join to derived totals,SQLite,,1,60.10250002145767
+11,13,ZIP share of state population,Join to derived totals,SQLite,,2,60.03749999217689
+11,13,ZIP share of state population,Join to derived totals,SQLite,,3,61.07329996302724
+11,13,ZIP share of state population,Join to derived totals,SQLite,,4,62.020700017455965
+11,13,ZIP share of state population,Join to derived totals,SQLite,,5,65.44790003681555
+11,13,ZIP share of state population,Join to derived totals,SQLite,,6,59.29350003134459
+11,13,ZIP share of state population,Join to derived totals,SQLite,,7,57.718000025488436
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,1,116.07589997584
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,2,72.8631000383757
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,3,69.25510003929958
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,4,70.63620002008975
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,5,72.6942999754101
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,6,71.21149997692555
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,7,74.90020000841469
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,1,27.00090000871569
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,2,27.694699994754046
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,3,26.835899974685162
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,4,27.52830000827089
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,5,26.96350001497194
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,6,27.823899989016354
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,7,26.18729998357594
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,1,27.507100021466613
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,2,26.648600003682077
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,3,27.29880000697449
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,4,25.234400003682822
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,5,25.691700051538646
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,6,25.619500025641173
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,7,25.601700006518513
+11,13,Order line share of order total,Join to derived totals,SQLite,,1,705.4586999583989
+11,13,Order line share of order total,Join to derived totals,SQLite,,2,724.8844999703579
+11,13,Order line share of order total,Join to derived totals,SQLite,,3,722.6335000013933
+11,13,Order line share of order total,Join to derived totals,SQLite,,4,704.2542000417598
+11,13,Order line share of order total,Join to derived totals,SQLite,,5,696.2557000224479
+11,13,Order line share of order total,Join to derived totals,SQLite,,6,699.0436000050977
+11,13,Order line share of order total,Join to derived totals,SQLite,,7,696.2537000072189
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,1,681.5878999768756
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,2,716.5532999788411
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,3,726.7722999677062
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,4,1046.9702999689616
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,5,805.6639999849722
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,6,679.810399946291
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,7,699.3904000264592
+11,13,Order line share of order total,Join to derived totals,DuckDB,,1,209.10849998472258
+11,13,Order line share of order total,Join to derived totals,DuckDB,,2,216.94319997914135
+11,13,Order line share of order total,Join to derived totals,DuckDB,,3,215.23380000144243
+11,13,Order line share of order total,Join to derived totals,DuckDB,,4,240.76930002775043
+11,13,Order line share of order total,Join to derived totals,DuckDB,,5,206.598499964457
+11,13,Order line share of order total,Join to derived totals,DuckDB,,6,210.79549996647984
+11,13,Order line share of order total,Join to derived totals,DuckDB,,7,202.15949998237193
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,1,233.38430002331734
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,2,220.86220001801848
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,3,215.44080000603572
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,4,191.2280999822542
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,5,201.24680001754314
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,6,225.18680000212044
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,7,214.8777000256814

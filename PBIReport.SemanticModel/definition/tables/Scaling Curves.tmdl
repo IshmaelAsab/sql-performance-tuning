@@ -1,0 +1,63 @@
+/// Median runtime by access path and table size (code pattern 1), with the fitted log-log scaling exponent and its 95% interval. Source: scaling_curves.csv.
+table 'Scaling Curves'
+
+	/// How the engine reached the data: full scan, index edge, sort, first row, columnar scan.
+	column 'Access Path'
+		dataType: string
+		sourceColumn: Access Path
+		sortByColumn: 'Access Path Sort'
+
+	column 'Access Path Sort'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Access Path Sort
+
+	/// Rows in the replicated OrderLines table.
+	column 'Rows in Table'
+		dataType: int64
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Rows in Table
+
+	column 'Median ms'
+		dataType: double
+		isHidden
+		formatString: #,##0.000
+		summarizeBy: none
+		sourceColumn: Median ms
+
+	column 'Scaling Exponent'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Scaling Exponent
+
+	column 'Exponent CI Low'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Exponent CI Low
+
+	column 'Exponent CI High'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Exponent CI High
+
+	partition 'Scaling Curves' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Python Outputs Folder" & "scaling_curves.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"access_path", "access_path_sort", "n_rows", "median_ms", "scaling_exponent", "exponent_ci_low", "exponent_ci_high"}),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"access_path_sort", Int64.Type}, {"n_rows", Int64.Type}, {"median_ms", type number}, {"scaling_exponent", type number}, {"exponent_ci_low", type number}, {"exponent_ci_high", type number}, {"access_path", type text}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"access_path", "Access Path"}, {"access_path_sort", "Access Path Sort"}, {"n_rows", "Rows in Table"}, {"median_ms", "Median ms"}, {"scaling_exponent", "Scaling Exponent"}, {"exponent_ci_low", "Exponent CI Low"}, {"exponent_ci_high", "Exponent CI High"}})
+				in
+				    Renamed
+

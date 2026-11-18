@@ -1,0 +1,201 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+12,14,"active subscribers, 7 days",Calendar method (one count per day),SQLite,5068035.0,1,5505.147299962118
+12,14,"active subscribers, 7 days",Calendar method (one count per day),SQLite,5068035.0,2,6880.5931999813765
+12,14,"active subscribers, 7 days",Calendar method (one count per day),SQLite,5068035.0,3,5724.9068999662995
+12,14,"active subscribers, 7 days",Event method (as printed),SQLite,5068035.0,1,13206.009299959987
+12,14,"active subscribers, 7 days",Event method (as printed),SQLite,5068035.0,2,13859.93860004237
+12,14,"active subscribers, 7 days",Event method (as printed),SQLite,5068035.0,3,14934.015200007707
+12,14,"active subscribers, 7 days",Event method (valid dates only),SQLite,5068035.0,1,11414.82880001422
+12,14,"active subscribers, 7 days",Event method (valid dates only),SQLite,5068035.0,2,11136.590800015256
+12,14,"active subscribers, 7 days",Event method (valid dates only),SQLite,5068035.0,3,11930.616300029214
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,1,0.5901000113226473
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,2,0.43779995758086443
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,3,0.4803999909199774
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,4,0.44030003482475877
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,5,0.44869998237118125
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,6,0.4493999877013266
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,7,0.42779999785125256
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,1,1098.8475999911316
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,2,1044.640700041782
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,3,1052.7131000417285
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,4,1029.5801000320353
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,5,1069.1530000185594
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,6,1039.1781000071205
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,7,1041.504500026349
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,1,155.4945000098087
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,2,137.7030999865383
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,3,137.10120000177994
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,4,152.15249999891967
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,5,163.8064999715425
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,6,151.1666000005789
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,7,144.02980002341792
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,1,315.79039996722713
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,2,320.840300002601
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,3,315.8500000135973
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,4,327.8543999767862
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,5,324.60739999078214
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,6,323.5395000083372
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,7,320.46210003318265
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,1,0.632000039331615
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,2,0.5884999991394579
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,3,0.6413999944925308
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,4,0.651800015475601
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,5,0.5848999717272818
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,6,0.6178999901749194
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,7,0.595899997279048
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,1,2526.4219000237063
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,2,2302.138199971523
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,3,2344.252199982293
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,4,2318.9214000012726
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,5,2329.790000047069
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,6,2532.907599990722
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,7,2400.619000021834
+12,14,"active subscribers, 3 days",Event method (valid dates only),SQLite,5068035.0,1,11127.090800029691
+12,14,"active subscribers, 3 days",Event method (valid dates only),SQLite,5068035.0,2,12165.1370000327
+12,14,"active subscribers, 3 days",Event method (valid dates only),SQLite,5068035.0,3,11046.635800041258
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,1,660.085000039544
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,2,659.7303000162356
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,3,658.7523000198416
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,4,723.6680999631062
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,5,677.6161000016145
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,6,678.6962999613024
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,7,680.2468000096269
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,1,315.6746000167914
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,2,306.09929998172447
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,3,315.46030001481995
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,4,323.01380002172664
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,5,308.4122000145726
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,6,310.01660000765696
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,7,323.4997999970801
+12,14,"active subscribers, 14 days",Calendar method (one count per day),SQLite,5068035.0,1,10472.970699949656
+12,14,"active subscribers, 14 days",Calendar method (one count per day),SQLite,5068035.0,2,10561.837500019465
+12,14,"active subscribers, 14 days",Calendar method (one count per day),SQLite,5068035.0,3,12141.459800011944
+12,14,"active subscribers, 14 days",Event method (valid dates only),SQLite,5068035.0,1,12153.822800028138
+12,14,"active subscribers, 14 days",Event method (valid dates only),SQLite,5068035.0,2,13196.086700016167
+12,14,"active subscribers, 14 days",Event method (valid dates only),SQLite,5068035.0,3,12993.616499996278
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,1,1714.5475000143051
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,2,1826.0510999825783
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,3,1910.935399995651
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,4,2986.709399963729
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,5,3857.934599975124
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,6,3588.7829000130296
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,7,2549.6377000235952
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,1,466.89590002642944
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,2,446.9985999749042
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,3,500.2416999777779
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,4,487.64179996214807
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,5,523.160699987784
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,6,443.3677000342868
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,7,461.47790004033595
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,1,149.40569997997954
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,2,165.80959997372702
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,3,156.3000999740325
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,4,152.15929999249056
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,5,143.56140000745654
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,6,142.17310003004968
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,7,148.0172000010498
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,1,1647.2188999759965
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,2,1327.4255999713205
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,3,1364.3527000094764
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,4,1307.9084000200965
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,5,1300.5431999918073
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,6,1319.5458999834955
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,7,1368.8573999679647
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,1,1354.8723999992944
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,2,1427.7415999677032
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,3,1588.5492999805138
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,4,2106.696099974215
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,5,2996.1282999720424
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,6,3109.7423000028357
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,7,2528.489799995441
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,1,525.0991000211798
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,2,633.834200038109
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,3,590.5064000398852
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,4,566.3817000458948
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,5,534.9205000093207
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,6,636.3858999684453
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,7,629.9396000104025
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,1,109.55390002345666
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,2,112.09489998873323
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,3,112.41860000882298
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,4,118.57670004246756
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,5,135.3186999913305
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,6,128.75910004368052
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,7,129.07379999523982
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,1,111.31270002806559
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,2,94.22289999201894
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,3,94.16769997915253
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,4,100.58139998000115
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,5,107.43739997269586
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,6,109.46969996439293
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,7,103.35930000292137
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,1,107.54729999462143
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,2,96.33429994573817
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,3,96.86300001339987
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,4,109.03640004107729
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,5,99.36699998797849
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,6,97.37350000068545
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,7,116.2932000006549
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,1,15.632800001185387
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,2,14.857999980449677
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,3,16.42830000491813
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,4,23.89980002772063
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,5,15.461500035598874
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,6,15.239300031680614
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,7,15.616399992723018
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,1,1274.7999000130221
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,2,1240.4698999598622
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,3,1287.1149000129662
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,4,908.2944000256248
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,5,741.2811000249349
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,6,740.997500019148
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,7,734.8545999848284
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,1,1254.2034999933094
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,2,1258.2184000057168
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,3,1239.5867999875918
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,4,1229.0937000070699
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,5,1281.6834000404924
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,6,1211.4612000295892
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,7,1234.1741000418551
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,1,1208.467299991753
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,2,1214.9143000133336
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,3,1245.7066999631934
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,4,1225.1600000308827
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,5,1224.2194000282325
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,6,1219.515800010413
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,7,1228.4146000165492
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,1,377.99240002641454
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,2,381.5547000267543
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,3,387.67269998788834
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,4,376.60840002354234
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,5,377.25740001769736
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,6,389.11689998349175
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,7,386.2156000104733
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,1,132.17810000060126
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,2,136.21639995835721
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,3,133.42610001564026
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,4,131.0687999939546
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,5,133.23109998600557
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,6,146.0296999430284
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,7,129.17229998856783
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,1,92.44290000060573
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,2,92.73319999920204
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,3,81.66609995532781
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,4,89.52219999628142
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,5,83.3312000031583
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,6,92.62139996280894
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,7,81.9095999468118
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,1,83.11870001489297
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,2,66.76070002140477
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,3,72.48799997614697
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,4,79.72530002007261
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,5,92.55100000882521
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,6,92.21169998636469
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,7,94.22919998178259
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,1,32.596000004559755
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,2,28.68689998285845
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,3,26.99779998511076
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,4,29.304899973794818
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,5,31.25010000076145
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,6,30.6099999579601
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,7,31.5905999741517

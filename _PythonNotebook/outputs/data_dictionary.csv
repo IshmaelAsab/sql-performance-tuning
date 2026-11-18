@@ -1,0 +1,101 @@
+table,table_description,column,type,rows,non_null,distinct
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),OrderId,BIGINT,192983,192983,192983
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),CustomerId,BIGINT,192983,192983,189560
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),CampaignId,BIGINT,192983,192983,239
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),OrderDate,DATE,192983,192983,2541
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),City,VARCHAR,192983,192983,12825
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),State,VARCHAR,192983,192983,92
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),ZipCode,VARCHAR,192983,192983,15596
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),PaymentType,VARCHAR,192983,192983,6
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),TotalPrice,"DECIMAL(19,4)",192983,192983,7653
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),NumOrderLines,BIGINT,192983,192983,41
+Orders,One row per order (4 Oct 2009 to 20 Sep 2016),NumUnits,BIGINT,192983,192983,142
+OrderLines,One row per order line,OrderLineId,BIGINT,286017,286017,286017
+OrderLines,One row per order line,OrderId,BIGINT,286017,286017,192983
+OrderLines,One row per order line,ProductId,BIGINT,286017,286017,4040
+OrderLines,One row per order line,ShipDate,DATE,286017,286017,1887
+OrderLines,One row per order line,BillDate,DATE,286017,286017,1901
+OrderLines,One row per order line,UnitPrice,"DECIMAL(19,4)",286017,286017,3194
+OrderLines,One row per order line,NumUnits,BIGINT,286017,286017,158
+OrderLines,One row per order line,TotalPrice,"DECIMAL(19,4)",286017,286017,4082
+Customers,"One row per customer, with household",CustomerId,BIGINT,189559,189559,189559
+Customers,"One row per customer, with household",HouseholdId,BIGINT,189559,189559,156258
+Customers,"One row per customer, with household",Gender,VARCHAR,189559,189559,3
+Customers,"One row per customer, with household",FirstName,VARCHAR,189559,189559,10146
+Products,One row per product,ProductId,BIGINT,4040,4040,4040
+Products,One row per product,Name,VARCHAR,4040,4040,1
+Products,One row per product,GroupCode,VARCHAR,4040,4040,9
+Products,One row per product,GroupName,VARCHAR,4040,4040,9
+Products,One row per product,IsInStock,VARCHAR,4040,4040,2
+Products,One row per product,FullPrice,"DECIMAL(19,4)",4040,4040,305
+Campaigns,One row per marketing campaign,CampaignId,BIGINT,239,239,239
+Campaigns,One row per marketing campaign,CampaignName,VARCHAR,239,239,1
+Campaigns,One row per marketing campaign,Channel,VARCHAR,239,239,13
+Campaigns,One row per marketing campaign,Discount,BIGINT,239,239,10
+Campaigns,One row per marketing campaign,FreeShppingFlag,VARCHAR,239,239,2
+Subscribers,"One row per subscriber with start, stop and stop type",SubscriberId,BIGINT,5068035,5068035,5068035
+Subscribers,"One row per subscriber with start, stop and stop type",RatePlan,VARCHAR,5068035,5068035,3
+Subscribers,"One row per subscriber with start, stop and stop type",MonthlyFee,DOUBLE,5068035,5068035,51
+Subscribers,"One row per subscriber with start, stop and stop type",Market,VARCHAR,5068035,5068035,3
+Subscribers,"One row per subscriber with start, stop and stop type",Channel,VARCHAR,5068035,5068035,4
+Subscribers,"One row per subscriber with start, stop and stop type",StartDate,DATE,5068035,5067854,6095
+Subscribers,"One row per subscriber with start, stop and stop type",StopDate,DATE,5068035,2677076,1093
+Subscribers,"One row per subscriber with start, stop and stop type",StopType,VARCHAR,5068035,2677076,3
+Subscribers,"One row per subscriber with start, stop and stop type",Tenure,BIGINT,5068035,5067891,6129
+Subscribers,"One row per subscriber with start, stop and stop type",IsActive,BIGINT,5068035,5068035,2
+Calendar,One row per day 1950-2050 with holiday attributes,Date,DATE,36890,36890,36890
+Calendar,One row per day 1950-2050 with holiday attributes,ISO,VARCHAR,36890,36890,36890
+Calendar,One row per day 1950-2050 with holiday attributes,datenum,BIGINT,36890,36890,36890
+Calendar,One row per day 1950-2050 with holiday attributes,DOW,VARCHAR,36890,36890,7
+Calendar,One row per day 1950-2050 with holiday attributes,DOWint,BIGINT,36890,36890,7
+Calendar,One row per day 1950-2050 with holiday attributes,Year,BIGINT,36890,36890,101
+Calendar,One row per day 1950-2050 with holiday attributes,Month,BIGINT,36890,36890,12
+Calendar,One row per day 1950-2050 with holiday attributes,DOM,BIGINT,36890,36890,31
+Calendar,One row per day 1950-2050 with holiday attributes,MonthAbbr,VARCHAR,36890,36890,12
+Calendar,One row per day 1950-2050 with holiday attributes,DOY,BIGINT,36890,36890,366
+Calendar,One row per day 1950-2050 with holiday attributes,Mondays,BIGINT,36890,36890,5271
+Calendar,One row per day 1950-2050 with holiday attributes,Tuesdays,BIGINT,36890,36890,5271
+Calendar,One row per day 1950-2050 with holiday attributes,Wednesdays,BIGINT,36890,36890,5271
+Calendar,One row per day 1950-2050 with holiday attributes,Thursdays,BIGINT,36890,36890,5271
+Calendar,One row per day 1950-2050 with holiday attributes,Fridays,BIGINT,36890,36890,5271
+Calendar,One row per day 1950-2050 with holiday attributes,Saturdays,BIGINT,36890,36890,5270
+Calendar,One row per day 1950-2050 with holiday attributes,Sundays,BIGINT,36890,36890,5271
+Calendar,One row per day 1950-2050 with holiday attributes,NumHolidays,BIGINT,36890,36890,4
+Calendar,One row per day 1950-2050 with holiday attributes,HolidayName,VARCHAR,36890,3734,39
+Calendar,One row per day 1950-2050 with holiday attributes,HolidayType,VARCHAR,36890,3683,7
+Calendar,One row per day 1950-2050 with holiday attributes,hol_National,VARCHAR,36890,909,9
+Calendar,One row per day 1950-2050 with holiday attributes,hol_Minor,VARCHAR,36890,960,10
+Calendar,One row per day 1950-2050 with holiday attributes,hol_Christian,VARCHAR,36890,303,3
+Calendar,One row per day 1950-2050 with holiday attributes,hol_Jewish,VARCHAR,36890,808,8
+Calendar,One row per day 1950-2050 with holiday attributes,hol_Muslim,VARCHAR,36890,208,2
+Calendar,One row per day 1950-2050 with holiday attributes,hol_Chinese,VARCHAR,36890,101,1
+Calendar,One row per day 1950-2050 with holiday attributes,hol_Other,VARCHAR,36890,606,6
+ZipCensus,One row per census ZIP code area (13 columns kept),state,VARCHAR,32989,32989,51
+ZipCensus,One row per census ZIP code area (13 columns kept),zcta5,VARCHAR,32989,32989,32989
+ZipCensus,One row per census ZIP code area (13 columns kept),ZIPName,VARCHAR,32989,32845,27772
+ZipCensus,One row per census ZIP code area (13 columns kept),County,VARCHAR,32989,32845,3136
+ZipCensus,One row per census ZIP code area (13 columns kept),Stab,VARCHAR,32989,32989,51
+ZipCensus,One row per census ZIP code area (13 columns kept),Latitude,DOUBLE,32989,32989,32960
+ZipCensus,One row per census ZIP code area (13 columns kept),Longitude,DOUBLE,32989,32989,32975
+ZipCensus,One row per census ZIP code area (13 columns kept),LandSQMI,DOUBLE,32989,32989,14471
+ZipCensus,One row per census ZIP code area (13 columns kept),TotPop,BIGINT,32989,32989,15297
+ZipCensus,One row per census ZIP code area (13 columns kept),TotHHs,BIGINT,32989,32989,10330
+ZipCensus,One row per census ZIP code area (13 columns kept),MedianAge,DOUBLE,32989,32591,676
+ZipCensus,One row per census ZIP code area (13 columns kept),MedianHHInc,"DECIMAL(19,4)",32989,32989,19935
+ZipCensus,One row per census ZIP code area (13 columns kept),MedianFamInc,"DECIMAL(19,4)",32989,32989,19403
+HouseholdActivity,"Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",HouseholdId,BIGINT,187468,187468,156258
+HouseholdActivity,"Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",OrderDate,DATE,187468,187468,2541
+HouseholdActivity,"Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",PrevOrderDate,DATE,187468,31210,2464
+HouseholdActivity,"Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",NextOrderDate,DATE,187468,31210,2448
+HouseholdActivity,"Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",IsEntry,INTEGER,187468,187468,2
+HouseholdActivity,"Event table (pattern 15): household x order date, previous/next order, entry flag, exit date",ExitDate,DATE,187468,167519,2541
+ProductPriceHistory,"Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",ProductId,BIGINT,86422,86422,4040
+ProductPriceHistory,"Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",ShipDate,DATE,86422,86422,1887
+ProductPriceHistory,"Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",MaxUnitPrice,"DECIMAL(19,4)",86422,86422,2092
+ProductPriceHistory,"Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",PrevRunningMax,"DECIMAL(19,4)",86422,82382,457
+ProductPriceHistory,"Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",ShipDayNo,BIGINT,86422,86422,663
+ProductPriceHistory,"Event table (pattern 16): product x ship date, daily and running maximum unit price, record flag",IsRecordPrice,INTEGER,86422,86422,2
+SubscriberEvents,"Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",Date,DATE,6095,6095,6095
+SubscriberEvents,"Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",Starts,DOUBLE,6095,6095,2109
+SubscriberEvents,"Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",Stops,DOUBLE,6095,6095,949
+SubscriberEvents,"Event table (pattern 14): daily starts, stops and active subscribers (valid dates only)",Active,DOUBLE,6095,6095,6094

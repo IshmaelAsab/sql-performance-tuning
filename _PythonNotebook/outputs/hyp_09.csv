@@ -1,0 +1,2 @@
+id,pillar,statement,decision_rule,statistic,verdict,evidence,notebook
+H7,P3 Query rewrites and correctness,Multi-column OR conditions are slower than UNION ALL or split-join rewrites.,Four multi-column OR cases on SQLite with indexes: every rewrite same rows and >= 2x faster,"SQLite, indexes in place: O2 0.97x; O3 0.99x; O4 1.10x; O5 1.02x",Rejected,Same-column OR vs UNION ALL: 1.11x; rewrites at least 2x faster with identical rows: 0 of 4,9

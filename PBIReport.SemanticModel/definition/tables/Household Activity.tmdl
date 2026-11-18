@@ -1,0 +1,81 @@
+/// Event table for code pattern 15. One row per household and order date, with the previous and next order date (LAG / LEAD), an entry flag (household becomes active) and the exit date (first day the household is no longer active, 366 days after its last order in an active spell). Orders without a customer record are excluded.
+table 'Household Activity'
+	lineageTag: b3a360bf-15b1-4401-88aa-03fd575d958c
+
+	/// Household identifier from Customers.
+	column 'Household Id'
+		lineageTag: 94827464-222e-4c3f-9ce3-1ae4ac606a6b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Household Id]
+
+	/// A date on which the household placed at least one order.
+	column 'Order Date'
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 6b0aa739-a3df-48ba-8036-060ee87d676e
+		isNameInferred
+		sourceColumn: [Order Date]
+
+	/// The household's previous order date (LAG), blank for its first.
+	column 'Previous Order Date'
+		formatString: dd mmm yyyy
+		lineageTag: 75e66acd-5589-4458-8686-65b20ff8219f
+		isNameInferred
+		sourceColumn: [Previous Order Date]
+
+	/// The household's next order date (LEAD), blank for its last.
+	column 'Next Order Date'
+		formatString: dd mmm yyyy
+		lineageTag: 63494002-038b-4fdb-9480-fe2306752b75
+		isNameInferred
+		sourceColumn: [Next Order Date]
+
+	/// 1 when this order starts an active spell: no earlier order, or the previous order was more than 365 days before.
+	column 'Is Entry'
+		lineageTag: 809eed4d-bef5-4951-834a-963d0a96c625
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Is Entry]
+
+	/// First day the household is no longer active (order date + 366) when no further order follows within 365 days; otherwise blank.
+	column 'Exit Date'
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 3d20ae4f-ff43-47a5-ba05-bfb166429cd9
+		isNameInferred
+		sourceColumn: [Exit Date]
+
+	partition 'Household Activity' = calculated
+		mode: import
+		source =
+				VAR _b =
+				    FILTER (
+				        SUMMARIZE ( 'Orders', 'Customers'[HouseholdId], 'Orders'[OrderDate] ),
+				        NOT ISBLANK ( 'Customers'[HouseholdId] )
+				    )
+				VAR _w =
+				    ADDCOLUMNS (
+				        _b,
+				        "@Prev",
+				            SELECTCOLUMNS (
+				                OFFSET ( -1, _b, ORDERBY ( 'Orders'[OrderDate], ASC ), PARTITIONBY ( 'Customers'[HouseholdId] ) ),
+				                'Orders'[OrderDate]
+				            ),
+				        "@Next",
+				            SELECTCOLUMNS (
+				                OFFSET ( 1, _b, ORDERBY ( 'Orders'[OrderDate], ASC ), PARTITIONBY ( 'Customers'[HouseholdId] ) ),
+				                'Orders'[OrderDate]
+				            )
+				    )
+				RETURN
+				    SELECTCOLUMNS (
+				        _w,
+				        "Household Id", 'Customers'[HouseholdId],
+				        "Order Date", 'Orders'[OrderDate],
+				        "Previous Order Date", [@Prev],
+				        "Next Order Date", [@Next],
+				        "Is Entry", IF ( ISBLANK ( [@Prev] ) || [@Prev] + 365 < 'Orders'[OrderDate], 1, 0 ),
+				        "Exit Date", IF ( ISBLANK ( [@Next] ) || [@Next] - 365 > 'Orders'[OrderDate], 'Orders'[OrderDate] + 366 )
+				    )
+

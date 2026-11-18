@@ -1,0 +1,155 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+9,9,O1 same-column OR,OR,SQLite,,1,275.2332999953069
+9,9,O1 same-column OR,OR,SQLite,,2,275.9723999770358
+9,9,O1 same-column OR,OR,SQLite,,3,273.45570002216846
+9,9,O1 same-column OR,OR,SQLite,,4,272.68489997368306
+9,9,O1 same-column OR,OR,SQLite,,5,265.95269999234006
+9,9,O1 same-column OR,OR,SQLite,,6,270.7727000233717
+9,9,O1 same-column OR,OR,SQLite,,7,267.59879995370284
+9,9,O1 same-column OR,IN list,SQLite,,1,312.86470004124567
+9,9,O1 same-column OR,IN list,SQLite,,2,263.35139997536317
+9,9,O1 same-column OR,IN list,SQLite,,3,265.3116000001319
+9,9,O1 same-column OR,IN list,SQLite,,4,255.10140002006665
+9,9,O1 same-column OR,IN list,SQLite,,5,258.7381000048481
+9,9,O1 same-column OR,IN list,SQLite,,6,258.5485000163317
+9,9,O1 same-column OR,IN list,SQLite,,7,257.2412999579683
+9,9,O1 same-column OR,UNION ALL,SQLite,,1,246.52739998418838
+9,9,O1 same-column OR,UNION ALL,SQLite,,2,251.04660005308688
+9,9,O1 same-column OR,UNION ALL,SQLite,,3,246.46620004205033
+9,9,O1 same-column OR,UNION ALL,SQLite,,4,252.43110000155866
+9,9,O1 same-column OR,UNION ALL,SQLite,,5,241.51459999848157
+9,9,O1 same-column OR,UNION ALL,SQLite,,6,245.9169000503607
+9,9,O1 same-column OR,UNION ALL,SQLite,,7,249.12230001064017
+9,9,O1 same-column OR,OR,DuckDB,,1,301.93599994527176
+9,9,O1 same-column OR,OR,DuckDB,,2,299.4693999644369
+9,9,O1 same-column OR,OR,DuckDB,,3,304.7720000031404
+9,9,O1 same-column OR,OR,DuckDB,,4,299.4139000074938
+9,9,O1 same-column OR,OR,DuckDB,,5,301.04400002164766
+9,9,O1 same-column OR,OR,DuckDB,,6,306.9740000064485
+9,9,O1 same-column OR,OR,DuckDB,,7,304.3914999580011
+9,9,O1 same-column OR,IN list,DuckDB,,1,306.5837000031024
+9,9,O1 same-column OR,IN list,DuckDB,,2,299.1706999600865
+9,9,O1 same-column OR,IN list,DuckDB,,3,329.4278999674134
+9,9,O1 same-column OR,IN list,DuckDB,,4,331.83959999587387
+9,9,O1 same-column OR,IN list,DuckDB,,5,577.1207999787293
+9,9,O1 same-column OR,IN list,DuckDB,,6,506.57650001812726
+9,9,O1 same-column OR,IN list,DuckDB,,7,580.2991999662481
+9,9,O1 same-column OR,UNION ALL,DuckDB,,1,344.6438999962993
+9,9,O1 same-column OR,UNION ALL,DuckDB,,2,343.4776000212878
+9,9,O1 same-column OR,UNION ALL,DuckDB,,3,357.892100000754
+9,9,O1 same-column OR,UNION ALL,DuckDB,,4,393.8512000022456
+9,9,O1 same-column OR,UNION ALL,DuckDB,,5,328.8783999742009
+9,9,O1 same-column OR,UNION ALL,DuckDB,,6,361.27410002518445
+9,9,O1 same-column OR,UNION ALL,DuckDB,,7,336.3258999888785
+9,9,O2 two-column OR,OR,SQLite,,1,5.959399975836277
+9,9,O2 two-column OR,OR,SQLite,,2,5.817400000523776
+9,9,O2 two-column OR,OR,SQLite,,3,5.9077999903820455
+9,9,O2 two-column OR,OR,SQLite,,4,5.831299989949912
+9,9,O2 two-column OR,OR,SQLite,,5,5.78109995694831
+9,9,O2 two-column OR,OR,SQLite,,6,5.875599978026003
+9,9,O2 two-column OR,OR,SQLite,,7,5.815399985294789
+9,9,O2 two-column OR,UNION ALL,SQLite,,1,6.000699999276549
+9,9,O2 two-column OR,UNION ALL,SQLite,,2,5.624799989163876
+9,9,O2 two-column OR,UNION ALL,SQLite,,3,5.9016000013798475
+9,9,O2 two-column OR,UNION ALL,SQLite,,4,7.9061000142246485
+9,9,O2 two-column OR,UNION ALL,SQLite,,5,6.763000041246414
+9,9,O2 two-column OR,UNION ALL,SQLite,,6,6.404499989002943
+9,9,O2 two-column OR,UNION ALL,SQLite,,7,5.909700004849583
+9,9,O2 two-column OR,OR,DuckDB,,1,38.14269998110831
+9,9,O2 two-column OR,OR,DuckDB,,2,39.12799997488037
+9,9,O2 two-column OR,OR,DuckDB,,3,37.11550001753494
+9,9,O2 two-column OR,OR,DuckDB,,4,37.11299999849871
+9,9,O2 two-column OR,OR,DuckDB,,5,36.32169996853918
+9,9,O2 two-column OR,OR,DuckDB,,6,39.69469998264685
+9,9,O2 two-column OR,OR,DuckDB,,7,42.90870000841096
+9,9,O2 two-column OR,UNION ALL,DuckDB,,1,64.09130000974983
+9,9,O2 two-column OR,UNION ALL,DuckDB,,2,65.50230004359037
+9,9,O2 two-column OR,UNION ALL,DuckDB,,3,58.05369996232912
+9,9,O2 two-column OR,UNION ALL,DuckDB,,4,60.3588999947533
+9,9,O2 two-column OR,UNION ALL,DuckDB,,5,59.71940001472831
+9,9,O2 two-column OR,UNION ALL,DuckDB,,6,58.59050003346056
+9,9,O2 two-column OR,UNION ALL,DuckDB,,7,63.32700001075864
+9,9,O3 two-column OR across a join,OR,SQLite,,1,8.713100047316402
+9,9,O3 two-column OR across a join,OR,SQLite,,2,9.131999977398664
+9,9,O3 two-column OR across a join,OR,SQLite,,3,9.292100032325834
+9,9,O3 two-column OR across a join,OR,SQLite,,4,8.509600011166185
+9,9,O3 two-column OR across a join,OR,SQLite,,5,8.680099970661104
+9,9,O3 two-column OR across a join,OR,SQLite,,6,8.355500001925975
+9,9,O3 two-column OR across a join,OR,SQLite,,7,8.371999952942133
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,1,8.235399960540235
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,2,8.202900004107505
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,3,9.203099994920194
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,4,9.143500006757677
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,5,8.791500004008412
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,6,8.75340000493452
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,7,8.970800030510873
+9,9,O3 two-column OR across a join,OR,DuckDB,,1,59.2167999711819
+9,9,O3 two-column OR across a join,OR,DuckDB,,2,57.971399975940585
+9,9,O3 two-column OR across a join,OR,DuckDB,,3,59.29799994919449
+9,9,O3 two-column OR across a join,OR,DuckDB,,4,57.50569998053834
+9,9,O3 two-column OR across a join,OR,DuckDB,,5,62.51289998181164
+9,9,O3 two-column OR across a join,OR,DuckDB,,6,64.37039998127148
+9,9,O3 two-column OR across a join,OR,DuckDB,,7,59.4209999544546
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,1,89.17519997339696
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,2,95.01759998966008
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,3,94.03119998751208
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,4,89.93020001798868
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,5,94.71450001001358
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,6,99.54710002057254
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,7,88.63969997037202
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,1,462.86279999185354
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,2,451.51559996884316
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,3,453.4659000346437
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,4,451.1288999929093
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,5,451.80069998605177
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,6,461.964399961289
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,7,453.62819998990744
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,1,411.1489999922924
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,2,406.31150000263005
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,3,421.3402000023052
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,4,417.06509998766705
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,5,416.0789999878034
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,6,411.1405999865383
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,7,410.55629996117204
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,1,1252.8780999709852
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,2,1273.4965999843553
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,3,978.8968999637291
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,4,1214.565499976743
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,5,1284.061499987729
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,6,1314.7591999731958
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,7,1252.8200999950059
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,1,99.99159997096285
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,2,111.53539997758344
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,3,105.94499995931983
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,4,101.32580000208691
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,5,112.316099985037
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,6,102.36840002471581
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,7,104.79650000343099
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,1,5.057399976067245
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,2,4.495100001804531
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,3,4.24780003959313
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,4,4.544700030237436
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,5,4.375199961941689
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,6,4.434000002220273
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,7,4.757999966386706
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,1,4.453199973795563
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,2,4.067100002430379
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,3,4.664900014176965
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,4,4.35890001244843
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,5,4.405700019560754
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,6,4.424699989613146
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,7,4.370399983599782
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,1,28.053499991074204
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,2,29.135100019630045
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,3,27.91359997354448
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,4,28.558799996972084
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,5,28.63670000806451
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,6,29.136300028767437
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,7,28.176499996334314
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,1,40.45859997859225
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,2,35.82799999276176
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,3,36.82680003112182
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,4,35.93489999184385
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,5,32.70600002724677
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,6,36.93040000507608
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,7,35.62400001101196

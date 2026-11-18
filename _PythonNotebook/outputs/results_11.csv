@@ -1,0 +1,274 @@
+result_set,item,series,value,item_sort,series_sort,unit,notebook
+window_share_speedup,ZIP share of state population,SQLite,0.826784218869818,1.0,1.0,x,11
+window_share_speedup,ZIP share of state population,DuckDB,1.0509580897546964,1.0,2.0,x,11
+window_share_speedup,Order line share of order total,SQLite,0.9828357500587263,2.0,1.0,x,11
+window_share_speedup,Order line share of order total,DuckDB,0.978438160091191,2.0,2.0,x,11
+zip_concentration,AK,Gini,0.8177743933037845,1.0,1.0,,11
+zip_concentration,AK,Top ZIP share,0.07396111591196332,1.0,2.0,,11
+zip_concentration,AK,Top 10 ZIP share,0.4619659912008355,1.0,3.0,,11
+zip_concentration,WY,Gini,0.7893003422362433,2.0,1.0,,11
+zip_concentration,WY,Top ZIP share,0.06326639764454609,2.0,2.0,,11
+zip_concentration,WY,Top 10 ZIP share,0.45527462822884296,2.0,3.0,,11
+zip_concentration,NM,Gini,0.7855364586355686,3.0,1.0,,11
+zip_concentration,NM,Top ZIP share,0.03624704082924976,3.0,2.0,,11
+zip_concentration,NM,Top 10 ZIP share,0.2648289769793564,3.0,3.0,,11
+zip_concentration,MT,Gini,0.78207341356925,4.0,1.0,,11
+zip_concentration,MT,Top ZIP share,0.04980737396083321,4.0,2.0,,11
+zip_concentration,MT,Top 10 ZIP share,0.35159119498758695,4.0,3.0,,11
+zip_concentration,ND,Gini,0.7762116887588201,5.0,1.0,,11
+zip_concentration,ND,Top ZIP share,0.07023075693247828,5.0,2.0,,11
+zip_concentration,ND,Top 10 ZIP share,0.4429517583595355,5.0,3.0,,11
+zip_concentration,NE,Gini,0.7421363611621125,6.0,1.0,,11
+zip_concentration,NE,Top ZIP share,0.021320847427764106,6.0,2.0,,11
+zip_concentration,NE,Top 10 ZIP share,0.17227233778044315,6.0,3.0,,11
+zip_concentration,ID,Gini,0.7408163263244889,7.0,1.0,,11
+zip_concentration,ID,Top ZIP share,0.03344551822015295,7.0,2.0,,11
+zip_concentration,ID,Top 10 ZIP share,0.27228892904912144,7.0,3.0,,11
+zip_concentration,SD,Gini,0.7366710307758759,8.0,1.0,,11
+zip_concentration,SD,Top ZIP share,0.05336900257711104,8.0,2.0,,11
+zip_concentration,SD,Top 10 ZIP share,0.363685293302699,8.0,3.0,,11
+zip_concentration,KS,Gini,0.7289336216701231,9.0,1.0,,11
+zip_concentration,KS,Top ZIP share,0.026276527466515157,9.0,2.0,,11
+zip_concentration,KS,Top 10 ZIP share,0.15264809963209636,9.0,3.0,,11
+zip_concentration,DC,Gini,0.7269242481917353,10.0,1.0,,11
+zip_concentration,DC,Top ZIP share,0.09802413170914506,10.0,2.0,,11
+zip_concentration,DC,Top 10 ZIP share,0.7128759126979543,10.0,3.0,,11
+zip_concentration,IL,Gini,0.707172001978131,11.0,1.0,,11
+zip_concentration,IL,Top ZIP share,0.008725385504473463,11.0,2.0,,11
+zip_concentration,IL,Top 10 ZIP share,0.06949553199562752,11.0,3.0,,11
+zip_concentration,UT,Gini,0.7069291439306004,12.0,1.0,,11
+zip_concentration,UT,Top ZIP share,0.023904781534878843,12.0,2.0,,11
+zip_concentration,UT,Top 10 ZIP share,0.18884043349497184,12.0,3.0,,11
+zip_concentration,AR,Gini,0.7062911635673857,13.0,1.0,,11
+zip_concentration,AR,Top ZIP share,0.018740054182737987,13.0,2.0,,11
+zip_concentration,AR,Top 10 ZIP share,0.1459223906513004,13.0,3.0,,11
+zip_concentration,IA,Gini,0.7027710357915874,14.0,1.0,,11
+zip_concentration,IA,Top ZIP share,0.014290086793578122,14.0,2.0,,11
+zip_concentration,IA,Top 10 ZIP share,0.12460161790289367,14.0,3.0,,11
+zip_concentration,MO,Gini,0.7021751574051017,15.0,1.0,,11
+zip_concentration,MO,Top ZIP share,0.011908106943462192,15.0,2.0,,11
+zip_concentration,MO,Top 10 ZIP share,0.08906383434658356,15.0,3.0,,11
+zip_concentration,KY,Gini,0.701650624514182,16.0,1.0,,11
+zip_concentration,KY,Top ZIP share,0.012726065402450602,16.0,2.0,,11
+zip_concentration,KY,Top 10 ZIP share,0.10790902761448051,16.0,3.0,,11
+zip_concentration,NY,Gini,0.6947812775362895,17.0,1.0,,11
+zip_concentration,NY,Top ZIP share,0.005386464357294265,17.0,2.0,,11
+zip_concentration,NY,Top 10 ZIP share,0.05059810138034657,17.0,3.0,,11
+zip_concentration,WV,Gini,0.6939411926680207,18.0,1.0,,11
+zip_concentration,WV,Top ZIP share,0.02360154457682216,18.0,2.0,,11
+zip_concentration,WV,Top 10 ZIP share,0.17623308085789405,18.0,3.0,,11
+zip_concentration,MN,Gini,0.6894986529909626,19.0,1.0,,11
+zip_concentration,MN,Top ZIP share,0.01023566574835154,19.0,2.0,,11
+zip_concentration,MN,Top 10 ZIP share,0.08896608332293428,19.0,3.0,,11
+zip_concentration,OR,Gini,0.6825120348057333,20.0,1.0,,11
+zip_concentration,OR,Top ZIP share,0.017993323468241118,20.0,2.0,,11
+zip_concentration,OR,Top 10 ZIP share,0.14265006752383663,20.0,3.0,,11
+zip_concentration,OK,Gini,0.6820043827171691,21.0,1.0,,11
+zip_concentration,OK,Top ZIP share,0.015630785351263853,21.0,2.0,,11
+zip_concentration,OK,Top 10 ZIP share,0.12453410416219843,21.0,3.0,,11
+zip_concentration,PA,Gini,0.6765452730099393,22.0,1.0,,11
+zip_concentration,PA,Top ZIP share,0.00588704091132398,22.0,2.0,,11
+zip_concentration,PA,Top 10 ZIP share,0.048722521650110096,22.0,3.0,,11
+zip_concentration,CO,Gini,0.6753799712750317,23.0,1.0,,11
+zip_concentration,CO,Top ZIP share,0.013928295226952745,23.0,2.0,,11
+zip_concentration,CO,Top 10 ZIP share,0.10922703206488331,23.0,3.0,,11
+zip_concentration,VA,Gini,0.6667511561928379,24.0,1.0,,11
+zip_concentration,VA,Top ZIP share,0.009167579032736007,24.0,2.0,,11
+zip_concentration,VA,Top 10 ZIP share,0.07726408708807062,24.0,3.0,,11
+zip_concentration,HI,Gini,0.640203449552377,25.0,1.0,,11
+zip_concentration,HI,Top ZIP share,0.055266266978785235,25.0,2.0,,11
+zip_concentration,HI,Top 10 ZIP share,0.40749378086634913,25.0,3.0,,11
+zip_concentration,IN,Gini,0.6365882181150927,26.0,1.0,,11
+zip_concentration,IN,Top ZIP share,0.01039117881623089,26.0,2.0,,11
+zip_concentration,IN,Top 10 ZIP share,0.07796591456498234,26.0,3.0,,11
+zip_concentration,WI,Gini,0.631453916519442,27.0,1.0,,11
+zip_concentration,WI,Top ZIP share,0.010385716501202518,27.0,2.0,,11
+zip_concentration,WI,Top 10 ZIP share,0.08089415698386948,27.0,3.0,,11
+zip_concentration,ME,Gini,0.6277196338163264,28.0,1.0,,11
+zip_concentration,ME,Top ZIP share,0.033925788701035145,28.0,2.0,,11
+zip_concentration,ME,Top 10 ZIP share,0.20744039265938244,28.0,3.0,,11
+zip_concentration,TX,Gini,0.6261568190570637,29.0,1.0,,11
+zip_concentration,TX,Top ZIP share,0.004583613698061578,29.0,2.0,,11
+zip_concentration,TX,Top 10 ZIP share,0.034452122326445185,29.0,3.0,,11
+zip_concentration,OH,Gini,0.6228553932024288,30.0,1.0,,11
+zip_concentration,OH,Top ZIP share,0.005906848717408267,30.0,2.0,,11
+zip_concentration,OH,Top 10 ZIP share,0.052315759200475896,30.0,3.0,,11
+zip_concentration,MD,Gini,0.6224272811558493,31.0,1.0,,11
+zip_concentration,MD,Top ZIP share,0.011797800875812486,31.0,2.0,,11
+zip_concentration,MD,Top 10 ZIP share,0.10462009667296693,31.0,3.0,,11
+zip_concentration,WA,Gini,0.6211557914382134,32.0,1.0,,11
+zip_concentration,WA,Top ZIP share,0.010251923441343628,32.0,2.0,,11
+zip_concentration,WA,Top 10 ZIP share,0.0782082001438528,32.0,3.0,,11
+zip_concentration,VT,Gini,0.6159803774235042,33.0,1.0,,11
+zip_concentration,VT,Top ZIP share,0.04471636999638688,33.0,2.0,,11
+zip_concentration,VT,Top 10 ZIP share,0.2838570227242933,33.0,3.0,,11
+zip_concentration,LA,Gini,0.6135996961480624,34.0,1.0,,11
+zip_concentration,LA,Top ZIP share,0.012432035248717981,34.0,2.0,,11
+zip_concentration,LA,Top 10 ZIP share,0.09990912274302712,34.0,3.0,,11
+zip_concentration,MS,Gini,0.6129281338097196,35.0,1.0,,11
+zip_concentration,MS,Top ZIP share,0.015697256130950875,35.0,2.0,,11
+zip_concentration,MS,Top 10 ZIP share,0.1355203410249282,35.0,3.0,,11
+zip_concentration,NV,Gini,0.6094384623649859,36.0,1.0,,11
+zip_concentration,NV,Top ZIP share,0.026723795563648036,36.0,2.0,,11
+zip_concentration,NV,Top 10 ZIP share,0.2187953676634271,36.0,3.0,,11
+zip_concentration,TN,Gini,0.6060996017368195,37.0,1.0,,11
+zip_concentration,TN,Top ZIP share,0.01258879573074664,37.0,2.0,,11
+zip_concentration,TN,Top 10 ZIP share,0.09244366607259445,37.0,3.0,,11
+zip_concentration,MI,Gini,0.5966357441483305,38.0,1.0,,11
+zip_concentration,MI,Top ZIP share,0.006356932098253379,38.0,2.0,,11
+zip_concentration,MI,Top 10 ZIP share,0.0533121044914904,38.0,3.0,,11
+zip_concentration,GA,Gini,0.5948864301942184,39.0,1.0,,11
+zip_concentration,GA,Top ZIP share,0.008412118449496148,39.0,2.0,,11
+zip_concentration,GA,Top 10 ZIP share,0.06978858833892779,39.0,3.0,,11
+zip_concentration,NH,Gini,0.5907794467811787,40.0,1.0,,11
+zip_concentration,NH,Top ZIP share,0.027915618629235348,40.0,2.0,,11
+zip_concentration,NH,Top 10 ZIP share,0.23394776029910244,40.0,3.0,,11
+zip_concentration,NC,Gini,0.5866504001048262,41.0,1.0,,11
+zip_concentration,NC,Top ZIP share,0.007622439807306264,41.0,2.0,,11
+zip_concentration,NC,Top 10 ZIP share,0.06101744782119386,41.0,3.0,,11
+zip_concentration,SC,Gini,0.577250259947081,42.0,1.0,,11
+zip_concentration,SC,Top ZIP share,0.014260042057286803,42.0,2.0,,11
+zip_concentration,SC,Top 10 ZIP share,0.1112790369455793,42.0,3.0,,11
+zip_concentration,AZ,Gini,0.5754676184308485,43.0,1.0,,11
+zip_concentration,AZ,Top ZIP share,0.011552227113076878,43.0,2.0,,11
+zip_concentration,AZ,Top 10 ZIP share,0.09782038511270139,43.0,3.0,,11
+zip_concentration,AL,Gini,0.5733270354059208,44.0,1.0,,11
+zip_concentration,AL,Top ZIP share,0.010671240025345216,44.0,2.0,,11
+zip_concentration,AL,Top 10 ZIP share,0.09036025665903254,44.0,3.0,,11
+zip_concentration,DE,Gini,0.5564633154474348,45.0,1.0,,11
+zip_concentration,DE,Top ZIP share,0.06787345397503253,45.0,2.0,,11
+zip_concentration,DE,Top 10 ZIP share,0.46357696824128924,45.0,3.0,,11
+zip_concentration,CA,Gini,0.549278304690754,46.0,1.0,,11
+zip_concentration,CA,Top ZIP share,0.002829974343902755,46.0,2.0,,11
+zip_concentration,CA,Top 10 ZIP share,0.02585641407522791,46.0,3.0,,11
+zip_concentration,MA,Gini,0.5243575465034231,47.0,1.0,,11
+zip_concentration,MA,Top ZIP share,0.009185910232782382,47.0,2.0,,11
+zip_concentration,MA,Top 10 ZIP share,0.08198240067091517,47.0,3.0,,11
+zip_concentration,CT,Gini,0.5144916743536095,48.0,1.0,,11
+zip_concentration,CT,Top ZIP share,0.018424713195993633,48.0,2.0,,11
+zip_concentration,CT,Top 10 ZIP share,0.14316811455531908,48.0,3.0,,11
+zip_concentration,NJ,Gini,0.5059752493620971,49.0,1.0,,11
+zip_concentration,NJ,Top ZIP share,0.010396215637865136,49.0,2.0,,11
+zip_concentration,NJ,Top 10 ZIP share,0.07405303669952931,49.0,3.0,,11
+zip_concentration,RI,Gini,0.49332547238522795,50.0,1.0,,11
+zip_concentration,RI,Top ZIP share,0.04176837176511277,50.0,2.0,,11
+zip_concentration,RI,Top 10 ZIP share,0.3400559255314398,50.0,3.0,,11
+zip_concentration,FL,Gini,0.42687491570649755,51.0,1.0,,11
+zip_concentration,FL,Top ZIP share,0.0039406086344116195,51.0,2.0,,11
+zip_concentration,FL,Top 10 ZIP share,0.034676434611779786,51.0,3.0,,11
+zip_lorenz,0.00,Cumulative population share,0.0,1.0,,,11
+zip_lorenz,0.01,Cumulative population share,0.0,2.0,,,11
+zip_lorenz,0.02,Cumulative population share,2.142612886993703e-05,3.0,,,11
+zip_lorenz,0.03,Cumulative population share,7.19969107140799e-05,4.0,,,11
+zip_lorenz,0.04,Cumulative population share,0.00014877749026471118,5.0,,,11
+zip_lorenz,0.05,Cumulative population share,0.0002492320449109622,6.0,,,11
+zip_lorenz,0.06,Cumulative population share,0.0003728429806107105,7.0,,,11
+zip_lorenz,0.07,Cumulative population share,0.0005194291394492133,8.0,,,11
+zip_lorenz,0.08,Cumulative population share,0.0006889412205939581,9.0,,,11
+zip_lorenz,0.09,Cumulative population share,0.0008817470716607561,10.0,,,11
+zip_lorenz,0.10,Cumulative population share,0.0010993865672745495,11.0,,,11
+zip_lorenz,0.11,Cumulative population share,0.0013452617236756985,12.0,,,11
+zip_lorenz,0.12,Cumulative population share,0.001618329718267837,13.0,,,11
+zip_lorenz,0.13,Cumulative population share,0.0019178088869984775,14.0,,,11
+zip_lorenz,0.14,Cumulative population share,0.002244123430534767,15.0,,,11
+zip_lorenz,0.15,Cumulative population share,0.002600670027428505,16.0,,,11
+zip_lorenz,0.16,Cumulative population share,0.002989457169010523,17.0,,,11
+zip_lorenz,0.17,Cumulative population share,0.0034142858718284015,18.0,,,11
+zip_lorenz,0.18,Cumulative population share,0.003874291624433285,19.0,,,11
+zip_lorenz,0.19,Cumulative population share,0.004371943609203119,20.0,,,11
+zip_lorenz,0.20,Cumulative population share,0.004905377193601158,21.0,,,11
+zip_lorenz,0.21,Cumulative population share,0.0054769373697848645,22.0,,,11
+zip_lorenz,0.22,Cumulative population share,0.006088184910238632,23.0,,,11
+zip_lorenz,0.23,Cumulative population share,0.0067403314379158134,24.0,,,11
+zip_lorenz,0.24,Cumulative population share,0.007435319936151281,25.0,,,11
+zip_lorenz,0.25,Cumulative population share,0.008173421333076459,26.0,,,11
+zip_lorenz,0.26,Cumulative population share,0.008963943490001212,27.0,,,11
+zip_lorenz,0.27,Cumulative population share,0.00980728915978956,28.0,,,11
+zip_lorenz,0.28,Cumulative population share,0.010702275187160472,29.0,,,11
+zip_lorenz,0.29,Cumulative population share,0.01165235576830367,30.0,,,11
+zip_lorenz,0.30,Cumulative population share,0.012659624668168439,31.0,,,11
+zip_lorenz,0.31,Cumulative population share,0.013722380102243522,32.0,,,11
+zip_lorenz,0.32,Cumulative population share,0.01484383341806402,33.0,,,11
+zip_lorenz,0.33,Cumulative population share,0.016026175979405765,34.0,,,11
+zip_lorenz,0.34,Cumulative population share,0.017276399640687515,35.0,,,11
+zip_lorenz,0.35,Cumulative population share,0.018593103436585382,36.0,,,11
+zip_lorenz,0.36,Cumulative population share,0.019984592325253354,37.0,,,11
+zip_lorenz,0.37,Cumulative population share,0.021453833155740887,38.0,,,11
+zip_lorenz,0.38,Cumulative population share,0.023002520854438168,39.0,,,11
+zip_lorenz,0.39,Cumulative population share,0.024628015141786697,40.0,,,11
+zip_lorenz,0.40,Cumulative population share,0.026336330040010774,41.0,,,11
+zip_lorenz,0.41,Cumulative population share,0.028133226435498482,42.0,,,11
+zip_lorenz,0.42,Cumulative population share,0.030022940382589798,43.0,,,11
+zip_lorenz,0.43,Cumulative population share,0.03201244325838921,44.0,,,11
+zip_lorenz,0.44,Cumulative population share,0.034104160152732176,45.0,,,11
+zip_lorenz,0.45,Cumulative population share,0.03631214387326085,46.0,,,11
+zip_lorenz,0.46,Cumulative population share,0.03863513407848265,47.0,,,11
+zip_lorenz,0.47,Cumulative population share,0.04108609902242371,48.0,,,11
+zip_lorenz,0.48,Cumulative population share,0.04366675692320609,49.0,,,11
+zip_lorenz,0.49,Cumulative population share,0.04638950884883466,50.0,,,11
+zip_lorenz,0.50,Cumulative population share,0.049256693062744314,51.0,,,11
+zip_lorenz,0.51,Cumulative population share,0.05228928454589804,52.0,,,11
+zip_lorenz,0.52,Cumulative population share,0.05550153292107249,53.0,,,11
+zip_lorenz,0.53,Cumulative population share,0.05889126749590388,54.0,,,11
+zip_lorenz,0.54,Cumulative population share,0.06247002204488022,55.0,,,11
+zip_lorenz,0.55,Cumulative population share,0.0662510594624361,56.0,,,11
+zip_lorenz,0.56,Cumulative population share,0.07025879110107942,57.0,,,11
+zip_lorenz,0.57,Cumulative population share,0.07451692354433044,58.0,,,11
+zip_lorenz,0.58,Cumulative population share,0.0790486383412529,59.0,,,11
+zip_lorenz,0.59,Cumulative population share,0.083839553753191,60.0,,,11
+zip_lorenz,0.60,Cumulative population share,0.0889226868452947,61.0,,,11
+zip_lorenz,0.61,Cumulative population share,0.09431925272981283,62.0,,,11
+zip_lorenz,0.62,Cumulative population share,0.10003253893765357,63.0,,,11
+zip_lorenz,0.63,Cumulative population share,0.10610821667310874,64.0,,,11
+zip_lorenz,0.64,Cumulative population share,0.11256817175325691,65.0,,,11
+zip_lorenz,0.65,Cumulative population share,0.1194490703782939,66.0,,,11
+zip_lorenz,0.66,Cumulative population share,0.1267792691642648,67.0,,,11
+zip_lorenz,0.67,Cumulative population share,0.1345779029482639,68.0,,,11
+zip_lorenz,0.68,Cumulative population share,0.14289766413011412,69.0,,,11
+zip_lorenz,0.69,Cumulative population share,0.15179084090104086,70.0,,,11
+zip_lorenz,0.70,Cumulative population share,0.16129183243168516,71.0,,,11
+zip_lorenz,0.71,Cumulative population share,0.1714642335610248,72.0,,,11
+zip_lorenz,0.72,Cumulative population share,0.18230152286292628,73.0,,,11
+zip_lorenz,0.73,Cumulative population share,0.1939051938003272,74.0,,,11
+zip_lorenz,0.74,Cumulative population share,0.20626915713811894,75.0,,,11
+zip_lorenz,0.75,Cumulative population share,0.21947844820738413,76.0,,,11
+zip_lorenz,0.76,Cumulative population share,0.23357826338458007,77.0,,,11
+zip_lorenz,0.77,Cumulative population share,0.24855163393132915,78.0,,,11
+zip_lorenz,0.78,Cumulative population share,0.2643786167550906,79.0,,,11
+zip_lorenz,0.79,Cumulative population share,0.28121568933389673,80.0,,,11
+zip_lorenz,0.80,Cumulative population share,0.299034349057833,81.0,,,11
+zip_lorenz,0.81,Cumulative population share,0.31795105989171585,82.0,,,11
+zip_lorenz,0.82,Cumulative population share,0.33808842019555063,83.0,,,11
+zip_lorenz,0.83,Cumulative population share,0.3593737701500536,84.0,,,11
+zip_lorenz,0.84,Cumulative population share,0.3817442618367992,85.0,,,11
+zip_lorenz,0.85,Cumulative population share,0.4053606273568464,86.0,,,11
+zip_lorenz,0.86,Cumulative population share,0.43035979466125635,87.0,,,11
+zip_lorenz,0.87,Cumulative population share,0.4567129744577144,88.0,,,11
+zip_lorenz,0.88,Cumulative population share,0.4844936933737765,89.0,,,11
+zip_lorenz,0.89,Cumulative population share,0.5137074340566835,90.0,,,11
+zip_lorenz,0.90,Cumulative population share,0.5444113503081042,91.0,,,11
+zip_lorenz,0.91,Cumulative population share,0.576578875708037,92.0,,,11
+zip_lorenz,0.92,Cumulative population share,0.6103819738894578,93.0,,,11
+zip_lorenz,0.93,Cumulative population share,0.6461777517771604,94.0,,,11
+zip_lorenz,0.94,Cumulative population share,0.6841609311289081,95.0,,,11
+zip_lorenz,0.95,Cumulative population share,0.7245760360512536,96.0,,,11
+zip_lorenz,0.96,Cumulative population share,0.7677536779270232,97.0,,,11
+zip_lorenz,0.97,Cumulative population share,0.8144177012193503,98.0,,,11
+zip_lorenz,0.98,Cumulative population share,0.8657413614468247,99.0,,,11
+zip_lorenz,0.99,Cumulative population share,0.9239493915761292,100.0,,,11
+zip_lorenz,1.00,Cumulative population share,1.0,101.0,,,11
+zip_outliers,58103 Fargo ND,times the average ZIP share,26.89837990513918,1.0,,x,11
+zip_outliers,58201 Grand Forks ND,times the average ZIP share,20.136081158699426,2.0,,x,11
+zip_outliers,57701 Rapid City SD,times the average ZIP share,19.799899956108195,3.0,,x,11
+zip_outliers,66062 Olathe KS,times the average ZIP share,18.34101617162758,4.0,,x,11
+zip_outliers,57106 Sioux Falls SD,times the average ZIP share,18.136490028713578,5.0,,x,11
+zip_outliers,59901 Kalispell MT,times the average ZIP share,17.980461999860786,6.0,,x,11
+zip_outliers,99654 Knik-Fairview AK,times the average ZIP share,17.60274558704727,7.0,,x,11
+zip_outliers,58102 Fargo ND,times the average ZIP share,17.45202630285589,8.0,,x,11
+zip_outliers,59102 Billings MT,times the average ZIP share,17.17237180709352,9.0,,x,11
+zip_outliers,26003 Wheeling WV,times the average ZIP share,16.662690471236445,10.0,,x,11
+pattern13_checks,W1,passed,1.0,,,,11
+pattern13_checks,W2,passed,0.0,,,,11
+pattern_headline,13,speedup,0.9828357500587263,13.0,1.0,Order line share of order total: join to derived totals vs window function (SQLite),11
+pattern_headline,13,ci_low,0.867661456907764,13.0,2.0,Order line share of order total: join to derived totals vs window function (SQLite),11
+pattern_headline,13,ci_high,1.0350223353177679,13.0,3.0,Order line share of order total: join to derived totals vs window function (SQLite),11

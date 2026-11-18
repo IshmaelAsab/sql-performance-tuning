@@ -1,0 +1,923 @@
+/// Home table for all measures. Contains no data.
+table _Measures
+	lineageTag: a9079b41-e684-45c1-b3d6-847d522f30ab
+
+	/// Number of orders in the current filter context.
+	measure Orders = COUNTROWS ( 'Orders' )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 10110ca2-28b0-4bd6-8a39-a25368a6e664
+
+	/// Sum of order total price (order header grain).
+	measure 'Order Revenue' = SUM ( 'Orders'[TotalPrice] )
+		formatString: $#,##0.00
+		displayFolder: 00 Base
+		lineageTag: 20b93c49-fa7a-4df0-adb3-8ae00b1293f8
+
+	/// Order revenue divided by number of orders.
+	measure 'Average Order Value' = DIVIDE ( [Order Revenue], [Orders] )
+		formatString: $#,##0.00
+		displayFolder: 00 Base
+		lineageTag: aa2bd87c-6901-401d-b8c6-c3d7c7221323
+
+	/// Number of order lines in the current filter context.
+	measure 'Order Lines' = COUNTROWS ( 'OrderLines' )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 9213cb4f-e898-424c-84ab-ed24e06855ab
+
+	/// Sum of order line total price (line grain). Reconciles to Order Revenue across all data.
+	measure 'Line Revenue' = SUM ( 'OrderLines'[TotalPrice] )
+		formatString: $#,##0.00
+		displayFolder: 00 Base
+		lineageTag: 559ab149-86fd-4e9c-b7ef-38f58d0db366
+
+	/// Units on order lines.
+	measure Units = SUM ( 'OrderLines'[NumUnits] )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: b7ae79d9-9e31-41a4-8b2f-107164e9631b
+
+	/// Number of customer records (dimension count; not restricted to customers with orders in the selected period).
+	measure Customers = COUNTROWS ( 'Customers' )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 5439b6bd-e55a-431a-b8e0-a25a120b0fe6
+
+	/// Number of distinct households among customer records.
+	measure Households = DISTINCTCOUNT ( 'Customers'[HouseholdId] )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 6a249e55-fe7f-4fcb-9494-c698514847b7
+
+	/// Number of products in the product dimension.
+	measure Products = COUNTROWS ( 'Products' )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 26d10d7e-0bef-49c3-b998-6a8ebfee5bae
+
+	/// Number of subscriber records, active or stopped. Not sliced by Calendar (see Subscriber Starts).
+	measure Subscribers = COUNTROWS ( 'Subscribers' )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: a0a08a28-ca6d-41d5-91b9-6fa33e93e6c7
+
+	/// Number of census ZIP code areas.
+	measure 'ZIP Codes' = COUNTROWS ( 'ZipCensus' )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 1e490d99-295d-48e9-b83c-c8e755e7cfc4
+
+	/// Census total population of the ZIP codes in context.
+	measure Population = SUM ( 'ZipCensus'[TotPop] )
+		formatString: #,##0
+		displayFolder: 00 Base
+		lineageTag: 2a0c95d4-fbb2-4e29-a5ca-891a9115c812
+
+	/// Latest order date in the data, ignoring all filters. Used to guard time-based measures against empty future dates.
+	measure 'Last Order Date' = CALCULATE ( MAX ( 'Orders'[OrderDate] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+		displayFolder: 00 Base
+		lineageTag: c4f56c52-7350-4660-b690-69c67d55ee10
+
+	/// Earliest order date in the data, ignoring all filters.
+	measure 'First Order Date' = CALCULATE ( MIN ( 'Orders'[OrderDate] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+		displayFolder: 00 Base
+		lineageTag: cf28e8c6-8067-462a-a3df-678be67e0fe4
+
+	/// Latest subscriber start date in the data, ignoring all filters. Used to guard subscriber time measures.
+	measure 'Last Subscriber Date' = CALCULATE ( MAX ( 'Subscribers'[StartDate] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+		displayFolder: 00 Base
+		lineageTag: 74c1f8d2-9253-4764-9b83-3622354e2b51
+
+	/// Code pattern 1: highest order line total price (the MAX aggregate used to compare scan and index access).
+	measure 'Max Line Price' = MAX ( 'OrderLines'[TotalPrice] )
+		formatString: $#,##0.00
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: 94f19c9f-74fd-4596-8474-95e5a9bf3b56
+
+	/// Code pattern 5: lowest order line total price above zero.
+	measure 'Min Non-Free Line Price' = CALCULATE ( MIN ( 'OrderLines'[TotalPrice] ), KEEPFILTERS ( 'OrderLines'[TotalPrice] > 0 ) )
+		formatString: $#,##0.00
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: 31f4d997-f442-4ff8-8392-190d4ab4bfbe
+
+	/// Code pattern 4: order lines with total price equal to zero.
+	measure 'Free Lines' = CALCULATE ( [Order Lines], KEEPFILTERS ( 'OrderLines'[TotalPrice] = 0 ) )
+		formatString: #,##0
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: d2153564-47cf-41ef-82d9-97ff30551a19
+
+	/// Share of order lines with total price zero: the selectivity of the equality predicate TotalPrice = 0.
+	measure 'Free Line %' = DIVIDE ( [Free Lines], [Order Lines] )
+		formatString: 0.0%
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: df1cbbef-b790-496f-a59f-a8ce48c28fbc
+
+	/// Code pattern 2: number of distinct payment types (COUNT DISTINCT), for example per order date.
+	measure 'Distinct Payment Types' = DISTINCTCOUNT ( 'Orders'[PaymentType] )
+		formatString: #,##0
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: bc899692-1517-45fb-a83c-76c58916317c
+
+	/// Code pattern 2: orders with recency under 100 days, measured from the fixed reference date 1 Oct 2016.
+	measure 'Recent Orders (100 Days)' =
+			VAR _ref = [Order Reference Date]
+			RETURN
+			    CALCULATE ( [Orders], KEEPFILTERS ( 'Orders'[OrderDate] > _ref - 100 ) )
+		formatString: #,##0
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: 218ef0ba-9fbd-40bc-aff0-9a522cc60c47
+
+	/// Code pattern 3: orders that survive an inner join to Customers. Differs from Orders when customer records are missing.
+	measure 'Orders with Customer Match' = CALCULATE ( [Orders], KEEPFILTERS ( NOT ISBLANK ( 'Customers'[CustomerId] ) ) )
+		formatString: #,##0
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: 294df41b-2db4-43a0-bc90-495c9053d7bf
+
+	/// Orders whose customer id has no record in Customers; the rows an unnecessary inner join silently drops.
+	measure 'Orders without Customer' = [Orders] - [Orders with Customer Match]
+		formatString: #,##0
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: 6baa50f8-51be-42b4-9849-296eb2fae281
+
+	/// Code pattern 3: ZIP codes in states whose code starts with A (the WHERE versus HAVING example).
+	measure 'ZIP Codes in A States' = CALCULATE ( [ZIP Codes], KEEPFILTERS ( LEFT ( 'ZipCensus'[Stab], 1 ) = "A" ) )
+		formatString: #,##0
+		displayFolder: 02 Scaling and Hygiene
+		lineageTag: 9c411914-e723-47b7-8ab2-cca9b56f6a0d
+
+	/// Code pattern 4: order lines whose total price equals the selected price threshold (equality predicate).
+	measure 'Lines at Price Threshold' =
+			VAR _p = [Selected Price Threshold]
+			RETURN
+			    CALCULATE ( [Order Lines], KEEPFILTERS ( 'OrderLines'[TotalPrice] = _p ) )
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 70680700-8027-46e2-9566-f852cbc73c53
+
+	/// Share of order lines matched by the equality predicate at the selected price threshold. Low values favour an index seek.
+	measure 'Price Selectivity %' = DIVIDE ( [Lines at Price Threshold], [Order Lines] )
+		formatString: 0.00%
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 55a7c07f-1970-49fb-8c9d-11cc395e8a51
+
+	/// Code pattern 4: order lines with total price above the selected threshold (range predicate).
+	measure 'Lines above Price Threshold' =
+			VAR _p = [Selected Price Threshold]
+			RETURN
+			    CALCULATE ( [Order Lines], KEEPFILTERS ( 'OrderLines'[TotalPrice] > _p ) )
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: eaa445f3-6355-47b1-a60a-e2dba808a9c2
+
+	/// Code pattern 4: order lines with total price between 100 and 200 inclusive (BETWEEN predicate).
+	measure 'Lines Price 100 to 200' =
+			CALCULATE (
+			    [Order Lines],
+			    KEEPFILTERS ( 'OrderLines'[TotalPrice] >= 100 && 'OrderLines'[TotalPrice] <= 200 )
+			)
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 3c42c7f3-964a-4562-b2bf-e19b26604053
+
+	/// Code pattern 4: order lines with total price 0, 20 or 100 (IN-list predicate).
+	measure 'Lines Price in List' = CALCULATE ( [Order Lines], KEEPFILTERS ( 'OrderLines'[TotalPrice] IN { 0, 20, 100 } ) )
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: ae593764-90fe-4512-8fe6-754465fab742
+
+	/// Code patterns 4 and 7: free order lines with two or more units (equality plus range predicate).
+	measure 'Free Lines with 2+ Units' =
+			CALCULATE (
+			    [Order Lines],
+			    KEEPFILTERS ( 'OrderLines'[TotalPrice] = 0 ),
+			    KEEPFILTERS ( 'OrderLines'[NumUnits] >= 2 )
+			)
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: bdb20e65-ffdf-4d4e-bb4e-f04ed5b6b06b
+
+	/// Code pattern 5: number of order lines returned by TOP 2 WITH TIES ordered by total price descending.
+	measure 'Top-2 Price Lines with Ties' = COUNTROWS ( TOPN ( 2, 'OrderLines', 'OrderLines'[TotalPrice], DESC ) )
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 6605aa15-7b64-4c31-a82f-39461aa90dda
+
+	/// Code pattern 5: number of distinct order line total prices (group cardinality of GROUP BY TotalPrice).
+	measure 'Distinct Line Prices' = DISTINCTCOUNT ( 'OrderLines'[TotalPrice] )
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 940bc54d-1119-4328-8148-d5f5b9ea9003
+
+	/// Subscribers whose start date falls in the selected Calendar period (the start cohort, the +1 events). Subscribers with no recorded start date are excluded.
+	measure 'Subscriber Starts' =
+			CALCULATE (
+			    COUNTROWS ( 'Subscribers' ),
+			    USERELATIONSHIP ( 'Subscribers'[StartDate], 'Calendar'[Date] ),
+			    KEEPFILTERS ( NOT ISBLANK ( 'Subscribers'[StartDate] ) )
+			)
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 4eca5a15-6165-4f16-98b1-025aa4e79c8a
+
+	/// Code pattern 7: subscribers of the selected start cohort who have since stopped (any stop type).
+	measure 'Cohort Stops' = CALCULATE ( [Subscriber Starts], KEEPFILTERS ( NOT ISBLANK ( 'Subscribers'[StopType] ) ) )
+		formatString: #,##0
+		displayFolder: 03 Index and Selectivity
+		lineageTag: ec6ec894-5ff4-4484-b380-c0237d0ac1cb
+
+	/// Code pattern 7: share of the selected start cohort that has stopped.
+	measure 'Stop Rate' = DIVIDE ( [Cohort Stops], [Subscriber Starts] )
+		formatString: 0.00%
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 1655c224-40e2-42a7-9868-0d037d46bc96
+
+	/// Code pattern 7: standard error of the stop rate, SQRT(p(1-p)/n).
+	measure 'Stop Rate Std Error' =
+			VAR _p = [Stop Rate]
+			VAR _n = [Subscriber Starts]
+			RETURN
+			    IF ( _n > 0, SQRT ( DIVIDE ( _p * ( 1 - _p ), _n ) ) )
+		formatString: 0.0000%
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 82314497-39ac-4892-89fd-9831d50c1da6
+
+	/// Code pattern 7: lower bound of the 95% confidence interval of the stop rate (normal approximation).
+	measure 'Stop Rate CI Lower' =
+			VAR _se = [Stop Rate Std Error]
+			RETURN
+			    IF ( NOT ISBLANK ( _se ), [Stop Rate] - 1.96 * _se )
+		formatString: 0.00%
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 90feb144-3b84-44b5-a701-1ccf4ab5ee4d
+
+	/// Code pattern 7: upper bound of the 95% confidence interval of the stop rate (normal approximation).
+	measure 'Stop Rate CI Upper' =
+			VAR _se = [Stop Rate Std Error]
+			RETURN
+			    IF ( NOT ISBLANK ( _se ), [Stop Rate] + 1.96 * _se )
+		formatString: 0.00%
+		displayFolder: 03 Index and Selectivity
+		lineageTag: de3494f1-9fb6-48aa-b75d-e17134a64fd0
+
+	/// Code pattern 8: average unit price of order lines for CALENDAR products with full price under 100.
+	measure 'Avg Calendar Unit Price under 100' =
+			CALCULATE (
+			    AVERAGE ( 'OrderLines'[UnitPrice] ),
+			    KEEPFILTERS ( 'Products'[GroupName] = "CALENDAR" ),
+			    KEEPFILTERS ( 'Products'[FullPrice] < 100 )
+			)
+		formatString: $#,##0.00
+		displayFolder: 03 Index and Selectivity
+		lineageTag: 0c750833-1e40-4341-bef8-69ab24d75eed
+
+	/// Code pattern 8: average unit price of order lines for BOOK products with full price under 100.
+	measure 'Avg Book Unit Price under 100' =
+			CALCULATE (
+			    AVERAGE ( 'OrderLines'[UnitPrice] ),
+			    KEEPFILTERS ( 'Products'[GroupName] = "BOOK" ),
+			    KEEPFILTERS ( 'Products'[FullPrice] < 100 )
+			)
+		formatString: $#,##0.00
+		displayFolder: 03 Index and Selectivity
+		lineageTag: d522d5fd-497a-4b8f-b36b-833784376ff7
+
+	/// Code pattern 9: orders from Massachusetts or New York (simple OR on one column).
+	measure 'Orders MA or NY' = CALCULATE ( [Orders], KEEPFILTERS ( 'Orders'[State] IN { "MA", "NY" } ) )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 419e4a17-c655-4e74-9fae-6b80983671e4
+
+	/// Code pattern 9: order lines with a positive price on orders from Boston MA or Miami FL (composite OR across a join).
+	measure 'Paid Lines Boston or Miami' =
+			CALCULATE (
+			    [Order Lines],
+			    KEEPFILTERS (
+			        FILTER (
+			            ALL ( 'Orders'[State], 'Orders'[City] ),
+			            ( 'Orders'[State] = "MA" && 'Orders'[City] = "BOSTON" )
+			                || ( 'Orders'[State] = "FL" && 'Orders'[City] = "MIAMI" )
+			        )
+			    ),
+			    KEEPFILTERS ( 'OrderLines'[TotalPrice] > 0 )
+			)
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 13beb1b1-a898-4de3-96c8-740937bda17e
+
+	/// Code pattern 9: order lines shipped or billed on a national holiday, counted once each (the split-join rewrite of an OR join). A Calendar selection applies to the ship date and the bill date respectively.
+	measure 'Holiday Ship-or-Bill Lines' =
+			VAR _ship =
+			    CALCULATETABLE (
+			        VALUES ( 'OrderLines'[OrderLineId] ),
+			        USERELATIONSHIP ( 'OrderLines'[ShipDate], 'Calendar'[Date] ),
+			        'Calendar'[HolidayType] = "national"
+			    )
+			VAR _bill =
+			    CALCULATETABLE (
+			        VALUES ( 'OrderLines'[OrderLineId] ),
+			        USERELATIONSHIP ( 'OrderLines'[BillDate], 'Calendar'[Date] ),
+			        'Calendar'[HolidayType] = "national"
+			    )
+			RETURN
+			    COUNTROWS ( DISTINCT ( UNION ( _ship, _bill ) ) )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: ccf26008-fd47-48fb-8fc6-c3af1c252387
+
+	/// Code pattern 9: orders from ZIP codes where median household income or median family income exceeds 250,000.
+	measure 'High-Income ZIP Orders' =
+			CALCULATE (
+			    [Orders],
+			    KEEPFILTERS (
+			        FILTER (
+			            ALL ( 'ZipCensus'[MedianHHInc], 'ZipCensus'[MedianFamInc] ),
+			            'ZipCensus'[MedianHHInc] > 250000 || 'ZipCensus'[MedianFamInc] > 250000
+			        )
+			    )
+			)
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 3e96132f-e77e-4625-89e4-140b71d6f393
+
+	/// Code pattern 10: orders whose state code does not exist in the census state list.
+	measure 'Unrecognised State Orders' = CALCULATE ( [Orders], KEEPFILTERS ( 'Orders'[Is Recognised State] = "No" ) )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 7a3b1b49-0fbf-46a8-af99-676f96e40771
+
+	/// Code pattern 10: number of distinct order state codes not found in the census state list (the anti-join result).
+	measure 'Unrecognised States' =
+			CALCULATE (
+			    DISTINCTCOUNT ( 'Orders'[State] ),
+			    KEEPFILTERS ( 'Orders'[Is Recognised State] = "No" )
+			)
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 316ecf56-efe5-4617-b8a9-444b287d871a
+
+	/// Number of distinct state codes on orders: the size of the driving set after DISTINCT in the anti-join rewrites.
+	measure 'Order States' = DISTINCTCOUNT ( 'Orders'[State] )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 7b04277d-a90f-47aa-9741-014e98bbdda7
+
+	/// Code pattern 11: number of census ZIP codes in the state(s) of the orders in context (the correctly pre-aggregated ZIP count).
+	measure 'ZIP Codes in Order States' =
+			CALCULATE (
+			    COUNTROWS ( 'ZipCensus' ),
+			    TREATAS ( VALUES ( 'Orders'[State] ), 'ZipCensus'[Stab] )
+			)
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 1bd5f84e-f690-4a98-a623-667381a1217d
+
+	/// Code pattern 11: rows produced by a left join of Orders to ZipCensus on state before aggregation (orders x ZIP codes per state; unmatched states count once).
+	measure 'Join Inflation Rows' =
+			SUMX (
+			    VALUES ( 'Orders'[State] ),
+			    VAR _orders = [Orders]
+			    VAR _zips = [ZIP Codes in Order States]
+			    RETURN
+			        _orders * COALESCE ( _zips, 1 )
+			)
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: f329e074-d33d-4002-861f-4c6f05bca099
+
+	/// Code pattern 11: join inflation rows divided by orders; how many times the naive join over-counts orders.
+	measure 'Join Inflation Factor' = DIVIDE ( [Join Inflation Rows], [Orders] )
+		formatString: #,##0.0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 44b78b7c-35ec-4a49-b1ee-34f6eac50185
+
+	/// Orders whose ZIP code has no record in the census table.
+	measure 'Orders ZIP Not in Census' = CALCULATE ( [Orders], KEEPFILTERS ( ISBLANK ( 'ZipCensus'[zcta5] ) ) )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 9bddbcf3-16b9-4686-8485-35a3f83f55fc
+
+	/// Code pattern 12: orders that contain the most popular product.
+	measure 'Top Product Orders' =
+			VAR _p = [Top Product Id]
+			RETURN
+			    CALCULATE (
+			        DISTINCTCOUNT ( 'OrderLines'[OrderId] ),
+			        KEEPFILTERS ( 'OrderLines'[ProductId] = _p )
+			    )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: 7db11c82-be3b-4e1f-ae10-b2be0e63822f
+
+	/// Code pattern 12: number of order states with no order containing the most popular product (anti-existence test, the NOT EXISTS form).
+	measure 'States without Top Product' =
+			VAR _p = [Top Product Id]
+			RETURN
+			    COUNTROWS (
+			        FILTER (
+			            VALUES ( 'Orders'[State] ),
+			            CALCULATE ( ISEMPTY ( 'OrderLines' ), 'OrderLines'[ProductId] = _p )
+			        )
+			    )
+		formatString: #,##0
+		displayFolder: 04 Rewrites and Data Quality
+		lineageTag: e537b752-6a6d-4fc9-ad82-7709e5c1eba7
+
+	/// Price chosen in the Price Threshold parameter; 0 when nothing or several values are selected.
+	measure 'Selected Price Threshold' = SELECTEDVALUE ( 'Price Threshold'[Price Threshold], 0 )
+		formatString: $#,##0
+		displayFolder: 09 Helpers
+		lineageTag: 2486ca20-c564-46f8-8c39-c54202e49876
+
+	/// Days chosen in the Active Window Days parameter; 365 when nothing or several values are selected.
+	measure 'Selected Window Days' = SELECTEDVALUE ( 'Active Window Days'[Active Window Days], 365 )
+		formatString: #,##0
+		displayFolder: 09 Helpers
+		lineageTag: 5fab8d21-1b18-4cb8-a76d-60e70d8e93a1
+
+	/// Fixed reference date for order recency (1 Oct 2016), as used in the reference patterns.
+	measure 'Order Reference Date' = DATE ( 2016, 10, 1 )
+		formatString: dd mmm yyyy
+		displayFolder: 09 Helpers
+		lineageTag: b7b2a9ac-f864-48ed-9ddc-6d0bdcd8a029
+
+	/// Code pattern 12: id of the most popular product by number of order lines across all data (ties broken by lowest id), ignoring filters.
+	measure 'Top Product Id' =
+			VAR _top =
+			    CALCULATETABLE (
+			        TOPN (
+			            1,
+			            ADDCOLUMNS (
+			                VALUES ( 'OrderLines'[ProductId] ),
+			                "@Lines", CALCULATE ( COUNTROWS ( 'OrderLines' ) )
+			            ),
+			            [@Lines], DESC,
+			            'OrderLines'[ProductId], ASC
+			        ),
+			        REMOVEFILTERS ()
+			    )
+			RETURN
+			    MAXX ( _top, 'OrderLines'[ProductId] )
+		formatString: 0
+		displayFolder: 09 Helpers
+		lineageTag: 5c1e9dd4-6ec8-4682-97f9-1a73b76eb5ed
+
+	/// Colour for the naive query variant (dark grey).
+	measure 'Colour Naive' = "#4A4D4E"
+		displayFolder: 09 Helpers
+		lineageTag: 2e2673ec-ff74-4bda-88a7-967639eb6a97
+
+	/// Colour for the recommended query variant (teal).
+	measure 'Colour Tuned' = "#007C92"
+		displayFolder: 09 Helpers
+		lineageTag: 5ab1b562-1f38-4b83-95af-d4fae1ab8590
+
+	/// Colour for alerts and exceptions (red).
+	measure 'Colour Alert' = "#E60000"
+		displayFolder: 09 Helpers
+		lineageTag: b5acb032-415c-4230-a4fd-84c71fd2a85d
+
+	/// Code pattern 13: population of the ZIP codes in context as a share of the total population of their state(s) (SUM OVER PARTITION BY state).
+	measure 'ZIP Share of State Population' =
+			VAR _pop = [Population]
+			VAR _state =
+			    CALCULATE ( [Population], REMOVEFILTERS ( 'ZipCensus' ), VALUES ( 'ZipCensus'[Stab] ) )
+			RETURN
+			    DIVIDE ( _pop, _state )
+		formatString: 0.00%
+		displayFolder: 05 Windows and Events
+		lineageTag: ce84177b-07ff-46a8-83ff-f70ee60dd427
+
+	/// Code pattern 13: the largest single-ZIP share of state population among the ZIP codes in context.
+	measure 'Top ZIP Share of State' = MAXX ( VALUES ( 'ZipCensus'[zcta5] ), [ZIP Share of State Population] )
+		formatString: 0.00%
+		displayFolder: 05 Windows and Events
+		lineageTag: c0c72df5-40c1-4e54-9b04-eb7c327b7b63
+
+	/// Code pattern 14: subscribers whose stop date falls in the selected Calendar period (the -1 events).
+	measure 'Subscriber Stops' =
+			CALCULATE (
+			    COUNTROWS ( 'Subscribers' ),
+			    USERELATIONSHIP ( 'Subscribers'[StopDate], 'Calendar'[Date] ),
+			    KEEPFILTERS ( NOT ISBLANK ( 'Subscribers'[StopDate] ) )
+			)
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 3f03c588-e202-496c-8a78-d10719978bc1
+
+	/// Code pattern 14: starts minus stops in the selected Calendar period.
+	measure 'Net Subscriber Change' = [Subscriber Starts] - [Subscriber Stops]
+		formatString: #,##0;-#,##0;0
+		displayFolder: 05 Windows and Events
+		lineageTag: 7794e489-5842-470c-a249-99be2f184e30
+
+	/// Code pattern 14 (event method): subscribers active at the end of the selected period, computed as cumulative starts minus cumulative stops. A subscriber is active on a day when started on or before it and not stopped on or before it. Subscribers without valid dates are excluded. Blank after the last subscriber date.
+	measure 'Active Subscribers' =
+			VAR _last = [Last Subscriber Date]
+			VAR _d = MIN ( MAX ( 'Calendar'[Date] ), _last )
+			RETURN
+			    IF (
+			        MIN ( 'Calendar'[Date] ) <= _last,
+			        CALCULATE (
+			            [Subscriber Starts],
+			            REMOVEFILTERS ( 'Calendar' ),
+			            'Calendar'[Date] <= _d,
+			            KEEPFILTERS ( 'Subscribers'[Has Valid Dates] = "Yes" )
+			        )
+			            - CALCULATE (
+			                [Subscriber Stops],
+			                REMOVEFILTERS ( 'Calendar' ),
+			                'Calendar'[Date] <= _d,
+			                KEEPFILTERS ( 'Subscribers'[Has Valid Dates] = "Yes" )
+			            )
+			    )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 608ef53a-fa15-4a37-a964-0fc56b23994d
+
+	/// Code pattern 14 (calendar method): the same active count obtained by testing every subscriber's start and stop date against the day (started on or before, not stopped on or before). Kept as the naive twin of Active Subscribers; both must return the same value.
+	measure 'Active Subscribers (Scan Method)' =
+			VAR _last = [Last Subscriber Date]
+			VAR _d = MIN ( MAX ( 'Calendar'[Date] ), _last )
+			RETURN
+			    IF (
+			        MIN ( 'Calendar'[Date] ) <= _last,
+			        CALCULATE (
+			            COUNTROWS ( 'Subscribers' ),
+			            REMOVEFILTERS ( 'Calendar' ),
+			            NOT ISBLANK ( 'Subscribers'[StartDate] ) && 'Subscribers'[StartDate] <= _d,
+			            ISBLANK ( 'Subscribers'[StopDate] ) || 'Subscribers'[StopDate] > _d
+			        )
+			    )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: afca33ee-e86a-4fef-a933-bb835dfbe75a
+
+	/// Distinct households that placed at least one order in the current filter context (orders without a customer record excluded).
+	measure 'Ordering Households' = CALCULATE ( DISTINCTCOUNTNOBLANK ( 'Customers'[HouseholdId] ), 'Orders' )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: f6934b81-4a3c-420e-9ac5-756d23cacf45
+
+	/// Code pattern 15 (calendar method): distinct households with an order in the window ending on the last day of the selected period (order date within the selected number of days, default 365, before that day, inclusive). Blank after the last order date.
+	measure 'Active Households' =
+			VAR _last = [Last Order Date]
+			VAR _d = MIN ( MAX ( 'Calendar'[Date] ), _last )
+			VAR _n = [Selected Window Days]
+			RETURN
+			    IF (
+			        MIN ( 'Calendar'[Date] ) <= _last,
+			        CALCULATE (
+			            DISTINCTCOUNTNOBLANK ( 'Customers'[HouseholdId] ),
+			            REMOVEFILTERS ( 'Calendar' ),
+			            CALCULATETABLE (
+			                'Orders',
+			                REMOVEFILTERS ( 'Calendar' ),
+			                'Calendar'[Date] >= _d - _n,
+			                'Calendar'[Date] <= _d
+			            )
+			        )
+			    )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 5001ea45-cbdb-4e19-9d20-1666fd6e2965
+
+	/// Code pattern 15: households becoming active in the selected period (an order with no order in the previous 365 days). Fixed 365-day window.
+	measure 'Household Entries' = SUM ( 'Household Activity'[Is Entry] )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 314cd37b-d3e7-4f53-a5c7-d406057e60d0
+
+	/// Code pattern 15: households ceasing to be active in the selected period (366 days after an order with no further order within 365 days). Fixed 365-day window; exit dates can fall after the last order date.
+	measure 'Household Exits' =
+			CALCULATE (
+			    COUNTROWS ( 'Household Activity' ),
+			    USERELATIONSHIP ( 'Household Activity'[Exit Date], 'Calendar'[Date] ),
+			    KEEPFILTERS ( NOT ISBLANK ( 'Household Activity'[Exit Date] ) )
+			)
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 3a18e49b-b80f-4d67-af6b-befce766f83b
+
+	/// Code pattern 15 (event method): active households on a 365-day window as cumulative entries minus cumulative exits. Must equal Active Households when the window is 365 days and no order-level filter is applied.
+	measure 'Active Households 365 (Event Method)' =
+			VAR _last = [Last Order Date]
+			VAR _d = MIN ( MAX ( 'Calendar'[Date] ), _last )
+			RETURN
+			    IF (
+			        MIN ( 'Calendar'[Date] ) <= _last,
+			        CALCULATE ( [Household Entries], REMOVEFILTERS ( 'Calendar' ), 'Calendar'[Date] <= _d )
+			            - CALCULATE ( [Household Exits], REMOVEFILTERS ( 'Calendar' ), 'Calendar'[Date] <= _d )
+			    )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: f3cba8ce-2454-4e1c-9339-50db1236240c
+
+	/// Code pattern 16 (window form): product ship dates on which the unit price set a new all-time maximum, counting each product's first ship date.
+	measure 'Record Price Days' = SUM ( 'Product Price History'[Is Record Price] )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 0ddac738-9ad4-4aad-b655-62faae27ccf7
+
+	/// Code pattern 16 (correlated-subquery form): record price days excluding each product's first ship date, that is, days when the price rose above every earlier price.
+	measure 'Price Increase Days' =
+			CALCULATE (
+			    [Record Price Days],
+			    KEEPFILTERS ( 'Product Price History'[Ship Day No] > 1 )
+			)
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 21f37e76-78c2-4257-a3f0-02917f070f14
+
+	/// Products with at least one shipped order line in context.
+	measure 'Products with Price History' = DISTINCTCOUNT ( 'Product Price History'[Product Id] )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: cb1e0855-cd76-487c-b930-48193f0cad38
+
+	/// Code pattern 17: the national holiday most recently preceding (or on) the latest order date in context. Intended for order-level rows.
+	measure 'Most Recent Holiday' =
+			VAR _d = MAX ( 'Orders'[OrderDate] )
+			RETURN
+			    LOOKUPVALUE ( 'Calendar'[Most Recent National Holiday], 'Calendar'[Date], _d )
+		displayFolder: 05 Windows and Events
+		lineageTag: 7d00ba4b-37ef-4e6c-b82f-744a0d3bdcb1
+
+	/// Code pattern 17: average number of days between an order and the most recent national holiday on or before it.
+	measure 'Average Days Since Holiday' = AVERAGEX ( 'Orders', RELATED ( 'Calendar'[Days Since National Holiday] ) )
+		formatString: #,##0.0
+		displayFolder: 05 Windows and Events
+		lineageTag: 4c5c5437-84ce-4efb-b050-30906ff4fe28
+
+	/// Calendar days in context that fall between the first and last order date (the trading period).
+	measure 'Order Days' =
+			VAR _first = [First Order Date]
+			VAR _last = [Last Order Date]
+			RETURN
+			    CALCULATE (
+			        COUNTROWS ( 'Calendar' ),
+			        KEEPFILTERS ( 'Calendar'[Date] >= _first && 'Calendar'[Date] <= _last )
+			    )
+		formatString: #,##0
+		displayFolder: 05 Windows and Events
+		lineageTag: 882a5dfd-04c8-4a8f-b5bb-d5071e2f1bdb
+
+	/// Orders divided by calendar days in the trading period; allows fair comparison across days-since-holiday groups of different size.
+	measure 'Orders per Day' = DIVIDE ( [Orders], [Order Days] )
+		formatString: #,##0.0
+		displayFolder: 05 Windows and Events
+		lineageTag: bf1ebf37-971e-4054-9308-955ee9353bd0
+
+	/// Footer text stating the latest order and subscriber dates in the data.
+	measure 'Data As-Of' =
+			"Orders to " & FORMAT ( [Last Order Date], "d mmm yyyy" )
+			    & "  |  Subscribers to " & FORMAT ( [Last Subscriber Date], "d mmm yyyy" )
+		displayFolder: 01 Narrative
+		lineageTag: 9d95a803-e7ce-44e0-bc1e-407d42924ee1
+
+	/// Headline sentence for the index lab page.
+	measure 'Headline Index Lab' =
+			"A price of " & FORMAT ( [Selected Price Threshold], "$#,##0" ) & " matches "
+			    & FORMAT ( [Lines at Price Threshold], "#,##0" ) & " of "
+			    & FORMAT ( [Order Lines], "#,##0" ) & " order lines ("
+			    & FORMAT ( [Price Selectivity %], "0.0%" ) & "); the lower this share, the more an index seek saves."
+		displayFolder: 01 Narrative
+		lineageTag: 40b338f2-58b3-48fd-9cfc-4b5613fdfc88
+
+	/// Headline sentence for the rewrite lab page.
+	measure 'Headline Rewrites' =
+			"Joining before aggregating turns " & FORMAT ( [Orders], "#,##0" ) & " orders into "
+			    & FORMAT ( [Join Inflation Rows], "#,##0" ) & " rows ("
+			    & FORMAT ( [Join Inflation Factor], "#,##0" ) & " times); pre-aggregation avoids it."
+		displayFolder: 01 Narrative
+		lineageTag: 728b7406-c89b-4f5f-a98f-53ef30325f99
+
+	/// Headline sentence for the subscriber base page.
+	measure 'Headline Subscriber Base' =
+			FORMAT ( [Active Subscribers], "#,##0" ) & " active subscribers at the end of the period; "
+			    & FORMAT ( [Subscriber Starts], "#,##0" ) & " starts and "
+			    & FORMAT ( [Subscriber Stops], "#,##0" ) & " stops within it."
+		displayFolder: 01 Narrative
+		lineageTag: f606e041-6a64-456b-a435-dc9321555ad5
+
+	/// Headline sentence for the household activity page.
+	measure 'Headline Households' =
+			FORMAT ( [Active Households], "#,##0" ) & " households ordered in the "
+			    & FORMAT ( [Selected Window Days], "0" ) & " days to the end of the period, out of "
+			    & FORMAT ( [Households], "#,##0" ) & " known households."
+		displayFolder: 01 Narrative
+		lineageTag: 9364258a-0759-4c99-abd1-0d6aedbaa2a9
+
+	/// Headline sentence for the prices and holidays page.
+	measure 'Headline Prices and Holidays' =
+			FORMAT ( [Price Increase Days], "#,##0" ) & " price increases to a new high across "
+			    & FORMAT ( [Products with Price History], "#,##0" ) & " products; orders arrive on average "
+			    & FORMAT ( [Average Days Since Holiday], "0.0" ) & " days after a national holiday."
+		displayFolder: 01 Narrative
+		lineageTag: 7f39f123-7870-458e-9974-2340e1b37ec0
+
+	/// Headline sentence for the geography and data quality page.
+	measure 'Headline Data Quality' =
+			FORMAT ( [Unrecognised State Orders], "#,##0" ) & " orders carry "
+			    & FORMAT ( [Unrecognised States], "#,##0" ) & " unrecognised state codes; "
+			    & FORMAT ( [Orders ZIP Not in Census], "#,##0" ) & " have a ZIP code not in the census and "
+			    & FORMAT ( [Orders without Customer], "#,##0" ) & " have no customer record."
+		displayFolder: 01 Narrative
+		lineageTag: 63656dbc-251a-47df-95b2-d9315e55a436
+
+	/// Number of query-variant timings (one per variant, engine and table size) in the current filter context.
+	measure 'Variants Timed' = COUNTROWS ( 'Benchmark Results' )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: 47690a43-66c5-4350-8948-95308ac7b361
+
+	/// Median of the per-variant median runtimes in context, in milliseconds. For one variant this is its median runtime over the timed runs.
+	measure 'Median Runtime (ms)' = MEDIAN ( 'Benchmark Results'[Median ms] )
+		formatString: #,##0.00
+		displayFolder: 06 Benchmarks
+		lineageTag: 3e9bf17d-3a30-4818-8b5c-62b421497a7f
+
+	/// Median runtime of the naive (reference starting-point) variants in context.
+	measure 'Naive Runtime (ms)' = CALCULATE ( [Median Runtime (ms)], KEEPFILTERS ( 'Benchmark Results'[Variant Role] = "Naive form" ) )
+		formatString: #,##0.00
+		displayFolder: 06 Benchmarks
+		lineageTag: d3c914c5-89e0-463b-bb20-c5aa045429dd
+
+	/// Median runtime of the recommended variants in context.
+	measure 'Recommended Runtime (ms)' = CALCULATE ( [Median Runtime (ms)], KEEPFILTERS ( 'Benchmark Results'[Variant Role] = "Recommended form" ) )
+		formatString: #,##0.00
+		displayFolder: 06 Benchmarks
+		lineageTag: 8aa54fb0-ca6e-42e7-95ab-0afde3ca9b62
+
+	/// Naive runtime divided by recommended runtime. Meaningful for one test on one engine and table size; above 1 means the recommended form is faster.
+	measure 'Variant Speed-up' = DIVIDE ( [Naive Runtime (ms)], [Recommended Runtime (ms)] )
+		formatString: #,##0.0"x"
+		displayFolder: 06 Benchmarks
+		lineageTag: 82d96dbe-322b-41cd-9c98-3344885bb2a1
+
+	/// Variants whose result differed from the first variant of the same test (order-independent checksum).
+	measure 'Variants with Different Result' = CALCULATE ( [Variants Timed], KEEPFILTERS ( 'Benchmark Results'[Result Match] = "Different result" ) )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: 1ae5e7ca-c5c5-467c-9352-74c290f7ec31
+
+	/// Number of SQL code patterns with a headline result in context.
+	measure 'Patterns Tested' = COUNTROWS ( 'Pattern Summary' )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: d241acbc-a318-42dc-88d8-498438d2e7a4
+
+	/// Headline speed-up of the recommended form over the naive form for one pattern (median of runs, as defined in Headline Comparison). Blank unless one pattern is in context.
+	measure 'Headline Speed-up' = IF ( HASONEVALUE ( 'Pattern Summary'[Pattern No] ), MAX ( 'Pattern Summary'[Speed-up] ) )
+		formatString: #,##0.0"x"
+		displayFolder: 06 Benchmarks
+		lineageTag: 42c06f8e-a3fb-440b-a420-fdc4e656927e
+
+	/// Lower end of the bootstrap 95% interval of the headline speed-up for one pattern.
+	measure 'Headline Speed-up CI Low' = IF ( HASONEVALUE ( 'Pattern Summary'[Pattern No] ), MAX ( 'Pattern Summary'[Speed-up CI Low] ) )
+		formatString: #,##0.0"x"
+		displayFolder: 06 Benchmarks
+		lineageTag: 8c2cc9bc-6f69-49a4-a988-773f3d3c6d9e
+
+	/// Upper end of the bootstrap 95% interval of the headline speed-up for one pattern.
+	measure 'Headline Speed-up CI High' = IF ( HASONEVALUE ( 'Pattern Summary'[Pattern No] ), MAX ( 'Pattern Summary'[Speed-up CI High] ) )
+		formatString: #,##0.0"x"
+		displayFolder: 06 Benchmarks
+		lineageTag: 7844f3ad-a42d-4015-83b0-7c4536fa9838
+
+	/// Median of the headline speed-ups of the patterns in context.
+	measure 'Median Headline Speed-up' = MEDIAN ( 'Pattern Summary'[Speed-up] )
+		formatString: #,##0.0"x"
+		displayFolder: 06 Benchmarks
+		lineageTag: 5aff9b88-9400-41f2-8948-61fc168d1fd3
+
+	/// Patterns whose speed-up is 10x or more at the lower end of the 95% interval.
+	measure 'Patterns with Large Gain' = CALCULATE ( [Patterns Tested], KEEPFILTERS ( 'Pattern Summary'[Gain Class Sort] = 1 ) )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: 463f451a-ad18-4908-97cd-ef33198adf80
+
+	/// Patterns whose speed-up is below 1.2x at the lower end of the 95% interval (including those where the recommended form was slower).
+	measure 'Patterns with No Gain' = CALCULATE ( [Patterns Tested], KEEPFILTERS ( 'Pattern Summary'[Gain Class Sort] = 4 ) )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: b28d07c2-4dbb-46ce-badd-604209599754
+
+	/// Patterns where a supposedly equivalent rewrite returns a different answer on this data.
+	measure 'Patterns with Correctness Finding' = CALCULATE ( [Patterns Tested], KEEPFILTERS ( 'Pattern Summary'[Has Correctness Finding] = "Yes" ) )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: fcef3f50-ce19-4181-b6be-496b777ed93b
+
+	/// Number of hypotheses in context (H1 to H13).
+	measure 'Hypotheses Tested' = COUNTROWS ( 'Hypothesis Results' )
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: f181ce3a-2992-4f1f-a2d9-582d1776b953
+
+	/// Hypotheses whose verdict is Supported (0 when none).
+	measure 'Hypotheses Supported' = CALCULATE ( [Hypotheses Tested], KEEPFILTERS ( 'Hypothesis Results'[Verdict] = "Supported" ) ) + 0
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: 975a206f-ce90-42cd-9f67-fa702f6222d8
+
+	/// Hypotheses whose verdict is Partly supported (0 when none).
+	measure 'Hypotheses Partly Supported' = CALCULATE ( [Hypotheses Tested], KEEPFILTERS ( 'Hypothesis Results'[Verdict] = "Partly supported" ) ) + 0
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: 69a74568-24a0-4a47-9116-d0e653103167
+
+	/// Hypotheses whose verdict is Rejected (0 when none).
+	measure 'Hypotheses Rejected' = CALCULATE ( [Hypotheses Tested], KEEPFILTERS ( 'Hypothesis Results'[Verdict] = "Rejected" ) ) + 0
+		formatString: #,##0
+		displayFolder: 06 Benchmarks
+		lineageTag: c651e9e7-52ef-491d-b4f1-3bc220b83231
+
+	/// Verdict of the single hypothesis in context; blank otherwise.
+	measure 'Hypothesis Verdict' = SELECTEDVALUE ( 'Hypothesis Results'[Verdict] )
+		displayFolder: 06 Benchmarks
+		lineageTag: a9163f19-bcbe-4101-9480-25b6deb81587
+
+	/// Slope of log(runtime) on log(rows) for one access path: about 1 = linear, about 0 = constant. Blank unless one access path is in context.
+	measure 'Scaling Exponent' = IF ( HASONEVALUE ( 'Scaling Curves'[Access Path] ), MAX ( 'Scaling Curves'[Scaling Exponent] ) )
+		formatString: 0.00
+		displayFolder: 06 Benchmarks
+		lineageTag: 56c90e42-87b6-4e37-ba9d-2c2cf0a8f797
+
+	/// Median runtime from the scaling curves in context (one access path at one table size gives its measured median).
+	measure 'Scaling Runtime (ms)' = MEDIAN ( 'Scaling Curves'[Median ms] )
+		formatString: #,##0.000
+		displayFolder: 06 Benchmarks
+		lineageTag: b9d3e3e1-1966-450b-9293-fe21268f0995
+
+	/// Value of the plotted point(s) from the Python notebooks. Use with one Result Set; the Unit column states the unit.
+	measure 'Result Value' = SUM ( 'Analytics Results'[Value] )
+		formatString: #,##0.####
+		displayFolder: 06 Benchmarks
+		lineageTag: 8650682a-22ef-470a-a5aa-c89fb591186f
+
+	/// Headline sentence for the executive summary page.
+	measure 'Headline Executive' =
+			VAR _p = [Patterns Tested]
+			RETURN
+			    "Of " & _p & " SQL patterns, " & [Patterns with Large Gain] & " gave a large speed-up (10x or more) and "
+			        & [Patterns with No Gain] & " gave none; " & [Patterns with Correctness Finding]
+			        & " carry a correctness finding. Hypotheses: " & [Hypotheses Supported] & " supported, "
+			        & [Hypotheses Partly Supported] & " partly supported, " & [Hypotheses Rejected] & " rejected."
+		displayFolder: 01 Narrative
+		lineageTag: d9f2eec6-0bb8-4d5d-a044-de289ab77485
+
+	/// Headline sentence for the scaling and engines page.
+	measure 'Headline Scaling' =
+			VAR _n = CALCULATE ( MAX ( 'Scaling Curves'[Rows in Table] ), REMOVEFILTERS ( 'Scaling Curves' ) )
+			VAR _scan = CALCULATE ( [Scaling Runtime (ms)], REMOVEFILTERS ( 'Scaling Curves' ), 'Scaling Curves'[Access Path] = "MAX, full scan", 'Scaling Curves'[Rows in Table] = _n )
+			VAR _idx = CALCULATE ( [Scaling Runtime (ms)], REMOVEFILTERS ( 'Scaling Curves' ), 'Scaling Curves'[Access Path] = "MAX, index edge", 'Scaling Curves'[Rows in Table] = _n )
+			VAR _k = CALCULATE ( [Scaling Exponent], REMOVEFILTERS ( 'Scaling Curves' ), 'Scaling Curves'[Access Path] = "MAX, full scan" )
+			RETURN
+			    "At " & FORMAT ( _n, "#,##0" ) & " rows a full scan for MAX takes " & FORMAT ( _scan, "#,##0" ) & " ms and an index lookup "
+			        & FORMAT ( _idx, "0.00" ) & " ms (" & FORMAT ( DIVIDE ( _scan, _idx ), "#,##0" ) & " times faster); scan cost grows with exponent "
+			        & FORMAT ( _k, "0.00" ) & " (1 = linear)."
+		displayFolder: 01 Narrative
+		lineageTag: b85d8acb-d5a2-4fc3-bb84-cfa94f3a3c75
+
+	/// Headline sentence for the pattern detail (drill-through) page; blank unless one pattern is selected.
+	measure 'Headline Pattern' =
+			IF (
+			    HASONEVALUE ( 'Pattern Summary'[Pattern No] ),
+			    VAR _f = SELECTEDVALUE ( 'Pattern Summary'[Correctness Finding] )
+			    RETURN
+			        SELECTEDVALUE ( 'Pattern'[Pattern] ) & ": recommended form " & FORMAT ( [Headline Speed-up], "#,##0.0" ) & "x the speed of the naive form (95% interval "
+			            & FORMAT ( [Headline Speed-up CI Low], "#,##0.0" ) & " to " & FORMAT ( [Headline Speed-up CI High], "#,##0.0" ) & "). "
+			            & IF ( ISBLANK ( _f ) || _f = "", "No correctness finding.", "Correctness finding: " & _f )
+			)
+		displayFolder: 01 Narrative
+		lineageTag: b88eacf4-2df2-48a1-9512-35f1794afebe
+
+	/// Colour for a hypothesis verdict: teal = Supported, grey = Partly supported, red = Rejected.
+	measure 'Colour Verdict' = SWITCH ( SELECTEDVALUE ( 'Hypothesis Results'[Verdict] ), "Supported", "#007C92", "Partly supported", "#7F8182", "Rejected", "#E60000" )
+		displayFolder: 09 Helpers
+		lineageTag: 6454f1d2-d5a7-4aef-a8b3-7f2d59f58e71
+
+	/// Colour for a variant role: dark grey = naive form, teal = recommended form, light grey = alternative.
+	measure 'Colour Variant Role' = SWITCH ( SELECTEDVALUE ( 'Benchmark Results'[Variant Role] ), "Naive form", "#4A4D4E", "Recommended form", "#007C92", "#B0B2B3" )
+		displayFolder: 09 Helpers
+		lineageTag: 607dbd90-9c18-4c37-b892-28f78f1dc883
+
+	/// Colour for a pattern's gain class: teal = large, light teal = material, grey = small, red = none.
+	measure 'Colour Gain Class' = SWITCH ( SELECTEDVALUE ( 'Pattern Summary'[Gain Class Sort] ), 1, "#007C92", 2, "#5FB4C3", 3, "#B0B2B3", 4, "#E60000" )
+		displayFolder: 09 Helpers
+		lineageTag: b9cc735d-cf86-42c2-b45a-e667a6b3896f
+
+	column 'Measure Holder'
+		isHidden
+		lineageTag: 6620d6c6-017b-4b52-aa6a-e1463bba28cf
+		isNameInferred
+		sourceColumn: [Measure Holder]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Measure Holder", BLANK () )
+

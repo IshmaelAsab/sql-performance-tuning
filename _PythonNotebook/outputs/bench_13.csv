@@ -1,0 +1,12 @@
+notebook,pattern_no,test,variant,variant_type,engine,n_rows,runs,median_ms,iqr_ms,min_ms,result_rows,checksum,result_match,plan_type,note
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),naive,DuckDB,286017,7,1774.0842000348493,177.51644997042604,1483.9022000087425,1681,7306810c55bf,True,columnar scan + hash join,
+13,16,"record price days, all products",Window: running MAX + LAG,tuned,DuckDB,286017,7,107.77729999972507,13.929599983384833,105.0942000001669,1681,7306810c55bf,True,columnar scan + window,
+13,16,"record price days, all products",Window as printed (first day counts),alt,DuckDB,286017,7,117.14010004652664,19.388699991395697,105.62430002028123,4040,323ae134d0c7,False,columnar scan + window,
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),naive,SQLite,81760,3,3303.2884999993257,618.5859499964863,3296.757099975366,701,2c1b1b49d2d8,True,covering index scan + correlated subquery + covering index seek,
+13,16,"record price days, 40% of products",Window: running MAX + LAG,tuned,SQLite,81760,3,125.77410001540557,1.1939500109292567,125.42479997500777,701,2c1b1b49d2d8,True,covering index scan + table scan + sort,
+13,16,"record price days, 40% of products",Window as printed (first day counts),alt,SQLite,81760,3,127.7727999840863,7.191500015323982,122.52749997423962,1616,bbe614c14b62,False,covering index scan + table scan + sort,
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),naive,SQLite,31115,7,77.11159996688366,3.5178999532945454,75.42830001330003,31115,a7550b6ca9c5,True,table scan + correlated subquery + covering index seek,
+13,17,"most recent holiday, 2015 orders",Window carry-forward,alt,SQLite,31115,7,224.1974999778904,3.1974500161595643,215.69380001164973,31115,a7550b6ca9c5,True,table scan + covering index seek + sort,
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),naive,DuckDB,31115,7,49.145600001793355,4.655749973608181,47.1982000162825,31115,a7550b6ca9c5,True,columnar scan + hash join,
+13,17,"most recent holiday, 2015 orders",Window carry-forward,alt,DuckDB,31115,7,63.58039996121079,17.5392999954056,60.866399959195405,31115,a7550b6ca9c5,True,columnar scan + hash join + window,
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),tuned,DuckDB,31115,7,30.302499944809824,0.9271500166505575,30.091899971012026,31115,a7550b6ca9c5,True,columnar scan,

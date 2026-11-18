@@ -1,0 +1,15 @@
+{
+ "python": "3.12.10",
+ "os": "Windows-10-10.0.19045-SP0",
+ "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+ "logical_cpus": 4,
+ "sqlite": "3.49.1",
+ "duckdb": "1.5.3",
+ "pandas": "2.3.3",
+ "numpy": "2.4.4",
+ "scipy": "1.17.1",
+ "matplotlib": "3.10.9",
+ "repeats": 7,
+ "warmup": 1,
+ "seed": 42
+}

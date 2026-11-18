@@ -1,0 +1,1936 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,1,0.2203999902121722
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,2,0.1469000126235187
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,3,0.1844000071287155
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,4,0.1966999843716621
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,5,0.1380000030621886
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,6,0.1770000089891255
+3,1,access paths,First row (LIMIT 1),SQLite,10000.0,7,0.1355999847874045
+3,1,access paths,"MAX, full scan",SQLite,10000.0,1,0.7519999635405838
+3,1,access paths,"MAX, full scan",SQLite,10000.0,2,0.7855999865569174
+3,1,access paths,"MAX, full scan",SQLite,10000.0,3,0.8384999819099903
+3,1,access paths,"MAX, full scan",SQLite,10000.0,4,1.003700017463416
+3,1,access paths,"MAX, full scan",SQLite,10000.0,5,1.3128999853506684
+3,1,access paths,"MAX, full scan",SQLite,10000.0,6,1.296199974603951
+3,1,access paths,"MAX, full scan",SQLite,10000.0,7,0.8493000059388578
+3,1,access paths,"MAX, index edge",SQLite,10000.0,1,0.139600015245378
+3,1,access paths,"MAX, index edge",SQLite,10000.0,2,0.1535999472253024
+3,1,access paths,"MAX, index edge",SQLite,10000.0,3,0.1624000142328441
+3,1,access paths,"MAX, index edge",SQLite,10000.0,4,0.1342999748885631
+3,1,access paths,"MAX, index edge",SQLite,10000.0,5,0.1350000384263694
+3,1,access paths,"MAX, index edge",SQLite,10000.0,6,0.1335999695584178
+3,1,access paths,"MAX, index edge",SQLite,10000.0,7,0.2001000102609396
+3,1,access paths,Median row by full sort,SQLite,10000.0,1,6.776899972464889
+3,1,access paths,Median row by full sort,SQLite,10000.0,2,6.464299978688359
+3,1,access paths,Median row by full sort,SQLite,10000.0,3,6.439300021156669
+3,1,access paths,Median row by full sort,SQLite,10000.0,4,6.485200021415949
+3,1,access paths,Median row by full sort,SQLite,10000.0,5,6.452000001445413
+3,1,access paths,Median row by full sort,SQLite,10000.0,6,6.332099961582571
+3,1,access paths,Median row by full sort,SQLite,10000.0,7,7.193800003733486
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,1,0.7200000109151006
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,2,0.7265000022016466
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,3,0.7068000268191099
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,4,0.6936999852769077
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,5,0.6744999554939568
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,6,0.6644999957643449
+3,1,access paths,"MAX, columnar scan",DuckDB,10000.0,7,0.7036000024527311
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,1,0.1991000026464462
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,2,0.1917000045068562
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,3,0.1384000061079859
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,4,0.1348000369034707
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,5,0.1362999901175499
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,6,0.1350999809801578
+3,1,access paths,First row (LIMIT 1),SQLite,30000.0,7,0.1367999939247965
+3,1,access paths,"MAX, full scan",SQLite,30000.0,1,2.1522999741137028
+3,1,access paths,"MAX, full scan",SQLite,30000.0,2,2.057100005913526
+3,1,access paths,"MAX, full scan",SQLite,30000.0,3,2.123399986885488
+3,1,access paths,"MAX, full scan",SQLite,30000.0,4,2.035699959378689
+3,1,access paths,"MAX, full scan",SQLite,30000.0,5,2.058400015812367
+3,1,access paths,"MAX, full scan",SQLite,30000.0,6,2.0253999973647296
+3,1,access paths,"MAX, full scan",SQLite,30000.0,7,2.6064999983645976
+3,1,access paths,"MAX, index edge",SQLite,30000.0,1,0.1424000365659594
+3,1,access paths,"MAX, index edge",SQLite,30000.0,2,0.1387999509461224
+3,1,access paths,"MAX, index edge",SQLite,30000.0,3,0.1354000414721667
+3,1,access paths,"MAX, index edge",SQLite,30000.0,4,0.1776999561116099
+3,1,access paths,"MAX, index edge",SQLite,30000.0,5,0.1359999878332018
+3,1,access paths,"MAX, index edge",SQLite,30000.0,6,0.1363999908789992
+3,1,access paths,"MAX, index edge",SQLite,30000.0,7,0.1347000361420214
+3,1,access paths,Median row by full sort,SQLite,30000.0,1,22.458499995991588
+3,1,access paths,Median row by full sort,SQLite,30000.0,2,23.09360000072047
+3,1,access paths,Median row by full sort,SQLite,30000.0,3,20.625900011509657
+3,1,access paths,Median row by full sort,SQLite,30000.0,4,22.556399984750897
+3,1,access paths,Median row by full sort,SQLite,30000.0,5,22.72070001345128
+3,1,access paths,Median row by full sort,SQLite,30000.0,6,21.89260005252436
+3,1,access paths,Median row by full sort,SQLite,30000.0,7,23.26099999481812
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,1,1.1674999841488898
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,2,1.0679999832063911
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,3,1.2356999795883894
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,4,0.9590000263415276
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,5,0.8443000260740519
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,6,1.0328000062145293
+3,1,access paths,"MAX, columnar scan",DuckDB,30000.0,7,0.9273000177927316
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,1,0.1991000026464462
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,2,0.153500004671514
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,3,0.1524999970570206
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,4,0.167099991813302
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,5,0.1536000054329633
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,6,0.1763000036589801
+3,1,access paths,First row (LIMIT 1),SQLite,100000.0,7,0.1642000279389321
+3,1,access paths,"MAX, full scan",SQLite,100000.0,1,7.63609999557957
+3,1,access paths,"MAX, full scan",SQLite,100000.0,2,8.543199975974858
+3,1,access paths,"MAX, full scan",SQLite,100000.0,3,8.91169998794794
+3,1,access paths,"MAX, full scan",SQLite,100000.0,4,6.777099973987788
+3,1,access paths,"MAX, full scan",SQLite,100000.0,5,7.301600009668618
+3,1,access paths,"MAX, full scan",SQLite,100000.0,6,7.920200005173683
+3,1,access paths,"MAX, full scan",SQLite,100000.0,7,6.634099991060793
+3,1,access paths,"MAX, index edge",SQLite,100000.0,1,0.1447999966330826
+3,1,access paths,"MAX, index edge",SQLite,100000.0,2,0.1391000114381313
+3,1,access paths,"MAX, index edge",SQLite,100000.0,3,0.1369999954476952
+3,1,access paths,"MAX, index edge",SQLite,100000.0,4,0.2484999713487923
+3,1,access paths,"MAX, index edge",SQLite,100000.0,5,0.2386000123806297
+3,1,access paths,"MAX, index edge",SQLite,100000.0,6,0.152900000102818
+3,1,access paths,"MAX, index edge",SQLite,100000.0,7,0.1356999855488538
+3,1,access paths,Median row by full sort,SQLite,100000.0,1,76.7904999665916
+3,1,access paths,Median row by full sort,SQLite,100000.0,2,81.99809998041019
+3,1,access paths,Median row by full sort,SQLite,100000.0,3,83.85180000914261
+3,1,access paths,Median row by full sort,SQLite,100000.0,4,79.57479998003691
+3,1,access paths,Median row by full sort,SQLite,100000.0,5,81.37029997305945
+3,1,access paths,Median row by full sort,SQLite,100000.0,6,80.70369996130466
+3,1,access paths,Median row by full sort,SQLite,100000.0,7,81.69289998477325
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,1,1.959900022484362
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,2,1.797400007490069
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,3,1.3260000268928709
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,4,1.379699970129877
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,5,1.375499996356666
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,6,1.4472000184468925
+3,1,access paths,"MAX, columnar scan",DuckDB,100000.0,7,1.3050000416114926
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,1,0.1575999776832759
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,2,0.141400028951466
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,3,0.1395999570377171
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,4,0.1358999870717525
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,5,0.1371999969705939
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,6,0.1361999893561005
+3,1,access paths,First row (LIMIT 1),SQLite,300000.0,7,0.1381000038236379
+3,1,access paths,"MAX, full scan",SQLite,300000.0,1,27.60799997486174
+3,1,access paths,"MAX, full scan",SQLite,300000.0,2,22.58240000810474
+3,1,access paths,"MAX, full scan",SQLite,300000.0,3,25.19770001526922
+3,1,access paths,"MAX, full scan",SQLite,300000.0,4,23.45249999780208
+3,1,access paths,"MAX, full scan",SQLite,300000.0,5,24.45530000841245
+3,1,access paths,"MAX, full scan",SQLite,300000.0,6,23.934900003951043
+3,1,access paths,"MAX, full scan",SQLite,300000.0,7,24.631300009787083
+3,1,access paths,"MAX, index edge",SQLite,300000.0,1,0.1428000396117568
+3,1,access paths,"MAX, index edge",SQLite,300000.0,2,0.1512999879196286
+3,1,access paths,"MAX, index edge",SQLite,300000.0,3,0.1424000365659594
+3,1,access paths,"MAX, index edge",SQLite,300000.0,4,0.1372999977320432
+3,1,access paths,"MAX, index edge",SQLite,300000.0,5,0.1358999870717525
+3,1,access paths,"MAX, index edge",SQLite,300000.0,6,0.1351999817416072
+3,1,access paths,"MAX, index edge",SQLite,300000.0,7,0.1348999794572591
+3,1,access paths,Median row by full sort,SQLite,300000.0,1,253.822400001809
+3,1,access paths,Median row by full sort,SQLite,300000.0,2,259.5390999922529
+3,1,access paths,Median row by full sort,SQLite,300000.0,3,251.46220001624897
+3,1,access paths,Median row by full sort,SQLite,300000.0,4,254.3117999448441
+3,1,access paths,Median row by full sort,SQLite,300000.0,5,248.17840004106984
+3,1,access paths,Median row by full sort,SQLite,300000.0,6,259.997499990277
+3,1,access paths,Median row by full sort,SQLite,300000.0,7,250.92220003716648
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,1,1.8013000371865928
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,2,1.7642999882809818
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,3,1.8836000235751271
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,4,1.8233999726362529
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,5,2.075799973681569
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,6,1.9025999936275184
+3,1,access paths,"MAX, columnar scan",DuckDB,300000.0,7,1.9574000034481287
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,1,0.1478000194765627
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,2,0.1381000038236379
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,3,0.1357999863103032
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,4,0.1739000435918569
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,5,0.1355000422336161
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,6,0.1353999832645058
+3,1,access paths,First row (LIMIT 1),SQLite,1000000.0,7,0.1343999756500125
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,1,75.29730000533164
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,2,76.93949999520555
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,3,76.79229998029768
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,4,78.93560000229627
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,5,79.13880003616214
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,6,78.93990003503859
+3,1,access paths,"MAX, full scan",SQLite,1000000.0,7,80.15160000650212
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,1,0.1449999981559813
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,2,0.1407999661751091
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,3,0.1397000160068273
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,4,0.2174999681301415
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,5,0.2501000417396426
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,6,0.1624000142328441
+3,1,access paths,"MAX, index edge",SQLite,1000000.0,7,0.1400000182911753
+3,1,access paths,Median row by full sort,SQLite,1000000.0,1,912.4577000038698
+3,1,access paths,Median row by full sort,SQLite,1000000.0,2,913.605900015682
+3,1,access paths,Median row by full sort,SQLite,1000000.0,3,962.8246999927796
+3,1,access paths,Median row by full sort,SQLite,1000000.0,4,921.6735999798402
+3,1,access paths,Median row by full sort,SQLite,1000000.0,5,961.7782999994232
+3,1,access paths,Median row by full sort,SQLite,1000000.0,6,965.8859000192024
+3,1,access paths,Median row by full sort,SQLite,1000000.0,7,954.4703999999912
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,1,3.56330000795424
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,2,3.617700014729053
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,3,3.543399972841144
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,4,3.538799996022135
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,5,4.626600013580173
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,6,3.590299980714917
+3,1,access paths,"MAX, columnar scan",DuckDB,1000000.0,7,3.57220001751557
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,1,0.1589999883435666
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,2,0.1775000127963721
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,3,0.1526999985799193
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,4,0.1468999544158578
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,5,0.1537000061944127
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,6,0.1487000263296067
+3,1,access paths,First row (LIMIT 1),SQLite,3000000.0,7,0.1456000027246773
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,1,244.11219998728484
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,2,237.86590003874156
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,3,240.156699961517
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,4,303.8370999856852
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,5,254.2536999681033
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,6,238.92510001314804
+3,1,access paths,"MAX, full scan",SQLite,3000000.0,7,239.01769996155053
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,1,0.1441000495105981
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,2,0.1778000150807202
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,3,0.1369999954476952
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,4,0.1363999908789992
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,5,0.1392000121995806
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,6,0.1365999924018979
+3,1,access paths,"MAX, index edge",SQLite,3000000.0,7,0.1576999784447252
+3,1,access paths,Median row by full sort,SQLite,3000000.0,1,2942.776500014588
+3,1,access paths,Median row by full sort,SQLite,3000000.0,2,2994.1250000265427
+3,1,access paths,Median row by full sort,SQLite,3000000.0,3,2930.4250000277534
+3,1,access paths,Median row by full sort,SQLite,3000000.0,4,3228.4476999775507
+3,1,access paths,Median row by full sort,SQLite,3000000.0,5,2945.909100002609
+3,1,access paths,Median row by full sort,SQLite,3000000.0,6,2945.053600007668
+3,1,access paths,Median row by full sort,SQLite,3000000.0,7,3303.555799997412
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,1,10.1579999900423
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,2,9.29110002471134
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,3,9.333699999842793
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,4,9.332899993751198
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,5,9.297600015997888
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,6,9.072799992281944
+3,1,access paths,"MAX, columnar scan",DuckDB,3000000.0,7,10.450399946421385
+4,2,recency filter,CTE,SQLite,192983.0,1,34.668900014366955
+4,2,recency filter,CTE,SQLite,192983.0,2,35.09220003616065
+4,2,recency filter,CTE,SQLite,192983.0,3,59.448399988468736
+4,2,recency filter,CTE,SQLite,192983.0,4,62.54119996447116
+4,2,recency filter,CTE,SQLite,192983.0,5,58.32449998706579
+4,2,recency filter,CTE,SQLite,192983.0,6,31.51569998590276
+4,2,recency filter,CTE,SQLite,192983.0,7,31.256399990525097
+4,2,recency filter,Inline expression,SQLite,192983.0,1,31.7833999870345
+4,2,recency filter,Inline expression,SQLite,192983.0,2,30.423100048210472
+4,2,recency filter,Inline expression,SQLite,192983.0,3,33.77760003786534
+4,2,recency filter,Inline expression,SQLite,192983.0,4,42.66410000855103
+4,2,recency filter,Inline expression,SQLite,192983.0,5,31.252200016751885
+4,2,recency filter,Inline expression,SQLite,192983.0,6,33.72610005317256
+4,2,recency filter,Inline expression,SQLite,192983.0,7,31.34039998985827
+4,2,recency filter,Bare-column range,SQLite,192983.0,1,19.925800035707653
+4,2,recency filter,Bare-column range,SQLite,192983.0,2,18.4807000332512
+4,2,recency filter,Bare-column range,SQLite,192983.0,3,18.912200001068413
+4,2,recency filter,Bare-column range,SQLite,192983.0,4,19.44569998886436
+4,2,recency filter,Bare-column range,SQLite,192983.0,5,18.761000013910238
+4,2,recency filter,Bare-column range,SQLite,192983.0,6,18.25749996351078
+4,2,recency filter,Bare-column range,SQLite,192983.0,7,18.104600021615624
+4,2,recency filter,CTE,DuckDB,192983.0,1,5.375400010962039
+4,2,recency filter,CTE,DuckDB,192983.0,2,5.357700050808489
+4,2,recency filter,CTE,DuckDB,192983.0,3,5.226800043601543
+4,2,recency filter,CTE,DuckDB,192983.0,4,4.887100018095225
+4,2,recency filter,CTE,DuckDB,192983.0,5,5.157599982339889
+4,2,recency filter,CTE,DuckDB,192983.0,6,5.253999959677458
+4,2,recency filter,CTE,DuckDB,192983.0,7,4.845099989324808
+4,2,recency filter,Inline expression,DuckDB,192983.0,1,4.540800000540912
+4,2,recency filter,Inline expression,DuckDB,192983.0,2,4.721700039226562
+4,2,recency filter,Inline expression,DuckDB,192983.0,3,4.539000045042485
+4,2,recency filter,Inline expression,DuckDB,192983.0,4,3.991000005044043
+4,2,recency filter,Inline expression,DuckDB,192983.0,5,4.942999978084117
+4,2,recency filter,Inline expression,DuckDB,192983.0,6,5.01219998113811
+4,2,recency filter,Inline expression,DuckDB,192983.0,7,4.374600015580654
+4,2,recency filter,Bare-column range,DuckDB,192983.0,1,4.273099999409169
+4,2,recency filter,Bare-column range,DuckDB,192983.0,2,4.060900013428181
+4,2,recency filter,Bare-column range,DuckDB,192983.0,3,4.126099986024201
+4,2,recency filter,Bare-column range,DuckDB,192983.0,4,4.306900023948401
+4,2,recency filter,Bare-column range,DuckDB,192983.0,5,4.773700027726591
+4,2,recency filter,Bare-column range,DuckDB,192983.0,6,4.109799978323281
+4,2,recency filter,Bare-column range,DuckDB,192983.0,7,4.056699981447309
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,1,141.77399995969608
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,2,142.13870000094175
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,3,139.7648000274785
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,4,140.7294999808073
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,5,138.0994999781251
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,6,142.5551999709569
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,7,142.3685000045225
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,1,98.49509998457506
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,2,101.43879998940974
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,3,92.41419995669276
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,4,92.54440001677722
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,5,92.98840002156794
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,6,96.46050003357232
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,7,95.60030000284314
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,1,113.37670002831146
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,2,121.68129999190568
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,3,114.40690001472832
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,4,113.95820003235713
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,5,113.65930002648383
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,6,116.96640000445768
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,7,117.71850002696738
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,1,9.866999986115845
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,2,12.042300018947572
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,3,9.758299973327668
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,4,9.702700015623122
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,5,11.769500037189571
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,6,11.338000011164697
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,7,10.578199988231065
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,1,10.031300014816225
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,2,8.494200010318309
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,3,9.933799970895052
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,4,8.860500005539507
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,5,8.946600020863116
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,6,8.77120002405718
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,7,8.77549999859184
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,1,2.1498999558389187
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,2,2.4198999744839966
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,3,2.447800012305379
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,4,2.676100004464388
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,5,2.805600001011044
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,6,2.2470999974757437
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,7,2.250599965918809
+4,2,engine: Revenue by state,same SQL,SQLite,,1,145.2469999785535
+4,2,engine: Revenue by state,same SQL,SQLite,,2,160.74389999266714
+4,2,engine: Revenue by state,same SQL,SQLite,,3,150.11590003268793
+4,2,engine: Revenue by state,same SQL,SQLite,,4,149.22000002115965
+4,2,engine: Revenue by state,same SQL,SQLite,,5,150.14119999250397
+4,2,engine: Revenue by state,same SQL,SQLite,,6,151.49130002828315
+4,2,engine: Revenue by state,same SQL,SQLite,,7,166.37079999782145
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,1,142.91140000568703
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,2,137.9993000300601
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,3,143.14469997771084
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,4,138.13629996730015
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,5,138.34389997646213
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,6,140.8104000147432
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,7,142.26610003970563
+4,2,engine: Subscribers by market and channel,same SQL,SQLite,,1,7580.892400001176
+4,2,engine: Subscribers by market and channel,same SQL,SQLite,,2,7308.560100034811
+4,2,engine: Subscribers by market and channel,same SQL,SQLite,,3,7346.524300053716
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,1,1665.1640000054613
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,2,1669.614000013098
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,3,1679.7450000303795
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,4,1672.5881000165828
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,5,1668.013799993787
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,6,1690.9567000111565
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,7,1686.237899994012
+4,2,engine: Revenue by state,same SQL,DuckDB,,1,21.931600000243638
+4,2,engine: Revenue by state,same SQL,DuckDB,,2,20.55310003925115
+4,2,engine: Revenue by state,same SQL,DuckDB,,3,21.59790002042428
+4,2,engine: Revenue by state,same SQL,DuckDB,,4,20.86509997025132
+4,2,engine: Revenue by state,same SQL,DuckDB,,5,19.671999965794384
+4,2,engine: Revenue by state,same SQL,DuckDB,,6,21.886900009121742
+4,2,engine: Revenue by state,same SQL,DuckDB,,7,19.37230001203716
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,1,17.184399999678135
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,2,18.150500021874905
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,3,17.83550000982359
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,4,19.64890002273023
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,5,18.64460000069812
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,6,19.104700011666864
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,7,18.24960001977161
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,1,88.5751000023447
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,2,92.0126999844797
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,3,88.43429997796193
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,4,88.75850000185892
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,5,101.57810000237076
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,6,115.63159996876492
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,7,89.75819998886436
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,1,74.19559999834746
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,2,89.15940002771094
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,3,85.86639998247847
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,4,78.09660001657903
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,5,110.29369995230807
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,6,95.47860000748187
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,7,86.27580001484603
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,1,163.13960001571104
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,2,173.1395999668166
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,3,158.74629997415468
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,4,160.72200000053272
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,5,161.71879996545613
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,6,162.72909997496754
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,7,161.64499998558313
+5,3,A. Unnecessary join,Count Orders,SQLite,,1,0.3554999711923301
+5,3,A. Unnecessary join,Count Orders,SQLite,,2,0.3591999993659556
+5,3,A. Unnecessary join,Count Orders,SQLite,,3,0.291300006210804
+5,3,A. Unnecessary join,Count Orders,SQLite,,4,0.3055999986827373
+5,3,A. Unnecessary join,Count Orders,SQLite,,5,0.3170000272803008
+5,3,A. Unnecessary join,Count Orders,SQLite,,6,0.2858999650925398
+5,3,A. Unnecessary join,Count Orders,SQLite,,7,0.2826999989338219
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,1,14.214300026651472
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,2,16.079100023489445
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,3,16.411999997217208
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,4,15.206000010948628
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,5,16.05179999023676
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,6,16.928100027143955
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,7,23.273899976629764
+5,3,A. Unnecessary join,Count Orders,DuckDB,,1,0.485299970023334
+5,3,A. Unnecessary join,Count Orders,DuckDB,,2,0.4469000268727541
+5,3,A. Unnecessary join,Count Orders,DuckDB,,3,0.5441999528557062
+5,3,A. Unnecessary join,Count Orders,DuckDB,,4,0.4612000193446874
+5,3,A. Unnecessary join,Count Orders,DuckDB,,5,0.5308999679982662
+5,3,A. Unnecessary join,Count Orders,DuckDB,,6,0.5064000142738223
+5,3,A. Unnecessary join,Count Orders,DuckDB,,7,0.6211000145412982
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,1,15.342800004873425
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,2,16.120399988722056
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,3,14.251000015065074
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,4,14.085799979511648
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,5,14.290899969637394
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,6,14.322899980470538
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,7,14.09160002367571
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,1,4.190300009213388
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,2,4.8970000352710485
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,3,4.918000020552427
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,4,4.747800005134195
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,5,4.716600000392646
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,6,4.167900013271719
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,7,4.6993999858386815
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,1,2.1691000438295305
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,2,2.3101000115275383
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,3,2.2347000194713478
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,4,1.7161999712698162
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,5,1.7683000187389553
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,6,1.9622999825514853
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,7,2.2532999864779413
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,1,1.7813000013120472
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,2,1.8600999610498548
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,3,1.9131000153720377
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,4,1.7535999650135636
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,5,1.807300024665892
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,6,2.0625999895855784
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,7,2.008399984333664
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,1,554.7947999439202
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,2,433.1087999744341
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,3,360.27579999063164
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,4,351.12939996179193
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,5,296.1644000024535
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,6,433.2853999803774
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,7,335.3167999885045
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,1,315.73769997339696
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,2,239.47180004324764
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,3,259.08290001098067
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,4,288.50450000027195
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,5,272.55269995657727
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,6,268.406999995932
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,7,269.3462000461295
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,1,604.6451000147499
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,2,601.5810000244528
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,3,605.7791999774054
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,4,617.247199988924
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,5,626.7567999893799
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,6,608.0934000201523
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,7,599.8912999639288
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,1,583.8886999990791
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,2,565.2929000207223
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,3,607.5293999747373
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,4,565.2404999709688
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,5,623.7239000038244
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,6,568.8791999709792
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,7,709.4987999880686
+5,3,D. UNION of disjoint sets,UNION,SQLite,,1,121.76319997524844
+5,3,D. UNION of disjoint sets,UNION,SQLite,,2,141.79359999252483
+5,3,D. UNION of disjoint sets,UNION,SQLite,,3,115.36629998590796
+5,3,D. UNION of disjoint sets,UNION,SQLite,,4,118.75269998563454
+5,3,D. UNION of disjoint sets,UNION,SQLite,,5,125.88419998064636
+5,3,D. UNION of disjoint sets,UNION,SQLite,,6,120.1112999697216
+5,3,D. UNION of disjoint sets,UNION,SQLite,,7,116.96600000141189
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,1,129.2387000285089
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,2,111.07179999817164
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,3,100.42999999132007
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,4,96.17159998742864
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,5,96.80130000924692
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,6,100.21850001066925
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,7,91.502399998717
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,1,50.48450001049787
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,2,47.72069997852668
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,3,51.72489996766672
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,4,53.78359998576343
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,5,54.38950000097975
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,6,52.31849994743243
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,7,50.5976999993436
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,1,40.46320001361892
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,2,38.03749999497086
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,3,39.10589998122305
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,4,40.533099963795394
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,5,38.86189998593181
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,6,38.09990000445396
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,7,39.40859995782375
+5,3,E. More columns than needed,SELECT *,SQLite,,1,199.5139999780804
+5,3,E. More columns than needed,SELECT *,SQLite,,2,193.15299997106197
+5,3,E. More columns than needed,SELECT *,SQLite,,3,187.07220000214875
+5,3,E. More columns than needed,SELECT *,SQLite,,4,195.59159997152165
+5,3,E. More columns than needed,SELECT *,SQLite,,5,185.6645999941975
+5,3,E. More columns than needed,SELECT *,SQLite,,6,188.03849996766075
+5,3,E. More columns than needed,SELECT *,SQLite,,7,191.2771000061184
+5,3,E. More columns than needed,SELECT two columns,SQLite,,1,64.56729996716604
+5,3,E. More columns than needed,SELECT two columns,SQLite,,2,65.32110000262037
+5,3,E. More columns than needed,SELECT two columns,SQLite,,3,65.67350000841543
+5,3,E. More columns than needed,SELECT two columns,SQLite,,4,67.46160000329837
+5,3,E. More columns than needed,SELECT two columns,SQLite,,5,66.48149999091402
+5,3,E. More columns than needed,SELECT two columns,SQLite,,6,66.40440004412085
+5,3,E. More columns than needed,SELECT two columns,SQLite,,7,65.14090002747253
+5,3,E. More columns than needed,SELECT *,DuckDB,,1,264.2045000102371
+5,3,E. More columns than needed,SELECT *,DuckDB,,2,263.0102999974042
+5,3,E. More columns than needed,SELECT *,DuckDB,,3,254.65000001713636
+5,3,E. More columns than needed,SELECT *,DuckDB,,4,263.2197000202723
+5,3,E. More columns than needed,SELECT *,DuckDB,,5,258.4487000131048
+5,3,E. More columns than needed,SELECT *,DuckDB,,6,264.1207000124268
+5,3,E. More columns than needed,SELECT *,DuckDB,,7,260.93350001610816
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,1,153.5320000257343
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,2,144.7067999979481
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,3,137.54530000733212
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,4,145.80359996762127
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,5,141.5809000027366
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,6,187.52820004010573
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,7,188.78110003424808
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,1,142.0293000410311
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,2,144.86670005135238
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,3,140.6004999880679
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,4,139.61250003194436
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,5,146.5007000369951
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,6,151.35749999899417
+6,4,"equality, full rows",Table scan (no index),SQLite,286017.0,7,140.04490000661465
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,1,128.35319997975603
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,2,127.55750003270803
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,3,122.66559997806326
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,4,127.09319998975845
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,5,120.73660001624376
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,6,120.11229997733608
+6,4,"equality, full rows",Index on TotalPrice (forced),SQLite,286017.0,7,120.76929997419938
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,1,120.52200001198798
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,2,123.55310004204512
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,3,121.32720003137364
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,4,123.4194000135176
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,5,124.95339999441056
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,6,120.91640004655346
+6,4,"equality, full rows",Optimiser's choice,SQLite,286017.0,7,119.11219998728484
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,1,33.21470000082627
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,2,31.94630000507459
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,3,31.949799973517656
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,4,32.00509998714551
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,5,34.56780000124127
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,6,32.46939997188747
+6,4,equality + residual predicate,Table scan (no index),SQLite,286017.0,7,33.284800010733306
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,1,18.292900000233203
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,2,18.17930000834167
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,3,18.001099990215153
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,4,19.40029999241233
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,5,19.03969998238608
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,6,18.602600030135363
+6,4,equality + residual predicate,Index on TotalPrice (forced),SQLite,286017.0,7,18.30659998813644
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,1,18.63000000594184
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,2,18.542599980719388
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,3,18.271800014190376
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,4,18.400899949483573
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,5,18.364100018516183
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,6,20.23849997203797
+6,4,equality + residual predicate,Optimiser's choice,SQLite,286017.0,7,19.246699986979365
+6,4,index-only count,Table scan (no index),SQLite,286017.0,1,25.88380000088364
+6,4,index-only count,Table scan (no index),SQLite,286017.0,2,28.29270000802353
+6,4,index-only count,Table scan (no index),SQLite,286017.0,3,27.00050000566989
+6,4,index-only count,Table scan (no index),SQLite,286017.0,4,25.75359999900684
+6,4,index-only count,Table scan (no index),SQLite,286017.0,5,25.98750003380701
+6,4,index-only count,Table scan (no index),SQLite,286017.0,6,28.228499984834343
+6,4,index-only count,Table scan (no index),SQLite,286017.0,7,26.645399979315695
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,1,1.7145999590866268
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,2,1.6992000164464116
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,3,1.6968999989330769
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,4,1.9384999759495256
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,5,1.715300022624433
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,6,1.891299965791404
+6,4,index-only count,Index on TotalPrice (forced),SQLite,286017.0,7,1.6592000029049814
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,1,1.9455000292509796
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,2,1.8880999996326864
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,3,1.6627999721094966
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,4,2.335999975912273
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,5,1.8660000059753656
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,6,1.8541999743320048
+6,4,index-only count,Optimiser's choice,SQLite,286017.0,7,1.7929000314325094
+6,4,range count,Table scan (no index),SQLite,286017.0,1,27.858799963723868
+6,4,range count,Table scan (no index),SQLite,286017.0,2,27.07069995813072
+6,4,range count,Table scan (no index),SQLite,286017.0,3,26.362600037828088
+6,4,range count,Table scan (no index),SQLite,286017.0,4,25.893200014252216
+6,4,range count,Table scan (no index),SQLite,286017.0,5,26.214799960143864
+6,4,range count,Table scan (no index),SQLite,286017.0,6,26.08540002256632
+6,4,range count,Table scan (no index),SQLite,286017.0,7,27.45710004819557
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,1,0.9468999924138188
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,2,1.0424000211060047
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,3,1.2701000086963177
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,4,0.9493999532423912
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,5,0.9603000362403692
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,6,0.9692999883554876
+6,4,range count,Index on TotalPrice (forced),SQLite,286017.0,7,1.3037999742664397
+6,4,range count,Optimiser's choice,SQLite,286017.0,1,1.1325000086799264
+6,4,range count,Optimiser's choice,SQLite,286017.0,2,1.1047000298276544
+6,4,range count,Optimiser's choice,SQLite,286017.0,3,0.9586999658495188
+6,4,range count,Optimiser's choice,SQLite,286017.0,4,1.0658000246621668
+6,4,range count,Optimiser's choice,SQLite,286017.0,5,1.1720999609678984
+6,4,range count,Optimiser's choice,SQLite,286017.0,6,1.275199989322573
+6,4,range count,Optimiser's choice,SQLite,286017.0,7,1.552000001538545
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,1,53.37720003444701
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,2,56.01900001056492
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,3,48.10640000505373
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,4,53.31260000821203
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,5,47.79350000899285
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,6,48.2274999958463
+6,4,IN-list count,Table scan (no index),SQLite,286017.0,7,56.16809998173267
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,1,2.451899985317141
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,2,2.922699961345643
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,3,2.64620000962168
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,4,3.330299980007112
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,5,2.9537000227719545
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,6,1.984699978493154
+6,4,IN-list count,Index on TotalPrice (forced),SQLite,286017.0,7,2.3936000070534647
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,1,1.8838999676518144
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,2,1.8600000184960663
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,3,2.073999959975481
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,4,1.8922000308521087
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,5,1.914000022225082
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,6,2.931899973191321
+6,4,IN-list count,Optimiser's choice,SQLite,286017.0,7,1.946600037626922
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,1,24.799700011499223
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,2,24.640100018586963
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,3,24.723799957428128
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,4,29.791200009640303
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,5,25.791399995796382
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,6,26.416000036988407
+6,4,ladder: TotalPrice = 0.08,Table scan,SQLite,286017.0,7,25.281400012318045
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,1,0.1789999660104513
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,2,0.1423999783582985
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,3,0.6723999977111816
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,4,0.1691000070422887
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,5,0.1453000004403293
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,6,0.1427999814040959
+6,4,ladder: TotalPrice = 0.08,Index seek + row lookup,SQLite,286017.0,7,0.1424999791197478
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,1,27.020800043828785
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,2,26.00240003084764
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,3,24.626500031445172
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,4,25.19480005139485
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,5,24.8454999527894
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,6,24.37709999503568
+6,4,ladder: TotalPrice = 6.02,Table scan,SQLite,286017.0,7,25.67329996963963
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,1,0.168300000950694
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,2,0.1642000279389321
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,3,0.1650999765843153
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,4,0.1640999689698219
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,5,0.1620000111870467
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,6,0.2148000057786703
+6,4,ladder: TotalPrice = 6.02,Index seek + row lookup,SQLite,286017.0,7,0.1624000142328441
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,1,26.838699996005744
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,2,30.429999984335154
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,3,29.21000000787899
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,4,25.184700032696128
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,5,31.442200008314103
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,6,27.192600013222545
+6,4,ladder: TotalPrice = 23.3,Table scan,SQLite,286017.0,7,26.71770000597462
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,1,0.4053000011481344
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,2,0.4388999659568071
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,3,0.3919000155292451
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,4,0.3883999888785183
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,5,0.4426999948918819
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,6,0.3881999873556196
+6,4,ladder: TotalPrice = 23.3,Index seek + row lookup,SQLite,286017.0,7,0.4361000028438866
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,1,27.42170001147315
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,2,28.13569997670129
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,3,27.933000004850328
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,4,28.093400003854185
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,5,27.50750002451241
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,6,28.36509997723624
+6,4,ladder: TotalPrice = 18.95,Table scan,SQLite,286017.0,7,27.835299959406257
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,1,3.0002000275999308
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,2,2.845300012268126
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,3,2.8628999716602266
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,4,2.766599995084107
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,5,2.8609000146389008
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,6,2.7997999568469822
+6,4,ladder: TotalPrice = 18.95,Index seek + row lookup,SQLite,286017.0,7,2.734700043220073
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,1,40.76299996813759
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,2,37.35759999835864
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,3,37.65000001294538
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,4,37.19990001991391
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,5,39.07160001108423
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,6,37.37350000301376
+6,4,ladder: TotalPrice = 23.35,Table scan,SQLite,286017.0,7,42.16329997871071
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,1,14.517599949613214
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,2,14.335700019728392
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,3,13.870300026610494
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,4,13.87809996958822
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,5,16.651999962050468
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,6,14.03830002527684
+6,4,ladder: TotalPrice = 23.35,Index seek + row lookup,SQLite,286017.0,7,13.991700019687414
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,1,47.374799964018166
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,2,48.41489996761084
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,3,47.52409999491647
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,4,54.11089997505769
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,5,48.40889998013154
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,6,53.34110005060211
+6,4,ladder: TotalPrice = 10,Table scan,SQLite,286017.0,7,48.32770000211895
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,1,28.83660001680255
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,2,26.096000045072287
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,3,26.30289999069646
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,4,27.786999999079853
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,5,24.029699969105422
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,6,27.22649998031557
+6,4,ladder: TotalPrice = 10,Index seek + row lookup,SQLite,286017.0,7,25.385299988556653
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,1,135.2461000205949
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,2,128.9161000167951
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,3,130.9900000342168
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,4,132.50150001840666
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,5,129.5304999803193
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,6,131.20840000919998
+6,4,ladder: TotalPrice = 0,Table scan,SQLite,286017.0,7,132.55670003127307
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,1,119.60389994783328
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,2,119.79570001130924
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,3,124.53250004909933
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,4,122.65650002518667
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,5,122.99599999096245
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,6,123.11119999503715
+6,4,ladder: TotalPrice = 0,Index seek + row lookup,SQLite,286017.0,7,129.04209998669103
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,1,252.8948000399396
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,2,254.40350000280887
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,3,247.57349997526035
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,4,248.6957000219263
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,5,250.7991999736987
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,6,247.2231999854557
+6,4,ladder: TotalPrice >= 26.95,Table scan,SQLite,286017.0,7,241.44349998096004
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,1,365.0184000143781
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,2,338.45159999327734
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,3,348.24429999571294
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,4,333.065600018017
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,5,322.37650000024587
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,6,326.81810000212863
+6,4,ladder: TotalPrice >= 26.95,Index seek + row lookup,SQLite,286017.0,7,339.87560000969097
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,1,392.2527999966405
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,2,384.8628999548964
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,3,387.5237000174821
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,4,387.1868000132963
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,5,388.07260000612587
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,6,386.020100035239
+6,4,ladder: TotalPrice >= 18,Table scan,SQLite,286017.0,7,380.8420000132173
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,1,440.1957999798469
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,2,445.8297000383027
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,3,447.4383000051603
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,4,454.3917999835685
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,5,454.2519999668002
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,6,441.9455999741331
+6,4,ladder: TotalPrice >= 18,Index seek + row lookup,SQLite,286017.0,7,457.8631999902427
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,1,564.3382000271231
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,2,569.5852000499144
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,3,555.0056000356562
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,4,559.9231999949552
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,5,598.0119000305422
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,6,559.1953999828547
+6,4,ladder: TotalPrice >= 10.05,Table scan,SQLite,286017.0,7,569.2917000269517
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,1,673.8578999647871
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,2,704.7514999867417
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,3,669.3791999714449
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,4,713.5602000053041
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,5,685.2532000048086
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,6,691.1975999828428
+6,4,ladder: TotalPrice >= 10.05,Index seek + row lookup,SQLite,286017.0,7,715.225099993404
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,1,1013.8351999921724
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,2,770.4468999872915
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,3,765.1810000534169
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,4,763.9491999871098
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,5,757.2376999887638
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,6,759.2032999964431
+6,4,ladder: TotalPrice >= 0,Table scan,SQLite,286017.0,7,784.938900033012
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,1,1343.4343000408262
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,2,933.9951999718324
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,3,998.7979999859816
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,4,1548.4900000155903
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,5,1261.647300038021
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,6,990.4022000264376
+6,4,ladder: TotalPrice >= 0,Index seek + row lookup,SQLite,286017.0,7,1283.4819000563584
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,1,47.20710002584383
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,2,49.62980002164841
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,3,46.23540001921356
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,4,38.68199995486066
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,5,49.56100002164021
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,6,44.70930004026741
+6,5,top 1 by price,Scan and sort,SQLite,286017.0,7,44.95870001846925
+6,5,top 1 by price,Walk the index,SQLite,286017.0,1,0.2019000239670276
+6,5,top 1 by price,Walk the index,SQLite,286017.0,2,0.2058999962173402
+6,5,top 1 by price,Walk the index,SQLite,286017.0,3,0.1938000204972922
+6,5,top 1 by price,Walk the index,SQLite,286017.0,4,0.1914000022225082
+6,5,top 1 by price,Walk the index,SQLite,286017.0,5,0.1941999653354287
+6,5,top 1 by price,Walk the index,SQLite,286017.0,6,0.1878999755717814
+6,5,top 1 by price,Walk the index,SQLite,286017.0,7,0.196700042579323
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,1,44.98829995281994
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,2,42.30420000385493
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,3,44.40940002677962
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,4,44.17399998055771
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,5,36.38999996474013
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,6,51.10669997520745
+6,5,top 10 by price,Scan and sort,SQLite,286017.0,7,61.38369999825954
+6,5,top 10 by price,Walk the index,SQLite,286017.0,1,0.1924999523907899
+6,5,top 10 by price,Walk the index,SQLite,286017.0,2,0.1828999957069754
+6,5,top 10 by price,Walk the index,SQLite,286017.0,3,0.1750999945215881
+6,5,top 10 by price,Walk the index,SQLite,286017.0,4,0.1753999968059361
+6,5,top 10 by price,Walk the index,SQLite,286017.0,5,0.1754999975673854
+6,5,top 10 by price,Walk the index,SQLite,286017.0,6,0.1740999869070947
+6,5,top 10 by price,Walk the index,SQLite,286017.0,7,0.2036999794654548
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,1,42.67449997132644
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,2,40.984899969771504
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,3,46.09389998950064
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,4,37.26070001721382
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,5,40.519800037145615
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,6,45.28710001613945
+6,5,top 100 by price,Scan and sort,SQLite,286017.0,7,38.66120002930984
+6,5,top 100 by price,Walk the index,SQLite,286017.0,1,0.4536000196821987
+6,5,top 100 by price,Walk the index,SQLite,286017.0,2,0.4249999765306711
+6,5,top 100 by price,Walk the index,SQLite,286017.0,3,0.4238999681547284
+6,5,top 100 by price,Walk the index,SQLite,286017.0,4,0.4193999920971691
+6,5,top 100 by price,Walk the index,SQLite,286017.0,5,0.4287000047042966
+6,5,top 100 by price,Walk the index,SQLite,286017.0,6,1.0432000271975994
+6,5,top 100 by price,Walk the index,SQLite,286017.0,7,0.5520000122487545
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,1,53.75620000995696
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,2,51.29869998199865
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,3,54.55859994981438
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,4,66.40920002246276
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,5,53.70930000208318
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,6,48.56820002896711
+6,5,"top 1,000 by price",Scan and sort,SQLite,286017.0,7,55.1164000062272
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,1,5.293600028380752
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,2,5.620200012344867
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,3,4.190300009213388
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,4,3.377899993211031
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,5,3.165000001899898
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,6,4.586099996231496
+6,5,"top 1,000 by price",Walk the index,SQLite,286017.0,7,3.32469999557361
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,1,132.73680000565946
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,2,136.32819999475032
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,3,130.58410002849996
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,4,158.7454999680631
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,5,208.3431999781169
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,6,157.625799998641
+6,5,"top 10,000 by price",Scan and sort,SQLite,286017.0,7,145.14590002363548
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,1,36.49649996077642
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,2,36.78319999016821
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,3,32.49610000057146
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,4,32.17140003107488
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,5,37.266100000124425
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,6,33.888000005390495
+6,5,"top 10,000 by price",Walk the index,SQLite,286017.0,7,36.22680000262335
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,1,2304.630799975712
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,2,943.1082000373864
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,3,744.4421999971382
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,4,722.2970000002533
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,5,646.4387000305578
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,6,577.6265999884345
+6,5,"top 100,000 by price",Scan and sort,SQLite,286017.0,7,573.0668000178412
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,1,320.332299976144
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,2,320.8606999833137
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,3,307.18579998938367
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,4,364.1103000263684
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,5,341.4170000469312
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,6,321.8492000014521
+6,5,"top 100,000 by price",Walk the index,SQLite,286017.0,7,313.5605999850668
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,1,83.63269997062162
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,2,74.08160000341013
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,3,81.69780002208427
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,4,88.6744000017643
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,5,80.52369998767972
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,6,73.35159997455776
+6,5,top 2 with ties,"IN (top-2 subquery), scan",SQLite,286017.0,7,77.96439999947324
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,1,0.196700042579323
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,2,0.1534000039100647
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,3,0.1497000339441001
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,4,0.1492000301368534
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,5,0.1487999688833952
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,6,0.147600017953664
+6,5,top 2 with ties,Boundary value from the index,SQLite,286017.0,7,0.1927000121213495
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,1,29.854400025215
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,2,32.05940005136654
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,3,26.352900022175163
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,4,30.44819994829595
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,5,28.222099994309247
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,6,28.85260002221912
+6,5,MIN(TotalPrice),Table scan,SQLite,286017.0,7,28.32390001276508
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,1,0.1937999622896313
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,2,0.1388000091537833
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,3,0.1362999901175499
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,4,0.1368999946862459
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,5,0.1355999847874045
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,6,0.1350999809801578
+6,5,MIN(TotalPrice),Index edge,SQLite,286017.0,7,0.1921000075526535
+6,5,lowest non-free price,Table scan,SQLite,286017.0,1,37.937199987936765
+6,5,lowest non-free price,Table scan,SQLite,286017.0,2,37.83779998775572
+6,5,lowest non-free price,Table scan,SQLite,286017.0,3,36.58359998371452
+6,5,lowest non-free price,Table scan,SQLite,286017.0,4,37.246899970341474
+6,5,lowest non-free price,Table scan,SQLite,286017.0,5,37.36580000258982
+6,5,lowest non-free price,Table scan,SQLite,286017.0,6,37.47899999143556
+6,5,lowest non-free price,Table scan,SQLite,286017.0,7,35.2030000067316
+6,5,lowest non-free price,Index seek,SQLite,286017.0,1,0.1414999715052545
+6,5,lowest non-free price,Index seek,SQLite,286017.0,2,0.1378000015392899
+6,5,lowest non-free price,Index seek,SQLite,286017.0,3,0.2518999972380698
+6,5,lowest non-free price,Index seek,SQLite,286017.0,4,0.262899964582175
+6,5,lowest non-free price,Index seek,SQLite,286017.0,5,0.2320000203326344
+6,5,lowest non-free price,Index seek,SQLite,286017.0,6,0.2734999870881438
+6,5,lowest non-free price,Index seek,SQLite,286017.0,7,0.1837000017985701
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,1,284.57979997619987
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,2,286.96080000372604
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,3,284.97810004046187
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,4,287.4889000086114
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,5,292.5466999877244
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,6,287.3915999662131
+6,5,GROUP BY TotalPrice,Scan and hash/sort,SQLite,286017.0,7,302.3434999631718
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,1,28.30750000430271
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,2,27.658300008624792
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,3,26.86019998509437
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,4,24.436999985482544
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,5,28.010300011374056
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,6,25.617900013457984
+6,5,GROUP BY TotalPrice,Ordered covering index,SQLite,286017.0,7,29.5373999979347
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,1,38.25899999355897
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,2,37.06130001228303
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,3,35.98250000504777
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,4,34.59960001055151
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,5,36.05629998492077
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,6,37.220300000626594
+7,6,A. Date wrapped in a function,Wrapped column,SQLite,,7,34.472000028472394
+7,6,A. Date wrapped in a function,Bare column,SQLite,,1,0.166499987244606
+7,6,A. Date wrapped in a function,Bare column,SQLite,,2,0.1474000164307654
+7,6,A. Date wrapped in a function,Bare column,SQLite,,3,0.1626999583095312
+7,6,A. Date wrapped in a function,Bare column,SQLite,,4,0.16589998267591
+7,6,A. Date wrapped in a function,Bare column,SQLite,,5,0.1440000487491488
+7,6,A. Date wrapped in a function,Bare column,SQLite,,6,0.1436000457033515
+7,6,A. Date wrapped in a function,Bare column,SQLite,,7,0.1430999836884439
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,1,46.653700002934784
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,2,47.10579995298758
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,3,48.29180001979694
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,4,48.17110003205016
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,5,49.049100023694336
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,6,50.13029999099672
+7,6,B. Date arithmetic on the column (recency),Wrapped column,SQLite,,7,56.9281000061892
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,1,14.485399995464832
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,2,59.54309995286167
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,3,18.16360000520945
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,4,14.856399968266487
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,5,16.890499973669648
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,6,15.711200016085058
+7,6,B. Date arithmetic on the column (recency),Bare column,SQLite,,7,14.919500041287392
+7,6,C. Prefix by function,Wrapped column,SQLite,,1,6.194300018250942
+7,6,C. Prefix by function,Wrapped column,SQLite,,2,4.9902000464499
+7,6,C. Prefix by function,Wrapped column,SQLite,,3,5.0549000152386725
+7,6,C. Prefix by function,Wrapped column,SQLite,,4,5.063300020992756
+7,6,C. Prefix by function,Wrapped column,SQLite,,5,4.551900026854128
+7,6,C. Prefix by function,Wrapped column,SQLite,,6,4.364199994597584
+7,6,C. Prefix by function,Wrapped column,SQLite,,7,6.057999969925731
+7,6,C. Prefix by function,Bare column,SQLite,,1,0.4492999869398772
+7,6,C. Prefix by function,Bare column,SQLite,,2,0.6679000216536224
+7,6,C. Prefix by function,Bare column,SQLite,,3,0.450999999884516
+7,6,C. Prefix by function,Bare column,SQLite,,4,0.479699985589832
+7,6,C. Prefix by function,Bare column,SQLite,,5,0.465799996163696
+7,6,C. Prefix by function,Bare column,SQLite,,6,0.4613999626599252
+7,6,C. Prefix by function,Bare column,SQLite,,7,0.438300019595772
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,1,20.23709996137768
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,2,19.73040000302717
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,3,24.25810002023354
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,4,28.506400005426254
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,5,22.141800029203296
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,6,21.752000029664487
+7,6,D. Arithmetic on the column,Wrapped column,SQLite,,7,20.95689997076988
+7,6,D. Arithmetic on the column,Bare column,SQLite,,1,1.7057000077329576
+7,6,D. Arithmetic on the column,Bare column,SQLite,,2,1.8201000057160852
+7,6,D. Arithmetic on the column,Bare column,SQLite,,3,2.0073000341653824
+7,6,D. Arithmetic on the column,Bare column,SQLite,,4,3.520099970046431
+7,6,D. Arithmetic on the column,Bare column,SQLite,,5,1.9361000158824029
+7,6,D. Arithmetic on the column,Bare column,SQLite,,6,1.6838000155985355
+7,6,D. Arithmetic on the column,Bare column,SQLite,,7,1.7083999700844288
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,1,24.22560000559315
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,2,25.89759998954833
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,3,24.37810000265017
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,4,27.01249998062849
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,5,24.24689999315888
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,6,26.94770001107827
+7,6,E. Type conversion of the column,Wrapped column,SQLite,,7,24.059200019109998
+7,6,E. Type conversion of the column,Bare column,SQLite,,1,3.482600033748895
+7,6,E. Type conversion of the column,Bare column,SQLite,,2,3.197500016540289
+7,6,E. Type conversion of the column,Bare column,SQLite,,3,3.0471999780274928
+7,6,E. Type conversion of the column,Bare column,SQLite,,4,3.514199983328581
+7,6,E. Type conversion of the column,Bare column,SQLite,,5,3.838600008748472
+7,6,E. Type conversion of the column,Bare column,SQLite,,6,3.3363999682478607
+7,6,E. Type conversion of the column,Bare column,SQLite,,7,3.276699979323894
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,1,43.5429000062868
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,2,36.22229996835813
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,3,38.38639997411519
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,4,37.04179998021573
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,5,35.87900003185496
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,6,45.38790002698079
+7,6,ordered retrieval of 50 rows,Scan and sort,SQLite,286017.0,7,47.56069998256862
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,1,0.4828000091947615
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,2,0.4979000077582896
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,3,0.3218000056222081
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,4,0.2897999947890639
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,5,0.3456000122241676
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,6,0.2852000179700553
+7,6,ordered retrieval of 50 rows,Index order + row lookups,SQLite,286017.0,7,0.2860999666154384
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,1,84.49219999602064
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,2,96.42620000522584
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,3,80.8547999477014
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,4,81.22280001407489
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,5,79.22030001645908
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,6,86.14520000992343
+7,6,"ordered retrieval of 5,000 rows",Scan and sort,SQLite,286017.0,7,81.98289998108521
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,1,17.162499949336052
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,2,15.874499978963286
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,3,15.618500008713454
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,4,16.476300021167845
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,5,15.9540000022389
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,6,17.339700018055737
+7,6,"ordered retrieval of 5,000 rows",Index order + row lookups,SQLite,286017.0,7,15.936000039801002
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,1,369.6021999930963
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,2,360.7724999892525
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,3,372.4357999744825
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,4,366.248500009533
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,5,367.2774999868125
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,6,364.0315999509767
+7,6,"ordered retrieval of 50,000 rows",Scan and sort,SQLite,286017.0,7,361.39199999161065
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,1,162.25609998218715
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,2,172.8063999908045
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,3,166.01610003272071
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,4,167.62699995888397
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,5,165.04519997397438
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,6,166.63859999971464
+7,6,"ordered retrieval of 50,000 rows",Index order + row lookups,SQLite,286017.0,7,157.3538999655284
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,1,1285.1966000162065
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,2,1262.9717999952843
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,3,1266.8598999734968
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,4,1275.1798999961466
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,5,1220.9833999513648
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,6,1327.954199980013
+7,6,"ordered retrieval of 286,017 rows",Scan and sort,SQLite,286017.0,7,1242.2355000162495
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,1,980.691000004299
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,2,997.7557999663986
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,3,995.4658999922684
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,4,982.8231999999844
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,5,972.6108000031672
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,6,980.4371999925934
+7,6,"ordered retrieval of 286,017 rows",Index order + row lookups,SQLite,286017.0,7,975.6391999544576
+8,7,Q1 equality + equality,No index,SQLite,,1,29.73710000514984
+8,7,Q1 equality + equality,No index,SQLite,,2,35.153400036506355
+8,7,Q1 equality + equality,No index,SQLite,,3,35.5517000425607
+8,7,Q1 equality + equality,No index,SQLite,,4,40.7013000221923
+8,7,Q1 equality + equality,No index,SQLite,,5,35.70950002176687
+8,7,Q1 equality + equality,No index,SQLite,,6,29.79939995566383
+8,7,Q1 equality + equality,No index,SQLite,,7,34.48840003693476
+8,7,Q2 equality + range,No index,SQLite,,1,35.25150002678856
+8,7,Q2 equality + range,No index,SQLite,,2,34.41290004411712
+8,7,Q2 equality + range,No index,SQLite,,3,35.56430002208799
+8,7,Q2 equality + range,No index,SQLite,,4,34.79939996032044
+8,7,Q2 equality + range,No index,SQLite,,5,38.49070001160726
+8,7,Q2 equality + range,No index,SQLite,,6,33.239099953789264
+8,7,Q2 equality + range,No index,SQLite,,7,35.84440000122413
+8,7,Q3 group by price,No index,SQLite,,1,488.6747000273317
+8,7,Q3 group by price,No index,SQLite,,2,289.61630002595484
+8,7,Q3 group by price,No index,SQLite,,3,298.0763000086881
+8,7,Q3 group by price,No index,SQLite,,4,281.7981999833137
+8,7,Q3 group by price,No index,SQLite,,5,333.7578999926336
+8,7,Q3 group by price,No index,SQLite,,6,385.6941999983974
+8,7,Q3 group by price,No index,SQLite,,7,406.9489000248723
+8,7,"Q4 equality, group by units",No index,SQLite,,1,52.27719998219982
+8,7,"Q4 equality, group by units",No index,SQLite,,2,68.0158999748528
+8,7,"Q4 equality, group by units",No index,SQLite,,3,95.06319998763502
+8,7,"Q4 equality, group by units",No index,SQLite,,4,55.580200045369565
+8,7,"Q4 equality, group by units",No index,SQLite,,5,72.09800003329292
+8,7,"Q4 equality, group by units",No index,SQLite,,6,77.92259997222573
+8,7,"Q4 equality, group by units",No index,SQLite,,7,57.126900006551296
+8,7,"Q5 range, group by units",No index,SQLite,,1,171.3607999845408
+8,7,"Q5 range, group by units",No index,SQLite,,2,149.82160000363365
+8,7,"Q5 range, group by units",No index,SQLite,,3,134.1351000010036
+8,7,"Q5 range, group by units",No index,SQLite,,4,167.81700000865385
+8,7,"Q5 range, group by units",No index,SQLite,,5,118.92109998734668
+8,7,"Q5 range, group by units",No index,SQLite,,6,202.6657000533305
+8,7,"Q5 range, group by units",No index,SQLite,,7,128.3648000098765
+8,7,"Q6 equality, sort by units",No index,SQLite,,1,39.051400031894445
+8,7,"Q6 equality, sort by units",No index,SQLite,,2,39.2798000248149
+8,7,"Q6 equality, sort by units",No index,SQLite,,3,38.16139994887635
+8,7,"Q6 equality, sort by units",No index,SQLite,,4,37.33820002526045
+8,7,"Q6 equality, sort by units",No index,SQLite,,5,36.56110004521906
+8,7,"Q6 equality, sort by units",No index,SQLite,,6,34.1990000451915
+8,7,"Q6 equality, sort by units",No index,SQLite,,7,38.497300003655255
+8,7,"Q7 range, sort by units",No index,SQLite,,1,53.50969999562949
+8,7,"Q7 range, sort by units",No index,SQLite,,2,47.07100003724918
+8,7,"Q7 range, sort by units",No index,SQLite,,3,49.80690003139898
+8,7,"Q7 range, sort by units",No index,SQLite,,4,55.27819995768368
+8,7,"Q7 range, sort by units",No index,SQLite,,5,102.73370001232252
+8,7,"Q7 range, sort by units",No index,SQLite,,6,69.9888999806717
+8,7,"Q7 range, sort by units",No index,SQLite,,7,61.22590001905337
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,1,14.066600007936358
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,2,13.802899979054928
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,3,13.57750000897795
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,4,13.659699994605036
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,5,14.979700034018606
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,6,22.611599997617304
+8,7,Q1 equality + equality,(TotalPrice),SQLite,,7,23.532699968200177
+8,7,Q2 equality + range,(TotalPrice),SQLite,,1,21.296899998560548
+8,7,Q2 equality + range,(TotalPrice),SQLite,,2,18.89170001959428
+8,7,Q2 equality + range,(TotalPrice),SQLite,,3,22.52309996401891
+8,7,Q2 equality + range,(TotalPrice),SQLite,,4,20.79049998428673
+8,7,Q2 equality + range,(TotalPrice),SQLite,,5,20.164099987596277
+8,7,Q2 equality + range,(TotalPrice),SQLite,,6,23.663699976168573
+8,7,Q2 equality + range,(TotalPrice),SQLite,,7,20.935399981681257
+8,7,Q3 group by price,(TotalPrice),SQLite,,1,59.53179998323321
+8,7,Q3 group by price,(TotalPrice),SQLite,,2,60.783600027207285
+8,7,Q3 group by price,(TotalPrice),SQLite,,3,45.570199959911406
+8,7,Q3 group by price,(TotalPrice),SQLite,,4,30.86529998108745
+8,7,Q3 group by price,(TotalPrice),SQLite,,5,25.8338000276126
+8,7,Q3 group by price,(TotalPrice),SQLite,,6,24.11619998747483
+8,7,Q3 group by price,(TotalPrice),SQLite,,7,25.990699999965727
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,1,27.487699990160763
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,2,27.892100042663515
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,3,27.23760000662878
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,4,28.83500000461936
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,5,26.757100014947355
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,6,27.061800006777048
+8,7,"Q4 equality, group by units",(TotalPrice),SQLite,,7,26.14910004194826
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,1,228.0910999979824
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,2,202.7232000255026
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,3,205.35669999662787
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,4,197.8015000349842
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,5,246.13029998727143
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,6,210.08390001952648
+8,7,"Q5 range, group by units",(TotalPrice),SQLite,,7,249.83300000894812
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,1,24.542199971619997
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,2,27.252100000623614
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,3,22.242099978029728
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,4,30.813599994871765
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,5,28.908299980685115
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,6,30.914300004951656
+8,7,"Q6 equality, sort by units",(TotalPrice),SQLite,,7,26.093399967066944
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,1,162.2425999958068
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,2,168.9077999908477
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,3,150.61260003130883
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,4,133.8495000381954
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,5,136.73890003701672
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,6,134.26230003824458
+8,7,"Q7 range, sort by units",(TotalPrice),SQLite,,7,135.73709997581318
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,1,2.829600009135902
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,2,2.1436000242829323
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,3,1.9675999647006392
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,4,1.7905000131577251
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,5,1.849899999797344
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,6,2.3175999522209167
+8,7,Q1 equality + equality,"(TotalPrice, NumUnits)",SQLite,,7,1.768200017977506
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,1,8.372400014195591
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,2,8.193999994546175
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,3,8.056499995291233
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,4,11.409300030209124
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,5,10.56700001936406
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,6,8.862499962560833
+8,7,Q2 equality + range,"(TotalPrice, NumUnits)",SQLite,,7,11.644500016700476
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,1,34.517600026447326
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,2,36.61379998084158
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,3,35.314799984917045
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,4,29.791400011163205
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,5,30.742499977350235
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,6,36.57959995325655
+8,7,Q3 group by price,"(TotalPrice, NumUnits)",SQLite,,7,36.62319999421016
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,1,4.7225000453181565
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,2,5.903900018893182
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,3,3.817500022705645
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,4,3.8592999917455018
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,5,3.669500001706183
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,6,4.319600004237145
+8,7,"Q4 equality, group by units","(TotalPrice, NumUnits)",SQLite,,7,5.551199952606112
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,1,99.8830000171438
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,2,87.72020001197234
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,3,153.2814999809489
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,4,102.19289996894076
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,5,92.66710001975298
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,6,103.91120001440868
+8,7,"Q5 range, group by units","(TotalPrice, NumUnits)",SQLite,,7,92.18029998010024
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,1,2.910199982579797
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,2,2.812499995343387
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,3,2.7019999688491225
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,4,4.487500002142042
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,5,3.357700014021248
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,6,2.925499982666224
+8,7,"Q6 equality, sort by units","(TotalPrice, NumUnits)",SQLite,,7,3.028100007213652
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,1,47.14189999504015
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,2,36.30410000914708
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,3,34.671700035687536
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,4,37.35120000783354
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,5,36.6867000120692
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,6,36.66729998076335
+8,7,"Q7 range, sort by units","(TotalPrice, NumUnits)",SQLite,,7,40.17140000360087
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,1,2.7774000191129744
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,2,2.7974999975413084
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,3,2.710099972318858
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,4,2.0599000272341077
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,5,2.0102999988012016
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,6,1.9388000364415348
+8,7,Q1 equality + equality,"(NumUnits, TotalPrice)",SQLite,,7,2.2127999691292644
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,1,17.3687000060454
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,2,14.180800004396588
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,3,11.43329998012632
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,4,11.89419999718666
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,5,12.194300012197344
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,6,15.457200002856553
+8,7,Q2 equality + range,"(NumUnits, TotalPrice)",SQLite,,7,11.276200006250292
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,1,148.05270003853366
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,2,148.32310000201687
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,3,168.65329997381195
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,4,178.5782999941148
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,5,165.96820001723245
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,6,141.43620000686496
+8,7,Q3 group by price,"(NumUnits, TotalPrice)",SQLite,,7,139.2981999670155
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,1,5.321300006471574
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,2,4.070299968589097
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,3,5.511700001079589
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,4,6.136499985586852
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,5,3.945700009353459
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,6,4.992999951355159
+8,7,"Q4 equality, group by units","(NumUnits, TotalPrice)",SQLite,,7,4.931000003125519
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,1,20.967299991752952
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,2,22.103599971160293
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,3,24.62839998770505
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,4,22.77799998410046
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,5,29.333499958738685
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,6,20.935699983965605
+8,7,"Q5 range, group by units","(NumUnits, TotalPrice)",SQLite,,7,26.40239999163896
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,1,2.995199989527464
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,2,4.09359997138381
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,3,3.13660001847893
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,4,2.9169999761506915
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,5,2.9679000144824386
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,6,2.79590004356578
+8,7,"Q6 equality, sort by units","(NumUnits, TotalPrice)",SQLite,,7,4.387699998915196
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,1,6.075899989809841
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,2,6.159799988381565
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,3,5.641499999910593
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,4,10.228700004518032
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,5,6.043099972885102
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,6,6.0050999745726585
+8,7,"Q7 range, sort by units","(NumUnits, TotalPrice)",SQLite,,7,5.755499994847924
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,1,668.3094999752939
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,2,644.7619999526069
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,3,477.9724000254646
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,4,973.242600040976
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,5,469.2273000255227
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,6,469.3124999757856
+8,7,Q8 stop rate by market,No index,SQLite,5068035.0,7,450.69569995393977
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,1,1.145399990491569
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,2,1.119400025345385
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,3,1.135599974077195
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,4,1.2067999923601749
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,5,1.5253000310622156
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,6,1.568300009239465
+8,7,Q8 stop rate by market,"(Market, StartDate)",SQLite,5068035.0,7,1.7160999705083668
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,1,1.1054000351577995
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,2,1.0667000315152109
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,3,1.0840999893844128
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,4,1.0639000101946294
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,5,1.075000036507845
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,6,1.0591999744065106
+8,7,Q8 stop rate by market,"(StartDate, Market)",SQLite,5068035.0,7,1.054399996064603
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,1,0.9080999880097806
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,2,0.9098000009544194
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,3,1.6992999590002
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,4,1.3716000248678029
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,5,1.2040999718010426
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,6,1.4512999914586544
+8,7,Q8 stop rate by market,"(StartDate, Market, StopType)",SQLite,5068035.0,7,1.8788999877870085
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,1,3.6844999995082617
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,2,3.407199983485043
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,3,3.491999988909811
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,4,3.746400005184114
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,5,3.888000035658479
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,6,3.921199997421354
+8,7,Q8 stop rate by market,Columnar scan (no index),DuckDB,5068035.0,7,3.202199994120747
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,1,125.06950000533834
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,2,123.17689997144043
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,3,126.85260002035648
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,4,131.17649999912828
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,5,127.83120002131908
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,6,124.40129998140036
+8,8,J1 orders from MA with customer,No index (temporary index per run),SQLite,,7,131.29920000210404
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,1,473.5008000279777
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,2,490.9973000176251
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,3,476.0775999748148
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,4,476.189200009685
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,5,478.8533000391908
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,6,478.3399000298232
+8,8,"J3 monthly average price, three tables",No index (temporary index per run),SQLite,,7,462.8461000393145
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,1,39.32159999385476
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,2,37.14809997472912
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,3,36.34429996600375
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,4,35.98990000318736
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,5,37.07029996439815
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,6,39.45869999006391
+8,8,J1 orders from MA with customer,Join keys only,SQLite,,7,38.42499997699633
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,1,395.158100000117
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,2,413.4553000330925
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,3,399.0430000121705
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,4,406.34739998495206
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,5,390.9294999903068
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,6,394.6565999649465
+8,8,"J3 monthly average price, three tables",Join keys only,SQLite,,7,409.8720999900252
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,1,14.836999995168298
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,2,14.459500031080095
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,3,13.377199997194111
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,4,13.635000039357692
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,5,14.346000039950011
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,6,12.17900001211092
+8,8,J1 orders from MA with customer,Filter-first covering indexes,SQLite,,7,24.315299990121275
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,1,378.9659999893047
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,2,345.4139999812469
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,3,291.2550999899395
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,4,352.0863999729045
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,5,341.1570999887772
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,6,343.9416000037454
+8,8,"J3 monthly average price, three tables",Filter-first covering indexes,SQLite,,7,304.8605000367388
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,1,52.59380000643432
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,2,52.31659999117255
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,3,76.18770003318787
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,4,73.1417000060901
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,5,52.64710000483319
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,6,51.42749997321516
+8,8,J1 orders from MA with customer,Columnar hash join (no index),DuckDB,,7,51.40400002710521
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,1,41.26730002462864
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,2,42.96749999048188
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,3,48.50619996432215
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,4,47.1051000058651
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,5,44.85979996388778
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,6,45.22590001579374
+8,8,"J3 monthly average price, three tables",Columnar hash join (no index),DuckDB,,7,38.698699965607375
+9,9,O1 same-column OR,OR,SQLite,,1,275.2332999953069
+9,9,O1 same-column OR,OR,SQLite,,2,275.9723999770358
+9,9,O1 same-column OR,OR,SQLite,,3,273.45570002216846
+9,9,O1 same-column OR,OR,SQLite,,4,272.68489997368306
+9,9,O1 same-column OR,OR,SQLite,,5,265.95269999234006
+9,9,O1 same-column OR,OR,SQLite,,6,270.7727000233717
+9,9,O1 same-column OR,OR,SQLite,,7,267.59879995370284
+9,9,O1 same-column OR,IN list,SQLite,,1,312.86470004124567
+9,9,O1 same-column OR,IN list,SQLite,,2,263.3513999753632
+9,9,O1 same-column OR,IN list,SQLite,,3,265.3116000001319
+9,9,O1 same-column OR,IN list,SQLite,,4,255.10140002006665
+9,9,O1 same-column OR,IN list,SQLite,,5,258.7381000048481
+9,9,O1 same-column OR,IN list,SQLite,,6,258.5485000163317
+9,9,O1 same-column OR,IN list,SQLite,,7,257.2412999579683
+9,9,O1 same-column OR,UNION ALL,SQLite,,1,246.5273999841884
+9,9,O1 same-column OR,UNION ALL,SQLite,,2,251.04660005308688
+9,9,O1 same-column OR,UNION ALL,SQLite,,3,246.46620004205036
+9,9,O1 same-column OR,UNION ALL,SQLite,,4,252.43110000155863
+9,9,O1 same-column OR,UNION ALL,SQLite,,5,241.5145999984816
+9,9,O1 same-column OR,UNION ALL,SQLite,,6,245.9169000503607
+9,9,O1 same-column OR,UNION ALL,SQLite,,7,249.12230001064017
+9,9,O1 same-column OR,OR,DuckDB,,1,301.93599994527176
+9,9,O1 same-column OR,OR,DuckDB,,2,299.4693999644369
+9,9,O1 same-column OR,OR,DuckDB,,3,304.7720000031404
+9,9,O1 same-column OR,OR,DuckDB,,4,299.4139000074938
+9,9,O1 same-column OR,OR,DuckDB,,5,301.04400002164766
+9,9,O1 same-column OR,OR,DuckDB,,6,306.9740000064485
+9,9,O1 same-column OR,OR,DuckDB,,7,304.3914999580011
+9,9,O1 same-column OR,IN list,DuckDB,,1,306.5837000031024
+9,9,O1 same-column OR,IN list,DuckDB,,2,299.1706999600865
+9,9,O1 same-column OR,IN list,DuckDB,,3,329.4278999674134
+9,9,O1 same-column OR,IN list,DuckDB,,4,331.83959999587387
+9,9,O1 same-column OR,IN list,DuckDB,,5,577.1207999787293
+9,9,O1 same-column OR,IN list,DuckDB,,6,506.57650001812726
+9,9,O1 same-column OR,IN list,DuckDB,,7,580.2991999662481
+9,9,O1 same-column OR,UNION ALL,DuckDB,,1,344.6438999962993
+9,9,O1 same-column OR,UNION ALL,DuckDB,,2,343.4776000212878
+9,9,O1 same-column OR,UNION ALL,DuckDB,,3,357.892100000754
+9,9,O1 same-column OR,UNION ALL,DuckDB,,4,393.8512000022456
+9,9,O1 same-column OR,UNION ALL,DuckDB,,5,328.8783999742009
+9,9,O1 same-column OR,UNION ALL,DuckDB,,6,361.27410002518445
+9,9,O1 same-column OR,UNION ALL,DuckDB,,7,336.3258999888785
+9,9,O2 two-column OR,OR,SQLite,,1,5.959399975836277
+9,9,O2 two-column OR,OR,SQLite,,2,5.817400000523776
+9,9,O2 two-column OR,OR,SQLite,,3,5.9077999903820455
+9,9,O2 two-column OR,OR,SQLite,,4,5.831299989949912
+9,9,O2 two-column OR,OR,SQLite,,5,5.78109995694831
+9,9,O2 two-column OR,OR,SQLite,,6,5.875599978026003
+9,9,O2 two-column OR,OR,SQLite,,7,5.815399985294789
+9,9,O2 two-column OR,UNION ALL,SQLite,,1,6.000699999276549
+9,9,O2 two-column OR,UNION ALL,SQLite,,2,5.624799989163876
+9,9,O2 two-column OR,UNION ALL,SQLite,,3,5.901600001379848
+9,9,O2 two-column OR,UNION ALL,SQLite,,4,7.906100014224648
+9,9,O2 two-column OR,UNION ALL,SQLite,,5,6.763000041246414
+9,9,O2 two-column OR,UNION ALL,SQLite,,6,6.404499989002943
+9,9,O2 two-column OR,UNION ALL,SQLite,,7,5.909700004849583
+9,9,O2 two-column OR,OR,DuckDB,,1,38.14269998110831
+9,9,O2 two-column OR,OR,DuckDB,,2,39.12799997488037
+9,9,O2 two-column OR,OR,DuckDB,,3,37.11550001753494
+9,9,O2 two-column OR,OR,DuckDB,,4,37.11299999849871
+9,9,O2 two-column OR,OR,DuckDB,,5,36.32169996853918
+9,9,O2 two-column OR,OR,DuckDB,,6,39.69469998264685
+9,9,O2 two-column OR,OR,DuckDB,,7,42.90870000841096
+9,9,O2 two-column OR,UNION ALL,DuckDB,,1,64.09130000974983
+9,9,O2 two-column OR,UNION ALL,DuckDB,,2,65.50230004359037
+9,9,O2 two-column OR,UNION ALL,DuckDB,,3,58.05369996232912
+9,9,O2 two-column OR,UNION ALL,DuckDB,,4,60.3588999947533
+9,9,O2 two-column OR,UNION ALL,DuckDB,,5,59.71940001472831
+9,9,O2 two-column OR,UNION ALL,DuckDB,,6,58.59050003346056
+9,9,O2 two-column OR,UNION ALL,DuckDB,,7,63.32700001075864
+9,9,O3 two-column OR across a join,OR,SQLite,,1,8.713100047316402
+9,9,O3 two-column OR across a join,OR,SQLite,,2,9.131999977398664
+9,9,O3 two-column OR across a join,OR,SQLite,,3,9.292100032325834
+9,9,O3 two-column OR across a join,OR,SQLite,,4,8.509600011166185
+9,9,O3 two-column OR across a join,OR,SQLite,,5,8.680099970661104
+9,9,O3 two-column OR across a join,OR,SQLite,,6,8.355500001925975
+9,9,O3 two-column OR across a join,OR,SQLite,,7,8.371999952942133
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,1,8.235399960540235
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,2,8.202900004107505
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,3,9.203099994920194
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,4,9.143500006757677
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,5,8.791500004008412
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,6,8.75340000493452
+9,9,O3 two-column OR across a join,UNION ALL,SQLite,,7,8.970800030510873
+9,9,O3 two-column OR across a join,OR,DuckDB,,1,59.2167999711819
+9,9,O3 two-column OR across a join,OR,DuckDB,,2,57.971399975940585
+9,9,O3 two-column OR across a join,OR,DuckDB,,3,59.29799994919449
+9,9,O3 two-column OR across a join,OR,DuckDB,,4,57.50569998053834
+9,9,O3 two-column OR across a join,OR,DuckDB,,5,62.51289998181164
+9,9,O3 two-column OR across a join,OR,DuckDB,,6,64.37039998127148
+9,9,O3 two-column OR across a join,OR,DuckDB,,7,59.4209999544546
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,1,89.17519997339696
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,2,95.01759998966008
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,3,94.03119998751208
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,4,89.93020001798868
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,5,94.71450001001358
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,6,99.54710002057254
+9,9,O3 two-column OR across a join,UNION ALL,DuckDB,,7,88.63969997037202
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,1,462.8627999918536
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,2,451.5155999688432
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,3,453.4659000346437
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,4,451.1288999929093
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,5,451.80069998605177
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,6,461.964399961289
+9,9,O4 OR inside the join predicate,OR in ON clause,SQLite,,7,453.6281999899074
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,1,411.1489999922924
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,2,406.31150000263005
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,3,421.3402000023052
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,4,417.0650999876671
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,5,416.0789999878034
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,6,411.1405999865383
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,SQLite,,7,410.556299961172
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,1,1252.8780999709852
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,2,1273.4965999843553
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,3,978.8968999637292
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,4,1214.565499976743
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,5,1284.061499987729
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,6,1314.7591999731958
+9,9,O4 OR inside the join predicate,OR in ON clause,DuckDB,,7,1252.820099995006
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,1,99.99159997096284
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,2,111.53539997758344
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,3,105.94499995931984
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,4,101.32580000208692
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,5,112.316099985037
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,6,102.3684000247158
+9,9,O4 OR inside the join predicate,Two LEFT JOINs,DuckDB,,7,104.796500003431
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,1,5.057399976067245
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,2,4.495100001804531
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,3,4.24780003959313
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,4,4.544700030237436
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,5,4.375199961941689
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,6,4.434000002220273
+9,9,O5 OR of two columns in a subquery,One subquery with OR,SQLite,,7,4.757999966386706
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,1,4.453199973795563
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,2,4.067100002430379
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,3,4.664900014176965
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,4,4.35890001244843
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,5,4.405700019560754
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,6,4.424699989613146
+9,9,O5 OR of two columns in a subquery,Two subqueries,SQLite,,7,4.370399983599782
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,1,28.053499991074204
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,2,29.135100019630045
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,3,27.91359997354448
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,4,28.558799996972084
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,5,28.63670000806451
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,6,29.13630002876744
+9,9,O5 OR of two columns in a subquery,One subquery with OR,DuckDB,,7,28.176499996334314
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,1,40.45859997859225
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,2,35.82799999276176
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,3,36.82680003112182
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,4,35.93489999184385
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,5,32.70600002724677
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,6,36.93040000507608
+9,9,O5 OR of two columns in a subquery,Two subqueries,DuckDB,,7,35.62400001101196
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,1,385.35390002653
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,2,391.8638000031933
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,3,372.5593000417575
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,4,368.13150002853945
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,5,319.0625000279397
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,6,453.8797000423074
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",SQLite,,7,397.0164000056684
+10,10,unrecognised states,NOT IN on every order,SQLite,,1,64.93480002973229
+10,10,unrecognised states,NOT IN on every order,SQLite,,2,59.28749998565763
+10,10,unrecognised states,NOT IN on every order,SQLite,,3,62.629599997308105
+10,10,unrecognised states,NOT IN on every order,SQLite,,4,67.90449999971315
+10,10,unrecognised states,NOT IN on every order,SQLite,,5,61.00240000523627
+10,10,unrecognised states,NOT IN on every order,SQLite,,6,64.13190002785996
+10,10,unrecognised states,NOT IN on every order,SQLite,,7,63.58870002441108
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,1,68.39520001085475
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,2,65.80380001105368
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,3,65.68530004005879
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,4,60.241500032134354
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,5,59.61190001107752
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,6,67.98240001080558
+10,10,unrecognised states,"DISTINCT first, NOT IN",SQLite,,7,62.85099999513477
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,1,47.407900041434914
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,2,50.51259999163449
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,3,49.193000013474375
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,4,49.478699977044016
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,5,48.68270002771169
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,6,47.16449999250472
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",SQLite,,7,47.39170003449544
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,1,6.600799970328808
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,2,6.654199969489127
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,3,6.093200005125254
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,4,6.771399988792837
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,5,6.838099972810596
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,6,6.467900006100535
+10,10,unrecognised states,"DISTINCT first, NOT EXISTS",DuckDB,,7,5.824499996379018
+10,10,unrecognised states,NOT IN on every order,DuckDB,,1,11.884399980772288
+10,10,unrecognised states,NOT IN on every order,DuckDB,,2,10.006099997553974
+10,10,unrecognised states,NOT IN on every order,DuckDB,,3,12.198799988254905
+10,10,unrecognised states,NOT IN on every order,DuckDB,,4,11.650000000372527
+10,10,unrecognised states,NOT IN on every order,DuckDB,,5,11.196300038136542
+10,10,unrecognised states,NOT IN on every order,DuckDB,,6,9.27199999568984
+10,10,unrecognised states,NOT IN on every order,DuckDB,,7,11.791500030085444
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,1,6.5708999754861
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,2,6.151799985673279
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,3,6.1283999821171165
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,4,6.093500007409602
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,5,7.194300007540733
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,6,5.706200026907027
+10,10,unrecognised states,"DISTINCT first, NOT IN",DuckDB,,7,6.521400006022304
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,1,4.820300033316016
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,2,4.757400020025671
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,3,4.536499967798591
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,4,6.1036000261083245
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,5,5.309300031512976
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,6,4.635600023902953
+10,10,unrecognised states,"DISTINCT both sides, LEFT JOIN",DuckDB,,7,4.682399972807616
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,DuckDB,223242930.0,1,4.951999988406897
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,DuckDB,223242930.0,2,4.887999966740608
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,DuckDB,223242930.0,3,4.91139997029677
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,DuckDB,223242930.0,1,9.52680001500994
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,DuckDB,223242930.0,2,9.93840000592172
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,DuckDB,223242930.0,3,8.92809999641031
+10,11,orders and ZIP codes per state,Correlated subquery,DuckDB,223242930.0,1,7.745700015220791
+10,11,orders and ZIP codes per state,Correlated subquery,DuckDB,223242930.0,2,8.282800030428916
+10,11,orders and ZIP codes per state,Correlated subquery,DuckDB,223242930.0,3,8.3710000035353
+10,11,orders and ZIP codes per state,"Join, then COUNT (wrong counts)",DuckDB,223242930.0,1,2875.0449999934062
+10,11,orders and ZIP codes per state,"Join, then COUNT (wrong counts)",DuckDB,223242930.0,2,2653.9614000357687
+10,11,orders and ZIP codes per state,"Join, then COUNT (wrong counts)",DuckDB,223242930.0,3,2710.6273000244983
+10,11,orders and ZIP codes per state,"Join, then COUNT(DISTINCT)",DuckDB,223242930.0,1,13441.45630003186
+10,11,orders and ZIP codes per state,"Join, then COUNT(DISTINCT)",DuckDB,223242930.0,2,15874.170500028413
+10,11,orders and ZIP codes per state,"Join, then COUNT(DISTINCT)",DuckDB,223242930.0,3,13707.89419999346
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,1,124.1316000232473
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,2,125.75650005601346
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,3,129.66199999209493
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,4,123.92799998633564
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,5,122.41439998615532
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,6,121.04030000045896
+10,11,orders and ZIP codes per state,Pre-aggregate both sides,SQLite,192983.0,7,126.16779998643324
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,1,152.00230001937598
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,2,149.23540002200752
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,3,149.00740003213286
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,4,173.33489999873564
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,5,147.3820999963209
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,6,151.92859998205677
+10,11,orders and ZIP codes per state,Pre-aggregate Orders only,SQLite,192983.0,7,150.76170000247657
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,1,124.62109996704385
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,2,119.78319997433572
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,3,125.95089996466412
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,4,120.79630000516772
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,5,122.24100000457838
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,6,122.19810002716258
+10,11,orders and ZIP codes per state,Correlated subquery,SQLite,192983.0,7,125.42590004159138
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,1,185.76379999285564
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,2,189.2778999754228
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,3,181.9494999945164
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,4,167.015100014396
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,5,164.91280001355335
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,6,160.56719998596236
+10,12,per-order absence test (as printed),NOT EXISTS per order,SQLite,,7,163.73500000918284
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,1,173.62000001594424
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,2,163.35259994957596
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,3,164.15939998114482
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,4,175.96750002121553
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,5,163.44389994628727
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,6,240.6131000025198
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,SQLite,,7,223.6710999859497
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,1,352.87780000362545
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,2,347.4178000469692
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,3,307.9618000192568
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,4,341.6844999883324
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,5,297.418900008779
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,6,283.5857000318356
+10,12,per-state absence test (as asked),NOT EXISTS per state,SQLite,,7,299.6815000078641
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,1,447.511000034865
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,2,425.07999995723367
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,3,324.7560000163503
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,4,316.6510000010021
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,5,297.1473000361584
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,6,304.712200013455
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",SQLite,,7,303.2435000059195
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,1,231.26759997103363
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,2,245.5692000221461
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,3,243.25180001324043
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,4,242.22159996861592
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,5,229.74209999665615
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,6,251.0733000235632
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",SQLite,,7,232.90529998485
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,1,54.41020004218444
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,2,48.183299950324
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,3,48.21310000261292
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,4,42.00850002234802
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,5,42.48310002731159
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,6,42.22619999200106
+10,12,per-order absence test (as printed),NOT EXISTS per order,DuckDB,,7,43.30279998248443
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,1,64.4002000335604
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,2,67.02509999740869
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,3,67.19709996832535
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,4,69.24440001603216
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,5,62.174700025934726
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,6,76.79859997006133
+10,12,per-order absence test (as printed),COUNT(*) = 0 per order,DuckDB,,7,76.74269995186478
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,1,34.85779999755323
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,2,35.376999992877245
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,3,33.30459998687729
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,4,33.01509999437258
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,5,31.1624999740161
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,6,32.57029998349026
+10,12,per-state absence test (as asked),NOT EXISTS per state,DuckDB,,7,33.08369999285787
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,1,30.30500002205372
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,2,30.745399999432266
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,3,30.447400000412017
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,4,29.334000020753592
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,5,30.49610002199188
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,6,30.393299995921552
+10,12,per-state absence test (as asked),"Join, HAVING COUNT(match) = 0",DuckDB,,7,30.655500013381243
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,1,13.6025000247173
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,2,13.898700010031462
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,3,13.173500017728657
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,4,13.975500012747943
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,5,12.732999981381
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,6,13.267299975268545
+10,12,per-state absence test (as asked),"Pre-filter lines, anti-join, HAVING",DuckDB,,7,13.42639996437356
+11,13,ZIP share of state population,Join to derived totals,SQLite,,1,60.10250002145767
+11,13,ZIP share of state population,Join to derived totals,SQLite,,2,60.03749999217689
+11,13,ZIP share of state population,Join to derived totals,SQLite,,3,61.07329996302724
+11,13,ZIP share of state population,Join to derived totals,SQLite,,4,62.020700017455965
+11,13,ZIP share of state population,Join to derived totals,SQLite,,5,65.44790003681555
+11,13,ZIP share of state population,Join to derived totals,SQLite,,6,59.29350003134459
+11,13,ZIP share of state population,Join to derived totals,SQLite,,7,57.71800002548844
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,1,116.07589997584
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,2,72.8631000383757
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,3,69.25510003929958
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,4,70.63620002008975
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,5,72.6942999754101
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,6,71.21149997692555
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),SQLite,,7,74.90020000841469
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,1,27.00090000871569
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,2,27.69469999475405
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,3,26.83589997468516
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,4,27.52830000827089
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,5,26.96350001497194
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,6,27.823899989016358
+11,13,ZIP share of state population,Join to derived totals,DuckDB,,7,26.18729998357594
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,1,27.507100021466613
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,2,26.64860000368208
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,3,27.29880000697449
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,4,25.234400003682826
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,5,25.69170005153865
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,6,25.619500025641173
+11,13,ZIP share of state population,Window SUM() OVER (PARTITION BY),DuckDB,,7,25.601700006518517
+11,13,Order line share of order total,Join to derived totals,SQLite,,1,705.4586999583989
+11,13,Order line share of order total,Join to derived totals,SQLite,,2,724.8844999703579
+11,13,Order line share of order total,Join to derived totals,SQLite,,3,722.6335000013933
+11,13,Order line share of order total,Join to derived totals,SQLite,,4,704.2542000417598
+11,13,Order line share of order total,Join to derived totals,SQLite,,5,696.2557000224479
+11,13,Order line share of order total,Join to derived totals,SQLite,,6,699.0436000050977
+11,13,Order line share of order total,Join to derived totals,SQLite,,7,696.2537000072189
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,1,681.5878999768756
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,2,716.5532999788411
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,3,726.7722999677062
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,4,1046.9702999689616
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,5,805.6639999849722
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,6,679.810399946291
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),SQLite,,7,699.3904000264592
+11,13,Order line share of order total,Join to derived totals,DuckDB,,1,209.10849998472256
+11,13,Order line share of order total,Join to derived totals,DuckDB,,2,216.94319997914133
+11,13,Order line share of order total,Join to derived totals,DuckDB,,3,215.23380000144243
+11,13,Order line share of order total,Join to derived totals,DuckDB,,4,240.76930002775043
+11,13,Order line share of order total,Join to derived totals,DuckDB,,5,206.598499964457
+11,13,Order line share of order total,Join to derived totals,DuckDB,,6,210.79549996647984
+11,13,Order line share of order total,Join to derived totals,DuckDB,,7,202.15949998237195
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,1,233.3843000233173
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,2,220.86220001801848
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,3,215.4408000060357
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,4,191.2280999822542
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,5,201.24680001754317
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,6,225.18680000212044
+11,13,Order line share of order total,Window SUM() OVER (PARTITION BY),DuckDB,,7,214.8777000256814
+12,14,"active subscribers, 7 days",Calendar method (one count per day),SQLite,5068035.0,1,5505.147299962118
+12,14,"active subscribers, 7 days",Calendar method (one count per day),SQLite,5068035.0,2,6880.5931999813765
+12,14,"active subscribers, 7 days",Calendar method (one count per day),SQLite,5068035.0,3,5724.9068999663
+12,14,"active subscribers, 7 days",Event method (as printed),SQLite,5068035.0,1,13206.009299959987
+12,14,"active subscribers, 7 days",Event method (as printed),SQLite,5068035.0,2,13859.93860004237
+12,14,"active subscribers, 7 days",Event method (as printed),SQLite,5068035.0,3,14934.015200007709
+12,14,"active subscribers, 7 days",Event method (valid dates only),SQLite,5068035.0,1,11414.82880001422
+12,14,"active subscribers, 7 days",Event method (valid dates only),SQLite,5068035.0,2,11136.590800015256
+12,14,"active subscribers, 7 days",Event method (valid dates only),SQLite,5068035.0,3,11930.616300029214
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,1,0.5901000113226473
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,2,0.4377999575808644
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,3,0.4803999909199774
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,4,0.4403000348247587
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,5,0.4486999823711812
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,6,0.4493999877013266
+12,14,"active subscribers, 7 days",Pre-aggregated event table,SQLite,5068035.0,7,0.4277999978512525
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,1,1098.8475999911316
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,2,1044.640700041782
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,3,1052.7131000417285
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,4,1029.5801000320353
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,5,1069.1530000185594
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,6,1039.1781000071203
+12,14,"active subscribers, 7 days",Calendar method (one count per day),DuckDB,5068035.0,7,1041.504500026349
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,1,155.4945000098087
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,2,137.7030999865383
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,3,137.10120000177994
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,4,152.15249999891967
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,5,163.8064999715425
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,6,151.1666000005789
+12,14,"active subscribers, 7 days",Event method (as printed),DuckDB,5068035.0,7,144.02980002341792
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,1,315.7903999672272
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,2,320.840300002601
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,3,315.8500000135973
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,4,327.8543999767862
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,5,324.60739999078214
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,6,323.5395000083372
+12,14,"active subscribers, 7 days",Event method (valid dates only),DuckDB,5068035.0,7,320.46210003318265
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,1,0.632000039331615
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,2,0.5884999991394579
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,3,0.6413999944925308
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,4,0.651800015475601
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,5,0.5848999717272818
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,6,0.6178999901749194
+12,14,"active subscribers, 7 days",Pre-aggregated event table,DuckDB,5068035.0,7,0.595899997279048
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,1,2526.4219000237063
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,2,2302.138199971523
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,3,2344.252199982293
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,4,2318.921400001273
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,5,2329.790000047069
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,6,2532.907599990722
+12,14,"active subscribers, 3 days",Calendar method (one count per day),SQLite,5068035.0,7,2400.619000021834
+12,14,"active subscribers, 3 days",Event method (valid dates only),SQLite,5068035.0,1,11127.090800029691
+12,14,"active subscribers, 3 days",Event method (valid dates only),SQLite,5068035.0,2,12165.1370000327
+12,14,"active subscribers, 3 days",Event method (valid dates only),SQLite,5068035.0,3,11046.635800041258
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,1,660.085000039544
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,2,659.7303000162356
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,3,658.7523000198416
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,4,723.6680999631062
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,5,677.6161000016145
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,6,678.6962999613024
+12,14,"active subscribers, 3 days",Calendar method (one count per day),DuckDB,5068035.0,7,680.2468000096269
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,1,315.6746000167914
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,2,306.09929998172447
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,3,315.46030001481995
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,4,323.01380002172664
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,5,308.4122000145726
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,6,310.01660000765696
+12,14,"active subscribers, 3 days",Event method (valid dates only),DuckDB,5068035.0,7,323.4997999970801
+12,14,"active subscribers, 14 days",Calendar method (one count per day),SQLite,5068035.0,1,10472.970699949656
+12,14,"active subscribers, 14 days",Calendar method (one count per day),SQLite,5068035.0,2,10561.837500019465
+12,14,"active subscribers, 14 days",Calendar method (one count per day),SQLite,5068035.0,3,12141.459800011944
+12,14,"active subscribers, 14 days",Event method (valid dates only),SQLite,5068035.0,1,12153.822800028138
+12,14,"active subscribers, 14 days",Event method (valid dates only),SQLite,5068035.0,2,13196.086700016169
+12,14,"active subscribers, 14 days",Event method (valid dates only),SQLite,5068035.0,3,12993.616499996278
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,1,1714.5475000143051
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,2,1826.0510999825783
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,3,1910.935399995651
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,4,2986.709399963729
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,5,3857.934599975124
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,6,3588.7829000130296
+12,14,"active subscribers, 14 days",Calendar method (one count per day),DuckDB,5068035.0,7,2549.6377000235952
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,1,466.89590002642944
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,2,446.9985999749042
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,3,500.2416999777779
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,4,487.64179996214807
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,5,523.160699987784
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,6,443.3677000342868
+12,14,"active subscribers, 14 days",Event method (valid dates only),DuckDB,5068035.0,7,461.477900040336
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,1,149.40569997997954
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,2,165.80959997372702
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,3,156.3000999740325
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,4,152.15929999249056
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,5,143.56140000745654
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,6,142.17310003004968
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),SQLite,,7,148.0172000010498
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,1,1647.2188999759965
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,2,1327.4255999713205
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,3,1364.3527000094764
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,4,1307.9084000200965
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,5,1300.5431999918071
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,6,1319.5458999834957
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),SQLite,,7,1368.8573999679647
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,1,1354.8723999992944
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,2,1427.7415999677032
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,3,1588.5492999805138
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,4,2106.696099974215
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,5,2996.1282999720424
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,6,3109.742300002836
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),SQLite,,7,2528.489799995441
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,1,525.0991000211798
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,2,633.834200038109
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,3,590.5064000398852
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,4,566.3817000458948
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,5,534.9205000093207
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,6,636.3858999684453
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,SQLite,,7,629.9396000104025
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,1,109.55390002345666
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,2,112.09489998873325
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,3,112.41860000882298
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,4,118.57670004246756
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,5,135.3186999913305
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,6,128.75910004368052
+12,15,"active households, first week (Oct 2009)",Calendar method (distinct count per day),DuckDB,,7,129.07379999523982
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,1,111.3127000280656
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,2,94.22289999201894
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,3,94.16769997915252
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,4,100.58139998000117
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,5,107.43739997269586
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,6,109.46969996439292
+12,15,"active households, first week (Oct 2009)",Event query as printed (exit day 365),DuckDB,,7,103.35930000292136
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,1,107.54729999462144
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,2,96.33429994573817
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,3,96.86300001339988
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,4,109.03640004107729
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,5,99.36699998797847
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,6,97.37350000068544
+12,15,"active households, first week (Oct 2009)",Event query corrected (exit day 366),DuckDB,,7,116.2932000006549
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,1,15.632800001185387
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,2,14.857999980449677
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,3,16.42830000491813
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,4,23.89980002772063
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,5,15.461500035598874
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,6,15.239300031680614
+12,15,"active households, first week (Oct 2009)",Pre-aggregated event table,DuckDB,,7,15.616399992723018
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,1,1274.799900013022
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,2,1240.4698999598622
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,3,1287.1149000129662
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,4,908.2944000256248
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,5,741.2811000249349
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,6,740.997500019148
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),SQLite,,7,734.8545999848284
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,1,1254.2034999933094
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,2,1258.2184000057168
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,3,1239.5867999875918
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,4,1229.09370000707
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,5,1281.6834000404924
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,6,1211.4612000295892
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),SQLite,,7,1234.1741000418551
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,1,1208.467299991753
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,2,1214.9143000133336
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,3,1245.7066999631934
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,4,1225.1600000308829
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,5,1224.2194000282325
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,6,1219.515800010413
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),SQLite,,7,1228.4146000165492
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,1,377.99240002641454
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,2,381.5547000267543
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,3,387.67269998788834
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,4,376.6084000235424
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,5,377.25740001769736
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,6,389.11689998349175
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,SQLite,,7,386.2156000104733
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,1,132.17810000060126
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,2,136.2163999583572
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,3,133.42610001564026
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,4,131.0687999939546
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,5,133.23109998600555
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,6,146.0296999430284
+12,15,"active households, a later week (Dec 2014)",Calendar method (distinct count per day),DuckDB,,7,129.17229998856783
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,1,92.44290000060572
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,2,92.73319999920204
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,3,81.66609995532781
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,4,89.52219999628142
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,5,83.3312000031583
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,6,92.62139996280894
+12,15,"active households, a later week (Dec 2014)",Event query as printed (exit day 365),DuckDB,,7,81.9095999468118
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,1,83.11870001489297
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,2,66.76070002140477
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,3,72.48799997614697
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,4,79.72530002007261
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,5,92.5510000088252
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,6,92.21169998636468
+12,15,"active households, a later week (Dec 2014)",Event query corrected (exit day 366),DuckDB,,7,94.2291999817826
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,1,32.596000004559755
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,2,28.68689998285845
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,3,26.99779998511076
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,4,29.304899973794814
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,5,31.25010000076145
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,6,30.6099999579601
+12,15,"active households, a later week (Dec 2014)",Pre-aggregated event table,DuckDB,,7,31.5905999741517
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,1,1809.8667999729516
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,2,1483.9022000087425
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,3,1513.4872000198811
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,4,1984.8959000082689
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,5,1772.891000029631
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,6,1774.0842000348491
+13,16,"record price days, all products",Correlated subquery (price above every earlier price),DuckDB,286017.0,7,1831.5443000174128
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,1,106.62089998368174
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,2,107.77729999972507
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,3,105.73740000836553
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,4,105.0942000001669
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,5,116.97899998398498
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,6,123.23849997483194
+13,16,"record price days, all products",Window: running MAX + LAG,DuckDB,286017.0,7,127.44939996628092
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,1,129.96300001395866
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,2,105.62430002028124
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,3,133.65939998766407
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,4,109.97749998932704
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,5,140.45340003212914
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,6,117.14010004652664
+13,16,"record price days, all products",Window as printed (first day counts),DuckDB,286017.0,7,114.8675000295043
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),SQLite,81760.0,1,3303.2884999993257
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),SQLite,81760.0,2,4533.928999968339
+13,16,"record price days, 40% of products",Correlated subquery (price above every earlier price),SQLite,81760.0,3,3296.757099975366
+13,16,"record price days, 40% of products",Window: running MAX + LAG,SQLite,81760.0,1,125.77410001540557
+13,16,"record price days, 40% of products",Window: running MAX + LAG,SQLite,81760.0,2,127.81269999686629
+13,16,"record price days, 40% of products",Window: running MAX + LAG,SQLite,81760.0,3,125.42479997500776
+13,16,"record price days, 40% of products",Window as printed (first day counts),SQLite,81760.0,1,127.7727999840863
+13,16,"record price days, 40% of products",Window as printed (first day counts),SQLite,81760.0,2,122.52749997423962
+13,16,"record price days, 40% of products",Window as printed (first day counts),SQLite,81760.0,3,136.91050000488758
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,1,77.11159996688366
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,2,79.91649996256456
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,3,75.42830001330003
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,4,88.40070001315325
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,5,80.85829997435212
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,6,76.65050000650808
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),SQLite,31115.0,7,77.0885000238195
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,1,224.1974999778904
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,2,220.59109999099744
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,3,224.7196000535041
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,4,226.1790999909863
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,5,234.42180000711232
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,6,223.9127000211738
+13,17,"most recent holiday, 2015 orders",Window carry-forward,SQLite,31115.0,7,215.69380001164973
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,1,49.14560000179336
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,2,50.39899999974296
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,3,47.96679998980835
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,4,47.1982000162825
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,5,47.40810004295781
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,6,56.34800001280382
+13,17,"most recent holiday, 2015 orders",Correlated lookup (latest holiday per order),DuckDB,31115.0,7,54.28739998023957
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,1,63.58039996121079
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,2,63.46019997727126
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,3,78.06559995515272
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,4,60.866399959195405
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,5,63.28250002115965
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,6,83.75570003408939
+13,17,"most recent holiday, 2015 orders",Window carry-forward,DuckDB,31115.0,7,94.7934000287205
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,1,30.302499944809824
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,2,31.21220000321045
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,3,31.06040001148358
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,4,30.216899991501123
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,5,30.091899971012023
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,6,30.2013999898918
+13,17,"most recent holiday, 2015 orders",As-of join (engine feature),DuckDB,31115.0,7,34.61510001216084

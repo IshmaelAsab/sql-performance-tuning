@@ -1,0 +1,71 @@
+relationship AutoDetected_72f4c65b-6734-49bf-a792-3ffdf198bfb3
+	fromColumn: Orders.CampaignId
+	toColumn: Campaigns.CampaignId
+
+relationship AutoDetected_d667a2f0-7800-49fe-b5c1-54b5119e4b1d
+	fromColumn: OrderLines.OrderId
+	toColumn: Orders.OrderId
+
+relationship AutoDetected_d35c2a44-8c0d-4be1-a1cc-0deaf872f0e0
+	fromColumn: OrderLines.ProductId
+	toColumn: Products.ProductId
+
+relationship Orders_CustomerId_Customers
+	fromColumn: Orders.CustomerId
+	toColumn: Customers.CustomerId
+
+relationship Orders_OrderDate_Calendar
+	fromColumn: Orders.OrderDate
+	toColumn: Calendar.Date
+
+relationship Orders_ZipCode_ZipCensus
+	fromColumn: Orders.ZipCode
+	toColumn: ZipCensus.zcta5
+
+relationship OrderLines_ShipDate_Calendar
+	isActive: false
+	fromColumn: OrderLines.ShipDate
+	toColumn: Calendar.Date
+
+relationship OrderLines_BillDate_Calendar
+	isActive: false
+	fromColumn: OrderLines.BillDate
+	toColumn: Calendar.Date
+
+relationship Subscribers_StartDate_Calendar
+	isActive: false
+	fromColumn: Subscribers.StartDate
+	toColumn: Calendar.Date
+
+relationship Subscribers_StopDate_Calendar
+	isActive: false
+	fromColumn: Subscribers.StopDate
+	toColumn: Calendar.Date
+
+relationship HouseholdActivity_OrderDate_Calendar
+	fromColumn: 'Household Activity'.'Order Date'
+	toColumn: Calendar.Date
+
+relationship HouseholdActivity_ExitDate_Calendar
+	isActive: false
+	fromColumn: 'Household Activity'.'Exit Date'
+	toColumn: Calendar.Date
+
+relationship ProductPriceHistory_ProductId_Products
+	fromColumn: 'Product Price History'.'Product Id'
+	toColumn: Products.ProductId
+
+relationship ProductPriceHistory_ShipDate_Calendar
+	fromColumn: 'Product Price History'.'Ship Date'
+	toColumn: Calendar.Date
+
+relationship PatternSummary_PatternNo_Pattern
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Pattern Summary'.'Pattern No'
+	toColumn: Pattern.'Pattern No'
+
+relationship BenchmarkResults_PatternNo_Pattern
+	fromColumn: 'Benchmark Results'.'Pattern No'
+	toColumn: Pattern.'Pattern No'
+

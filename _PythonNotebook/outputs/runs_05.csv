@@ -1,0 +1,141 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,1,163.13960001571104
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,2,173.1395999668166
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,3,158.74629997415468
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,4,160.72200000053272
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,5,161.71879996545613
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,6,162.72909997496754
+5,3,A. Unnecessary join,"Join to Customers, then count",SQLite,,7,161.64499998558313
+5,3,A. Unnecessary join,Count Orders,SQLite,,1,0.3554999711923301
+5,3,A. Unnecessary join,Count Orders,SQLite,,2,0.3591999993659556
+5,3,A. Unnecessary join,Count Orders,SQLite,,3,0.291300006210804
+5,3,A. Unnecessary join,Count Orders,SQLite,,4,0.30559999868273735
+5,3,A. Unnecessary join,Count Orders,SQLite,,5,0.31700002728030086
+5,3,A. Unnecessary join,Count Orders,SQLite,,6,0.2858999650925398
+5,3,A. Unnecessary join,Count Orders,SQLite,,7,0.2826999989338219
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,1,14.214300026651472
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,2,16.079100023489445
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,3,16.411999997217208
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,4,15.206000010948628
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,5,16.05179999023676
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,6,16.928100027143955
+5,3,A. Unnecessary join,"Join to Customers, then count",DuckDB,,7,23.273899976629764
+5,3,A. Unnecessary join,Count Orders,DuckDB,,1,0.485299970023334
+5,3,A. Unnecessary join,Count Orders,DuckDB,,2,0.4469000268727541
+5,3,A. Unnecessary join,Count Orders,DuckDB,,3,0.5441999528557062
+5,3,A. Unnecessary join,Count Orders,DuckDB,,4,0.46120001934468746
+5,3,A. Unnecessary join,Count Orders,DuckDB,,5,0.5308999679982662
+5,3,A. Unnecessary join,Count Orders,DuckDB,,6,0.5064000142738223
+5,3,A. Unnecessary join,Count Orders,DuckDB,,7,0.6211000145412982
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,1,15.342800004873425
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,2,16.120399988722056
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,3,14.251000015065074
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,4,14.085799979511648
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,5,14.290899969637394
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,6,14.322899980470538
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',SQLite,,7,14.09160002367571
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,1,4.190300009213388
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,2,4.8970000352710485
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,3,4.918000020552427
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,4,4.747800005134195
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,5,4.716600000392646
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,6,4.167900013271719
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',SQLite,,7,4.6993999858386815
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,1,2.1691000438295305
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,2,2.3101000115275383
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,3,2.2347000194713473
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,4,1.7161999712698162
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,5,1.7683000187389553
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,6,1.9622999825514853
+5,3,B. Filter after grouping,HAVING stab LIKE 'A%',DuckDB,,7,2.2532999864779413
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,1,1.7813000013120472
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,2,1.8600999610498548
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,3,1.9131000153720379
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,4,1.7535999650135636
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,5,1.8073000246658921
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,6,2.0625999895855784
+5,3,B. Filter after grouping,WHERE stab LIKE 'A%',DuckDB,,7,2.008399984333664
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,1,554.7947999439202
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,2,433.1087999744341
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,3,360.27579999063164
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,4,351.12939996179193
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,5,296.1644000024535
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,6,433.2853999803774
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,SQLite,,7,335.3167999885045
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,1,315.73769997339696
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,2,239.47180004324764
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,3,259.08290001098067
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,4,288.50450000027195
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,5,272.55269995657727
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,6,268.406999995932
+5,3,C. DISTINCT on unique rows,SELECT,SQLite,,7,269.3462000461295
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,1,604.6451000147499
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,2,601.5810000244528
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,3,605.7791999774054
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,4,617.247199988924
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,5,626.7567999893799
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,6,608.0934000201523
+5,3,C. DISTINCT on unique rows,SELECT DISTINCT,DuckDB,,7,599.8912999639288
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,1,583.8886999990791
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,2,565.2929000207223
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,3,607.5293999747373
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,4,565.2404999709688
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,5,623.7239000038244
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,6,568.8791999709792
+5,3,C. DISTINCT on unique rows,SELECT,DuckDB,,7,709.4987999880686
+5,3,D. UNION of disjoint sets,UNION,SQLite,,1,121.76319997524843
+5,3,D. UNION of disjoint sets,UNION,SQLite,,2,141.79359999252483
+5,3,D. UNION of disjoint sets,UNION,SQLite,,3,115.36629998590797
+5,3,D. UNION of disjoint sets,UNION,SQLite,,4,118.75269998563454
+5,3,D. UNION of disjoint sets,UNION,SQLite,,5,125.88419998064637
+5,3,D. UNION of disjoint sets,UNION,SQLite,,6,120.11129996972159
+5,3,D. UNION of disjoint sets,UNION,SQLite,,7,116.96600000141189
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,1,129.2387000285089
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,2,111.07179999817163
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,3,100.42999999132007
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,4,96.17159998742864
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,5,96.80130000924692
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,6,100.21850001066923
+5,3,D. UNION of disjoint sets,UNION ALL,SQLite,,7,91.50239999871701
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,1,50.48450001049787
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,2,47.72069997852668
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,3,51.724899967666715
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,4,53.78359998576343
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,5,54.38950000097975
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,6,52.31849994743243
+5,3,D. UNION of disjoint sets,UNION,DuckDB,,7,50.597699999343604
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,1,40.463200013618916
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,2,38.03749999497086
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,3,39.10589998122305
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,4,40.533099963795394
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,5,38.861899985931814
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,6,38.09990000445396
+5,3,D. UNION of disjoint sets,UNION ALL,DuckDB,,7,39.40859995782375
+5,3,E. More columns than needed,SELECT *,SQLite,,1,199.5139999780804
+5,3,E. More columns than needed,SELECT *,SQLite,,2,193.15299997106194
+5,3,E. More columns than needed,SELECT *,SQLite,,3,187.07220000214875
+5,3,E. More columns than needed,SELECT *,SQLite,,4,195.59159997152165
+5,3,E. More columns than needed,SELECT *,SQLite,,5,185.6645999941975
+5,3,E. More columns than needed,SELECT *,SQLite,,6,188.03849996766075
+5,3,E. More columns than needed,SELECT *,SQLite,,7,191.27710000611842
+5,3,E. More columns than needed,SELECT two columns,SQLite,,1,64.56729996716604
+5,3,E. More columns than needed,SELECT two columns,SQLite,,2,65.32110000262037
+5,3,E. More columns than needed,SELECT two columns,SQLite,,3,65.67350000841543
+5,3,E. More columns than needed,SELECT two columns,SQLite,,4,67.46160000329837
+5,3,E. More columns than needed,SELECT two columns,SQLite,,5,66.48149999091402
+5,3,E. More columns than needed,SELECT two columns,SQLite,,6,66.40440004412085
+5,3,E. More columns than needed,SELECT two columns,SQLite,,7,65.14090002747253
+5,3,E. More columns than needed,SELECT *,DuckDB,,1,264.2045000102371
+5,3,E. More columns than needed,SELECT *,DuckDB,,2,263.0102999974042
+5,3,E. More columns than needed,SELECT *,DuckDB,,3,254.65000001713634
+5,3,E. More columns than needed,SELECT *,DuckDB,,4,263.2197000202723
+5,3,E. More columns than needed,SELECT *,DuckDB,,5,258.4487000131048
+5,3,E. More columns than needed,SELECT *,DuckDB,,6,264.1207000124268
+5,3,E. More columns than needed,SELECT *,DuckDB,,7,260.93350001610816
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,1,153.5320000257343
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,2,144.7067999979481
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,3,137.54530000733212
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,4,145.80359996762127
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,5,141.5809000027366
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,6,187.52820004010573
+5,3,E. More columns than needed,SELECT two columns,DuckDB,,7,188.78110003424808

@@ -1,0 +1,137 @@
+notebook,pattern_no,test,variant,engine,n_rows,run,ms
+4,2,recency filter,CTE,SQLite,192983.0,1,34.668900014366955
+4,2,recency filter,CTE,SQLite,192983.0,2,35.09220003616065
+4,2,recency filter,CTE,SQLite,192983.0,3,59.448399988468736
+4,2,recency filter,CTE,SQLite,192983.0,4,62.54119996447116
+4,2,recency filter,CTE,SQLite,192983.0,5,58.32449998706579
+4,2,recency filter,CTE,SQLite,192983.0,6,31.515699985902756
+4,2,recency filter,CTE,SQLite,192983.0,7,31.256399990525097
+4,2,recency filter,Inline expression,SQLite,192983.0,1,31.7833999870345
+4,2,recency filter,Inline expression,SQLite,192983.0,2,30.423100048210472
+4,2,recency filter,Inline expression,SQLite,192983.0,3,33.77760003786534
+4,2,recency filter,Inline expression,SQLite,192983.0,4,42.66410000855103
+4,2,recency filter,Inline expression,SQLite,192983.0,5,31.252200016751885
+4,2,recency filter,Inline expression,SQLite,192983.0,6,33.72610005317256
+4,2,recency filter,Inline expression,SQLite,192983.0,7,31.34039998985827
+4,2,recency filter,Bare-column range,SQLite,192983.0,1,19.925800035707653
+4,2,recency filter,Bare-column range,SQLite,192983.0,2,18.480700033251196
+4,2,recency filter,Bare-column range,SQLite,192983.0,3,18.912200001068413
+4,2,recency filter,Bare-column range,SQLite,192983.0,4,19.445699988864362
+4,2,recency filter,Bare-column range,SQLite,192983.0,5,18.761000013910234
+4,2,recency filter,Bare-column range,SQLite,192983.0,6,18.25749996351078
+4,2,recency filter,Bare-column range,SQLite,192983.0,7,18.104600021615624
+4,2,recency filter,CTE,DuckDB,192983.0,1,5.375400010962039
+4,2,recency filter,CTE,DuckDB,192983.0,2,5.357700050808489
+4,2,recency filter,CTE,DuckDB,192983.0,3,5.226800043601543
+4,2,recency filter,CTE,DuckDB,192983.0,4,4.887100018095225
+4,2,recency filter,CTE,DuckDB,192983.0,5,5.157599982339889
+4,2,recency filter,CTE,DuckDB,192983.0,6,5.253999959677458
+4,2,recency filter,CTE,DuckDB,192983.0,7,4.845099989324808
+4,2,recency filter,Inline expression,DuckDB,192983.0,1,4.540800000540912
+4,2,recency filter,Inline expression,DuckDB,192983.0,2,4.721700039226562
+4,2,recency filter,Inline expression,DuckDB,192983.0,3,4.539000045042485
+4,2,recency filter,Inline expression,DuckDB,192983.0,4,3.991000005044043
+4,2,recency filter,Inline expression,DuckDB,192983.0,5,4.942999978084117
+4,2,recency filter,Inline expression,DuckDB,192983.0,6,5.01219998113811
+4,2,recency filter,Inline expression,DuckDB,192983.0,7,4.374600015580654
+4,2,recency filter,Bare-column range,DuckDB,192983.0,1,4.273099999409169
+4,2,recency filter,Bare-column range,DuckDB,192983.0,2,4.060900013428181
+4,2,recency filter,Bare-column range,DuckDB,192983.0,3,4.126099986024201
+4,2,recency filter,Bare-column range,DuckDB,192983.0,4,4.306900023948401
+4,2,recency filter,Bare-column range,DuckDB,192983.0,5,4.773700027726591
+4,2,recency filter,Bare-column range,DuckDB,192983.0,6,4.109799978323281
+4,2,recency filter,Bare-column range,DuckDB,192983.0,7,4.056699981447309
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,1,141.77399995969608
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,2,142.13870000094175
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,3,139.7648000274785
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,4,140.7294999808073
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,5,138.0994999781251
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,6,142.5551999709569
+4,2,distinct count,COUNT(DISTINCT),SQLite,192983.0,7,142.3685000045225
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,1,98.49509998457506
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,2,101.43879998940974
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,3,92.41419995669276
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,4,92.54440001677722
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,5,92.98840002156794
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,6,96.46050003357232
+4,2,distinct count,"Distinct pairs, then count",SQLite,192983.0,7,95.60030000284314
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,1,113.37670002831146
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,2,121.68129999190569
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,3,114.40690001472831
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,4,113.95820003235713
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,5,113.65930002648383
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,6,116.96640000445768
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",SQLite,192983.0,7,117.71850002696738
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,1,9.866999986115843
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,2,12.042300018947572
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,3,9.758299973327667
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,4,9.702700015623122
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,5,11.769500037189573
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,6,11.338000011164695
+4,2,distinct count,COUNT(DISTINCT),DuckDB,192983.0,7,10.578199988231063
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,1,10.031300014816225
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,2,8.494200010318309
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,3,9.933799970895052
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,4,8.860500005539507
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,5,8.946600020863116
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,6,8.77120002405718
+4,2,distinct count,"Distinct pairs, then count",DuckDB,192983.0,7,8.77549999859184
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,1,2.1498999558389187
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,2,2.4198999744839966
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,3,2.447800012305379
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,4,2.676100004464388
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,5,2.805600001011044
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,6,2.2470999974757433
+4,2,distinct count,"Plain COUNT(*) (different answer, cost baseline)",DuckDB,192983.0,7,2.250599965918809
+4,2,engine: Revenue by state,same SQL,SQLite,,1,145.2469999785535
+4,2,engine: Revenue by state,same SQL,SQLite,,2,160.74389999266714
+4,2,engine: Revenue by state,same SQL,SQLite,,3,150.11590003268793
+4,2,engine: Revenue by state,same SQL,SQLite,,4,149.22000002115965
+4,2,engine: Revenue by state,same SQL,SQLite,,5,150.14119999250397
+4,2,engine: Revenue by state,same SQL,SQLite,,6,151.49130002828315
+4,2,engine: Revenue by state,same SQL,SQLite,,7,166.37079999782145
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,1,142.91140000568703
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,2,137.9993000300601
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,3,143.14469997771084
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,4,138.13629996730015
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,5,138.34389997646213
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,6,140.8104000147432
+4,2,engine: Distinct payment types by date,same SQL,SQLite,,7,142.26610003970563
+4,2,engine: Subscribers by market and channel,same SQL,SQLite,,1,7580.892400001176
+4,2,engine: Subscribers by market and channel,same SQL,SQLite,,2,7308.560100034811
+4,2,engine: Subscribers by market and channel,same SQL,SQLite,,3,7346.524300053716
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,1,1665.1640000054613
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,2,1669.6140000130981
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,3,1679.7450000303797
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,4,1672.5881000165828
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,5,1668.013799993787
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,6,1690.9567000111565
+4,2,engine: Units by product group (two joins),same SQL,SQLite,,7,1686.237899994012
+4,2,engine: Revenue by state,same SQL,DuckDB,,1,21.931600000243634
+4,2,engine: Revenue by state,same SQL,DuckDB,,2,20.55310003925115
+4,2,engine: Revenue by state,same SQL,DuckDB,,3,21.597900020424277
+4,2,engine: Revenue by state,same SQL,DuckDB,,4,20.865099970251322
+4,2,engine: Revenue by state,same SQL,DuckDB,,5,19.671999965794384
+4,2,engine: Revenue by state,same SQL,DuckDB,,6,21.886900009121746
+4,2,engine: Revenue by state,same SQL,DuckDB,,7,19.372300012037158
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,1,17.184399999678135
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,2,18.150500021874905
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,3,17.83550000982359
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,4,19.64890002273023
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,5,18.64460000069812
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,6,19.104700011666864
+4,2,engine: Distinct payment types by date,same SQL,DuckDB,,7,18.249600019771606
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,1,88.5751000023447
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,2,92.0126999844797
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,3,88.43429997796193
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,4,88.75850000185892
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,5,101.57810000237077
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,6,115.63159996876493
+4,2,engine: Subscribers by market and channel,same SQL,DuckDB,,7,89.75819998886436
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,1,74.19559999834746
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,2,89.15940002771094
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,3,85.86639998247847
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,4,78.09660001657903
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,5,110.29369995230809
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,6,95.47860000748187
+4,2,engine: Units by product group (two joins),same SQL,DuckDB,,7,86.27580001484603

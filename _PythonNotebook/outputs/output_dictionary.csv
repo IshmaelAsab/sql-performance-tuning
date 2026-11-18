@@ -1,0 +1,82 @@
+file,file_description,column,dtype,non_null,example
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",notebook,int64,286,3
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",pattern_no,int64,286,1
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",test,object,286,access paths
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",variant,object,286,First row (LIMIT 1)
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",variant_type,object,286,alt
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",engine,object,286,SQLite
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",n_rows,float64,148,10000.0
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",runs,int64,286,7
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",median_ms,float64,286,0.1770000089891255
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",iqr_ms,float64,285,0.0480999879073351
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",min_ms,float64,285,0.1355999847874045
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",result_rows,float64,223,253.0
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",checksum,object,223,3cd9f8e8b55a
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",result_match,object,286,Not compared
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",plan_type,object,286,table scan
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",note,object,1,"extrapolated linearly from 5%, 10% and 20% samples of orders"
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",pattern,object,286,01 Order growth and access paths
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",pillar,object,286,P1 Scaling and access paths
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",variant_type_sort,int64,286,3
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",engine_sort,int64,286,1
+benchmark_results.csv,"One row per query variant, engine and data size: median runtime, interquartile range, result-equivalence flag, plan type.",row_id,int64,286,1
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,notebook,int64,1935,3
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,pattern_no,int64,1935,1
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,test,object,1935,access paths
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,variant,object,1935,First row (LIMIT 1)
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,engine,object,1935,SQLite
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,n_rows,float64,973,10000.0
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,run,int64,1935,1
+benchmark_runs.csv,One row per individual timed run behind benchmark_results.csv.,ms,float64,1935,0.2203999902121722
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",pattern_no,int64,17,1
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",pattern,object,17,01 Order growth and access paths
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",pillar,object,17,P1 Scaling and access paths
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",pillar_sort,int64,17,1
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",headline_comparison,object,17,MAX at 3 million rows: full scan vs index edge (SQLite)
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",speedup,float64,17,1725.2634979455877
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",ci_low,float64,17,1515.6482728710555
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",ci_high,float64,17,1855.8664847925045
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",gain_class,object,17,Large (10x or more)
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",gain_sort,int64,17,1
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",tests,int64,17,1
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",variants_timed,int64,17,30
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",engines,object,17,"DuckDB, SQLite"
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",hypotheses,object,16,H1
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",hypothesis_verdicts,object,16,H1 Supported
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",correctness_finding,object,7,The join the reference calls unnecessary changes the answer:
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",has_correctness_finding,int64,17,0
+pattern_summary.csv,"One row per code pattern (17): headline speed-up with interval, gain class, hypothesis verdicts, correctness finding, recommendation.",recommendation,object,17,Give 'latest / largest / top-N' queries an index on the orde
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",id,object,13,H1
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",pillar,object,13,P1 Scaling and access paths
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",statement,object,13,A full-scan aggregate grows linearly with rows; an index-edg
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",decision_rule,object,13,Scan slope 0.8-1.2 and indexed slope < 0.2
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",statistic,object,13,"scan slope 0.99 [0.95, 1.02]; index slope 0.00 [-0.02, 0.04]"
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",verdict,object,13,Supported
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",evidence,object,13,Sort slope 1.07; columnar scan slope 0.43; hold-out error 48
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",notebook,int64,13,3
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",sort,int64,13,1
+hypothesis_results.csv,"One row per hypothesis (13): statement, decision rule, statistic, verdict, evidence.",verdict_sort,int64,13,1
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",result_set,object,1429,timer_stability
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",item,object,1429,1
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",series,object,1429,SQLite
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",value,float64,1426,148.43029994517565
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",item_sort,int64,1429,1
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",series_sort,int64,1429,1
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",unit,object,1116,ms
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",notebook,int64,1429,2
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",item_key,object,1429,timer_stability | 1
+analytics_results.csv,"Long table of plotted points: result_set, item, series, value, sort orders, unit.",series_key,object,1429,timer_stability | SQLite
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",access_path,object,30,Median row by full sort
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",access_path_sort,float64,30,1.0
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",n_rows,int64,30,10000
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",median_ms,float64,30,6.464299978688359
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",exponent_ci_high,float64,30,1.0830754127062097
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",exponent_ci_low,float64,30,1.062917862675996
+scaling_curves.csv,"Median runtime by access path and table size, with the fitted scaling exponent.",scaling_exponent,float64,30,1.0722196929187744
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,table,object,100,Orders
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,table_description,object,100,One row per order (4 Oct 2009 to 20 Sep 2016)
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,column,object,100,OrderId
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,type,object,100,BIGINT
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,rows,int64,100,192983
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,non_null,int64,100,192983
+data_dictionary.csv,Columns of the parquet layers and event tables (from notebook 01).,distinct,int64,100,192983

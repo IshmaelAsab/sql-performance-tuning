@@ -1,0 +1,10 @@
+EVALUATE
+ROW (
+    "DISTINCTCOUNT", DISTINCTCOUNT ( 'Customers'[HouseholdId] ),
+    "DISTINCTCOUNTNOBLANK", DISTINCTCOUNTNOBLANK ( 'Customers'[HouseholdId] ),
+    "COUNTROWS VALUES", COUNTROWS ( VALUES ( 'Customers'[HouseholdId] ) ),
+    "COUNTROWS DISTINCT", COUNTROWS ( DISTINCT ( 'Customers'[HouseholdId] ) ),
+    "Blank row visible", COUNTROWS ( FILTER ( VALUES ( 'Customers'[CustomerId] ), ISBLANK ( 'Customers'[CustomerId] ) ) ),
+    "DISTINCTCOUNT Gender", DISTINCTCOUNT ( 'Customers'[Gender] ),
+    "VALUES Gender", COUNTROWS ( VALUES ( 'Customers'[Gender] ) )
+)
