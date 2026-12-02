@@ -240,3 +240,14 @@ _backup/
 _PythonNotebook/_Data/*.parquet
 _PythonNotebook/_Data/*.duckdb
 _PythonNotebook/_Data/*.sqlite
+
+# AI assistant prompts and instructions (kept local, not published)
+_Prompt.md
+*[Pp]rompt*.md
+prompts/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
